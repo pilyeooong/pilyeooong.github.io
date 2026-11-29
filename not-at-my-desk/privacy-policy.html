@@ -29,7 +29,7 @@
     <h2>1. Information We Collect</h2>
     <ul>
       <li><strong>Anonymous usage statistics</strong>: The App sends anonymous usage events to understand how it is used — for example app opens, how long the walking screen was viewed, opening the "while you were away" card, flipping or sharing a postcard, using Photo mode and attempting to save, whether a home screen widget is placed or tapped, notification permission answers, which of the two drawn characters and which of the two art styles was picked in the App, when a new region opened in the App, and ad impressions. The character choice is a choice of drawn character inside the App, not information about you. Each event carries the platform, app version, device time, and a random identifier the App creates on first launch only for this purpose. This identifier is not your advertising identifier, is not linked to an account, and cannot identify you.</li>
-      <li><strong>Advertising data</strong>: Google AdMob may process device information, the advertising identifier, approximate location derived from the IP address, ad impressions and clicks, and diagnostic data to serve ads. The App requests non-personalized ads only. It does not use App Tracking Transparency (ATT) and does not track you across other companies' apps or websites.</li>
+      <li><strong>Advertising data</strong>: Google AdMob may process device information, the advertising identifier, approximate location derived from the IP address, ad impressions and clicks, and diagnostic and performance data to serve ads. The App requests non-personalized ads only. It does not use App Tracking Transparency (ATT) and does not track you across other companies' apps or websites.</li>
       <li><strong>Content downloads</strong>: The App downloads text and images (lines, postcards, seasonal items) from our server. These requests include only a language code and no device identifier or user information. As with any internet request, your IP address reaches the server host (Supabase); the App does not store or use it to identify you, and it is handled under Supabase's standard logging.</li>
       <li><strong>On-device data</strong>: Your walking progress, collected souvenirs, postcards, lines, settings, and prompt history are stored on your device. On iOS, progress is also kept in your own iCloud (key-value storage) if iCloud is turned on, so it can be restored on the same Apple ID. We cannot access your device data or your iCloud.</li>
       <li><strong>Photos</strong>: When you tap save in Photo mode or on a postcard, the image is saved to your Photos with add-only permission. The App does not read your photo library and does not upload these images.</li>
@@ -45,9 +45,13 @@
     </ul>
 
     <h2>3. Retention and Deletion</h2>
-    <p>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Because they are linked only to a random identifier, we cannot find or delete a specific person's records on request. Data on your device, including the random identifier, is removed when you delete the App. Progress in iCloud can be removed in your device's iCloud settings. Data processed by Google AdMob follows Google's policies.</p>
+    <p>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records). Data on your device, including the random identifier, is removed when you delete the App. Progress in iCloud can be removed in your device's iCloud settings. Data processed by Google AdMob follows Google's policies.</p>
+    <p>Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
 
-    <h2>4. Third-Party Services</h2>
+    <h2>4. Security Measures</h2>
+    <p>Data in transit is encrypted with HTTPS, and usage statistics on the server cannot be read directly with the App's public key; they are handled only through designated server functions. The text and images the App downloads are public content.</p>
+
+    <h2>5. Third-Party Services</h2>
     <ul>
       <li><strong>Google AdMob</strong>: Provides non-personalized ads. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
       <li><strong>Supabase</strong>: Hosts the database that stores anonymous usage statistics (as a processor) and serves the App's text and images.</li>
@@ -55,17 +59,31 @@
     </ul>
     <p>We do not sell or provide your information to any other third party.</p>
 
-    <h2>5. Your Choices</h2>
+    <h2>6. International Data Transfers</h2>
+    <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
+    <ul>
+      <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: anonymous usage statistics (the events listed in Section 1, platform, app version, device time and the random identifier); for content downloads, a language code and the IP address that reaches the server. Purpose: understanding and improving how the App is used, and serving the App's text and images.</li>
+      <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: device information, the advertising identifier, approximate location derived from the IP address, ad impressions and clicks, and diagnostic and performance data. Purpose: serving non-personalized ads.</li>
+    </ul>
+    <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in the "Retention and Deletion" section; information processed by Google is governed by Google's policies.</p>
+    <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+
+    <h2>7. Your Choices</h2>
     <p>You can delete all on-device data by deleting the App, turn off notifications in your device settings, and remove saved images from your Photos at any time. For questions about your data, contact us at the address below.</p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>8. Children's Privacy</h2>
     <p>The App is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 
-    <h2>7. Changes</h2>
+    <h2>9. Changes</h2>
     <p>Any changes to this policy will be posted on this page with a new date.</p>
 
-    <h2>8. Contact</h2>
-    <p>Privacy contact: <a href="mailto:pilyeooong@gmail.com">pilyeooong@gmail.com</a></p>
+    <h2>10. For Users in the EEA, UK and Switzerland (GDPR)</h2>
+    <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
+    <p>Legal bases: we process data to provide the App's features and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+    <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you.</p>
+
+    <h2>11. Privacy Officer and Contact</h2>
+    <p>Privacy officer: MaxLab operator · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
   </div>
 </body>
 </html>

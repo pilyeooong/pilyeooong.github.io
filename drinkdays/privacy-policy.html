@@ -91,7 +91,7 @@
         </ul>
         <p style="margin-top:12px"><strong>2-2. 자동 수집 정보 (광고 서비스)</strong></p>
         <ul>
-          <li>Google AdMob SDK가 광고 게재를 위해 기기 광고 식별자(IDFA/GAID)를 수집할 수 있습니다.</li>
+          <li>Google AdMob SDK가 광고 게재를 위해 기기 광고 식별자(IDFA/GAID)와 진단·성능 데이터를 수집할 수 있습니다.</li>
           <li>iOS에서는 앱 추적 투명성(ATT) 동의를 요청하며, 거부해도 앱 사용에 제한이 없습니다.</li>
           <li>광고 끄기를 구매하면 광고 SDK를 시작하지 않습니다.</li>
         </ul>
@@ -130,28 +130,45 @@
       </section>
 
       <section>
-        <h2>5. 데이터 삭제</h2>
+        <h2>5. 개인정보의 국외 이전</h2>
+        <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
+        <ul>
+          <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 익명 사용 통계(화면·기록 저장 횟수 등 사용 이벤트, 무작위 식별자). 목적: 앱 사용 현황 파악과 서비스 개선.</li>
+          <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 기기 광고 식별자(IDFA/GAID), 진단·성능 데이터. 목적: 광고 제공.</li>
+        </ul>
+        <p>이전 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송합니다. 보유 기간: 아래 "데이터 삭제" 절에 적은 기간 동안 보관하며, Google이 처리하는 정보는 Google의 정책에 따릅니다.</p>
+        <p>거부 방법과 영향: 국외 전송을 원하지 않으면 앱을 사용하지 않거나 삭제하시면 됩니다. 이 경우 앱의 기능을 이용할 수 없습니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
+      </section>
+
+      <section>
+        <h2>6. 데이터 삭제</h2>
         <ul>
           <li>앱을 삭제하면 기기에 저장된 모든 데이터가 함께 삭제됩니다.</li>
-          <li>익명 사용 통계의 원본 기록은 서버 데이터베이스에 14일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자만 있어 특정 사용자의 통계를 찾을 수 없으므로 개별 삭제 요청은 처리할 수 없습니다.</li>
+          <li>익명 사용 통계의 원본 기록은 서버 데이터베이스에 14일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</li>
           <li>별도의 계정이 없으므로 탈퇴 절차는 필요하지 않습니다.</li>
+          <li>파기: 보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</li>
         </ul>
       </section>
 
       <section>
-        <h2>6. 아동 보호</h2>
+        <h2>7. 개인정보의 안전성 확보 조치</h2>
+        <p>전송 구간은 HTTPS로 암호화하고, 서버 데이터는 공개 키로 직접 읽을 수 없게 막고 정해진 서버 함수로만 다룹니다.</p>
+      </section>
+
+      <section>
+        <h2>8. 아동 보호</h2>
         <p>본 앱은 만 17세 미만의 사용자를 대상으로 하지 않습니다. 음주 관련 콘텐츠를 포함하고 있어 17+ 연령 등급으로 제공됩니다.</p>
       </section>
 
       <section>
-        <h2>7. 변경 사항</h2>
+        <h2>9. 변경 사항</h2>
         <p>본 방침이 변경될 경우 이 페이지를 통해 공지하며, 변경일을 상단에 표시합니다.</p>
       </section>
 
       <section>
-        <h2>8. 문의</h2>
-        <p>개인정보 관련 문의는 아래 이메일로 연락해 주세요.</p>
-        <p style="margin-top:8px"><strong>pilyeooong@gmail.com</strong></p>
+        <h2>10. 개인정보 보호책임자 및 문의</h2>
+        <p>개인정보 보호책임자: 맥스랩 운영자 · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+        <p style="margin-top:8px">개인정보 관련 문의는 위 이메일로 연락해 주세요.</p>
       </section>
     </div>
 
@@ -173,7 +190,7 @@
         </ul>
         <p style="margin-top:12px"><strong>2-2. Automatically collected information (advertising)</strong></p>
         <ul>
-          <li>The Google AdMob SDK may collect your device advertising identifier (IDFA/GAID) to serve ads.</li>
+          <li>The Google AdMob SDK may collect your device advertising identifier (IDFA/GAID) and diagnostic and performance data to serve ads.</li>
           <li>On iOS, App Tracking Transparency (ATT) consent is requested. Denying has no impact on app functionality.</li>
           <li>If you buy the no-ads purchase, the App does not start the ad SDK.</li>
         </ul>
@@ -212,28 +229,52 @@
       </section>
 
       <section>
-        <h2>5. Data Deletion</h2>
+        <h2>5. International Data Transfers</h2>
+        <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
+        <ul>
+          <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: anonymous usage statistics (usage events such as screen views and how often records are saved, with a random identifier). Purpose: understanding how the App is used and improving it.</li>
+          <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: device advertising identifier (IDFA/GAID), diagnostic and performance data. Purpose: serving ads.</li>
+        </ul>
+        <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in the "Data Deletion" section below; information processed by Google is governed by Google's policies.</p>
+        <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+      </section>
+
+      <section>
+        <h2>6. Data Deletion</h2>
         <ul>
           <li>Uninstalling the App deletes all data stored on your device.</li>
-          <li>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Because they carry only a random identifier, statistics cannot be traced to a specific user, so individual deletion requests cannot be processed.</li>
+          <li>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</li>
           <li>No account exists, so no account deletion process is needed.</li>
+          <li>Deletion of data: Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</li>
         </ul>
       </section>
 
       <section>
-        <h2>6. Children's Privacy</h2>
+        <h2>7. Security Measures</h2>
+        <p>Data in transit is encrypted with HTTPS, and server data cannot be read directly with the App's public key; it is handled only through designated server functions.</p>
+      </section>
+
+      <section>
+        <h2>8. Children's Privacy</h2>
         <p>This App is not intended for users under 17 years of age. It contains alcohol-related content and is rated 17+.</p>
       </section>
 
       <section>
-        <h2>7. Changes</h2>
+        <h2>9. Changes</h2>
         <p>Any changes to this policy will be posted on this page with the updated date shown at the top.</p>
       </section>
 
       <section>
-        <h2>8. Contact</h2>
-        <p>For privacy-related inquiries, please contact us at:</p>
-        <p style="margin-top:8px"><strong>pilyeooong@gmail.com</strong></p>
+        <h2>10. For Users in the EEA, UK and Switzerland (GDPR)</h2>
+        <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
+        <p style="margin-top:8px">Legal bases: we process data to provide the App's features and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Personalized ads and any other processing that requires consent are based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+        <p style="margin-top:8px">Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you.</p>
+      </section>
+
+      <section>
+        <h2>11. Privacy Officer and Contact</h2>
+        <p>Privacy officer: MaxLab operator · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+        <p style="margin-top:8px">For privacy-related inquiries, please contact us at the address above.</p>
       </section>
     </div>
   </div>

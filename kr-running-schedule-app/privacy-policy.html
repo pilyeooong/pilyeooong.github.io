@@ -16,8 +16,8 @@
     <div class="container">
         <h1>개인정보처리방침</h1>
         <p><strong>앱 이름:</strong> 러닝 캘린더</p>
-        <p><strong>개발자:</strong> pilyeooong</p>
-        <p><strong>최종 업데이트:</strong> 2026년 11월 19일</p>
+        <p><strong>개발자:</strong> 맥스랩</p>
+        <p><strong>시행일:</strong> 2026년 11월 29일</p>
 
         <h2>1. 수집하는 정보와 이용 목적</h2>
         <p>본 앱은 이름·이메일·전화번호 같은 개인 식별 정보를 묻거나 저장하지 않으며, 계정이 없습니다. 다만 아래의 익명 사용 통계와 광고(Google AdMob) 때문에 일부 정보가 기기 밖으로 전송됩니다.</p>
@@ -28,8 +28,8 @@
             <li>보내는 값: 앱이 만든 무작위 기기 식별자(광고 식별자·계정과 별개), 앱 버전, 플랫폼(iOS·Android), 이벤트 이름과 시각, 이벤트에 딸린 값(예: 표시된 광고의 종류·위치)</li>
             <li>보내지 않는 값: 검색어, 관심 대회 목록, 위치, 연락처</li>
             <li>이용 목적: 기능 사용 현황 분석과 앱 개선</li>
-            <li>보관: 원본 기록은 30일이 지나면 날짜별 건수로 합친 뒤 삭제하고, 그 뒤에는 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)만 남습니다.</li>
-            <li>무작위 식별자만으로는 개인을 알아볼 수 없어, 특정 사용자의 통계를 골라 열람·삭제해 드릴 수 없습니다.</li>
+            <li>보관: 원본 기록은 서버 데이터베이스에 14일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다.</li>
+            <li>무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</li>
         </ul>
 
         <h3>광고 (Google AdMob)</h3>
@@ -39,8 +39,9 @@
             <li>기기 정보(모델, OS 버전 등)</li>
             <li>대략적인 위치(IP 주소 기반)</li>
             <li>광고 상호작용(광고 노출·클릭)</li>
+            <li>진단·성능 데이터</li>
         </ul>
-        <p>iOS에서는 앱 추적 허용을 선택한 경우에만 맞춤형 광고를, 그렇지 않으면 비맞춤형 광고를 요청합니다. Android에서는 비맞춤형 광고를 요청합니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참조하시기 바랍니다. 광고 추적은 기기 설정(iOS: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적, Android: 설정 &gt; Google &gt; 광고)에서 제한할 수 있습니다.</p>
+        <p>iOS에서는 앱 추적 허용을 선택한 경우에만 맞춤형 광고를, 그렇지 않으면 비맞춤형 광고를 요청합니다. Android에서는 비맞춤형 광고를 요청합니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참조하시기 바랍니다. 광고 추적은 기기 설정(iOS: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적, Android: 설정 &gt; Google &gt; 광고)에서 제한할 수 있습니다. AdMob이 수집한 정보의 보관·삭제는 Google의 정책을 따릅니다.</p>
 
         <h2>2. 기기에 저장하는 정보</h2>
         <p>관심 대회 목록, 알림 예약, 통계 식별자는 사용자 기기에만 저장되며 앱을 삭제하면 함께 삭제됩니다. 이 중 통계 식별자만 위 익명 사용 통계와 함께 전송됩니다.</p>
@@ -56,14 +57,75 @@
         <h2>4. 제3자 제공 및 처리 위탁</h2>
         <p>본 앱은 사용자의 정보를 판매하지 않습니다. 광고 제공을 위해 위에 적은 정보가 Google(AdMob)에 의해 수집될 수 있고, 익명 사용 통계의 저장은 Supabase에 위탁합니다.</p>
 
-        <h2>5. 외부 링크</h2>
+        <h2>5. 개인정보의 국외 이전</h2>
+        <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
+        <ul>
+            <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 위 익명 사용 통계의 보내는 값(무작위 기기 식별자, 앱 버전, 플랫폼, 이벤트 이름과 시각, 이벤트에 딸린 값). 목적: 기능 사용 현황 분석과 앱 개선.</li>
+            <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자(IDFA/GAID), 기기 정보, 대략적인 위치(IP 주소 기반), 광고 상호작용, 진단·성능 데이터. 목적: 광고 제공과 측정.</li>
+        </ul>
+        <p>이전 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송합니다. 보유 기간: 위 "1. 수집하는 정보와 이용 목적" 절의 보관 기간 동안 보관하며, Google이 처리하는 정보는 Google의 정책에 따릅니다.</p>
+        <p>거부 방법과 영향: 국외 전송을 원하지 않으면 앱을 사용하지 않거나 삭제하시면 됩니다. 이 경우 앱의 기능을 이용할 수 없습니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
+
+        <h2>6. 개인정보의 파기</h2>
+        <p>보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
+
+        <h2>7. 개인정보의 안전성 확보 조치</h2>
+        <p>전송 구간은 HTTPS로 암호화하고, 서버 데이터는 공개 키로 직접 읽을 수 없게 막고 정해진 서버 함수로만 다룹니다.</p>
+
+        <h2>8. 외부 링크</h2>
         <p>앱 내에서 외부 웹사이트로 연결되는 링크가 있을 수 있습니다. 이러한 외부 사이트의 개인정보 처리는 해당 사이트의 정책을 따릅니다.</p>
 
-        <h2>6. 문의사항</h2>
-        <p>개인정보처리방침에 대한 문의사항이 있으시면 앱 스토어의 개발자 연락처를 통해 문의해 주세요.</p>
+        <h2>9. 아동의 개인정보</h2>
+        <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 
-        <h2>7. 정책 변경</h2>
-        <p>본 개인정보처리방침은 관련 법령 및 내부 정책에 따라 변경될 수 있습니다.</p>
+        <h2>10. 개인정보 보호책임자 및 문의</h2>
+        <p>개인정보 보호책임자: 맥스랩 운영자 · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+
+        <h2>11. 정책 변경</h2>
+        <p>본 개인정보처리방침은 관련 법령 및 내부 정책에 따라 변경될 수 있으며, 변경되면 이 페이지에 게시합니다.</p>
+        <hr>
+
+        <div lang="en">
+        <h1>Privacy Policy (English)</h1>
+        <p><strong>App:</strong> Running Calendar (러닝 캘린더) · <strong>Developer:</strong> MaxLab · <strong>Effective date:</strong> November 29, 2026</p>
+
+        <h2>1. Information We Collect and Why</h2>
+        <p>The App has no accounts and does not ask for or store your name, email address or phone number. Some information leaves your device because of the anonymous usage statistics and ads (Google AdMob) described below.</p>
+        <ul>
+            <li><strong>Anonymous usage statistics</strong> (stored in Supabase on our behalf): a random device identifier created by the App (separate from your advertising ID or any account), app version, platform (iOS/Android), event names and times, and values attached to events (for example the type and position of an ad shown). Search terms, your saved races, location and contacts are not sent. Purpose: analyzing feature usage and improving the App.</li>
+            <li><strong>Advertising (Google AdMob)</strong>: advertising identifier (IDFA/GAID), device information (model, OS version), approximate location (based on IP address), ad interactions (impressions, clicks), and diagnostic and performance data. On iOS, personalized ads are requested only if you allow app tracking; otherwise, and on Android, non-personalized ads are requested.</li>
+            <li><strong>On your device</strong>: your saved races, scheduled reminders and the statistics identifier are stored only on your device and are deleted when you delete the App.</li>
+        </ul>
+
+        <h2>2. Retention and Deletion</h2>
+        <p>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to these retention periods. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records). Data collected by Google AdMob is retained according to Google's policies.</p>
+        <p>Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
+
+        <h2>3. Third Parties and International Data Transfers</h2>
+        <p>We do not sell your information. The following information is transferred to and stored in other countries:</p>
+        <ul>
+            <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the anonymous usage statistics above. Purpose: usage analysis and app improvement.</li>
+            <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising information above. Purpose: serving and measuring ads (see the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>).</li>
+        </ul>
+        <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in Section 2. How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings (iOS: Settings &gt; Privacy &amp; Security &gt; Tracking; Android: Settings &gt; Google &gt; Ads).</p>
+
+        <h2>4. Security Measures</h2>
+        <p>Data in transit is encrypted with HTTPS, and server data cannot be read directly with the App's public key; it is handled only through designated server functions.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The App is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+        <h2>6. For Users in the EEA, UK and Switzerland (GDPR)</h2>
+        <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
+        <p>Legal bases: we process data to provide the App's features and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Personalized ads and any other processing that requires consent are based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+        <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you.</p>
+
+        <h2>7. Privacy Officer and Contact</h2>
+        <p>Privacy officer: MaxLab operator · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+
+        <h2>8. Changes</h2>
+        <p>Any changes to this policy will be posted on this page.</p>
+        </div>
     </div>
 </body>
 </html>
