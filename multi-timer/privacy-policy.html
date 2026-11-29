@@ -121,7 +121,7 @@
 
       <h2>8. 데이터 보관 및 삭제</h2>
       <p>타이머, 프리셋, 설정, 업데이트 안내 기록, 사용 통계 식별자는 기기 내에만 저장되며, 앱 삭제 시 자동으로 제거됩니다. 서버에는 1절의 익명 사용 통계만 저장됩니다.</p>
-      <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 14일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다). Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
+      <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 7일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다). Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
       <p>파기: 보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
 
       <h2>9. 개인정보의 안전성 확보 조치</h2>
@@ -190,7 +190,7 @@
 
       <h2>8. Data Retention and Deletion</h2>
       <p>Timers, presets, settings, the record of update notices shown, and the usage-statistics identifier are stored only on the device and are automatically deleted when the app is uninstalled. The only data stored on a server is the anonymous usage statistics described in Section 1.</p>
-      <p>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records). Data collected by Google AdMob is governed by Google's policies.</p>
+      <p>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records). Data collected by Google AdMob is governed by Google's policies.</p>
       <p>Deletion of data: Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
 
       <h2>9. Security Measures</h2>
@@ -264,7 +264,7 @@
 
       <h2>8. データの保管と削除</h2>
       <p>タイマー、プリセット、設定、アップデート案内の表示記録、利用統計の識別子はデバイス内にのみ保存され、アプリの削除時に自動的に消去されます。サーバーに保存されるのは、第1項の匿名の利用統計のみです。</p>
-      <p>匿名の利用統計の元の記録はサーバーのデータベースに14日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
+      <p>匿名の利用統計の元の記録はサーバーのデータベースに7日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
       <p>破棄：保管期間を過ぎたサーバーの記録は自動的に、復元できない方法で削除します。端末に保存されたデータはアプリを削除すると消去されます。</p>
 
       <h2>9. 安全管理措置</h2>

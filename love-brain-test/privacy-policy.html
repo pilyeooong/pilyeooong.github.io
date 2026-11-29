@@ -139,7 +139,7 @@
 
       <h2>7. 익명 사용 통계</h2>
       <p>앱 개선을 위해 익명 사용 통계(화면, 테스트 완주와 나온 유형·축 점수, 광고 표시)를 앱이 처음 실행될 때 만든 무작위 식별자, 앱 버전, 기기 시각과 함께 기록합니다. 고른 답은 보내지 않으며 이름·연락처·위치는 포함되지 않습니다. 이 데이터는 Supabase에 저장되며(처리 위탁), 그 밖의 제3자에게 제공하지 않습니다.</p>
-      <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 14일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</p>
+      <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 7일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</p>
       <p>파기: 보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
 
       <h2>8. 개인정보의 안전성 확보 조치</h2>
@@ -208,7 +208,7 @@
 
       <h2>7. Anonymous Usage Statistics</h2>
       <p>To improve the App, it records anonymous usage statistics (screens, test completion with the resulting type and axis scores, ad displays) together with a random identifier created on first launch, the app version and the device time. Your answer choices are not sent, and no name, contact details or location are included. This data is stored with Supabase (processing on our behalf) and is not shared with any other third party.</p>
-      <p>Raw anonymous usage records stay in the server database for 14 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
+      <p>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
       <p>Deletion of data: Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
 
       <h2>8. Security Measures</h2>
@@ -282,7 +282,7 @@
 
       <h2>7. 匿名の利用統計</h2>
       <p>アプリの改善のため、匿名の利用統計（画面、テストの完了と結果のタイプ・軸スコア、広告の表示）を、初回起動時に作成したランダムな識別子、アプリのバージョン、デバイスの時刻とともに記録します。選んだ回答は送信せず、氏名・連絡先・位置情報は含みません。このデータはSupabaseに保存され（処理の委託）、それ以外の第三者には提供しません。</p>
-      <p>匿名の利用統計の元の記録はサーバーのデータベースに14日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。</p>
+      <p>匿名の利用統計の元の記録はサーバーのデータベースに7日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。</p>
       <p>破棄：保管期間を過ぎたサーバーの記録は自動的に、復元できない方法で削除します。端末に保存されたデータはアプリを削除すると消去されます。</p>
 
       <h2>8. 安全管理措置</h2>
@@ -351,7 +351,7 @@
 
       <h2>7. 匿名使用统计</h2>
       <p>为了改进应用，应用会记录匿名使用统计（页面、测试完成情况以及得出的类型和各维度分数、广告展示），并附带首次启动时生成的随机标识符、应用版本和设备时间。不会发送你选择的答案，也不包含姓名、联系方式或位置。这些数据保存在 Supabase 中（委托处理），不会提供给其他第三方。</p>
-      <p>匿名使用统计的原始记录在服务器数据库中保留14天，之后以压缩文件形式移至不公开的存储空间（Supabase Storage）保管，并在收集之日起13个月后自动删除。不含标识符的按日汇总（事件数量和设备数量）在服务运营期间保留。随机标识符无法通过个人信息查找。删除应用后标识符随之消失，原始记录将按上述保留期限删除。如希望提前删除，请联系我们（如无法确定相关记录，可能无法处理）。</p>
+      <p>匿名使用统计的原始记录在服务器数据库中保留7天，之后以压缩文件形式移至不公开的存储空间（Supabase Storage）保管，并在收集之日起13个月后自动删除。不含标识符的按日汇总（事件数量和设备数量）在服务运营期间保留。随机标识符无法通过个人信息查找。删除应用后标识符随之消失，原始记录将按上述保留期限删除。如希望提前删除，请联系我们（如无法确定相关记录，可能无法处理）。</p>
       <p>销毁：超过保留期限的服务器记录会自动以无法恢复的方式删除。设备上保存的数据会在删除应用时一并删除。</p>
 
       <h2>8. 安全保护措施</h2>
@@ -420,7 +420,7 @@
 
       <h2>7. 匿名使用統計</h2>
       <p>為了改善應用程式，會記錄匿名使用統計（頁面、測驗完成情況以及得出的類型和各維度分數、廣告顯示），並附帶首次啟動時產生的隨機識別碼、應用程式版本和裝置時間。不會傳送你選擇的答案，也不包含姓名、聯絡方式或位置。這些資料儲存在 Supabase 中（委託處理），不會提供給其他第三方。</p>
-      <p>匿名使用統計的原始紀錄在伺服器資料庫中保留14天，之後以壓縮檔案形式移至不公開的儲存空間（Supabase Storage）保管，並於收集日起13個月後自動刪除。不含識別碼的每日彙總（事件數量與裝置數量）在服務營運期間保留。隨機識別碼無法透過個人資料查找。刪除應用程式後識別碼隨之消失，原始紀錄將依上述保留期間刪除。如希望提前刪除，請與我們聯絡（如無法確定相關紀錄，可能無法處理）。</p>
+      <p>匿名使用統計的原始紀錄在伺服器資料庫中保留7天，之後以壓縮檔案形式移至不公開的儲存空間（Supabase Storage）保管，並於收集日起13個月後自動刪除。不含識別碼的每日彙總（事件數量與裝置數量）在服務營運期間保留。隨機識別碼無法透過個人資料查找。刪除應用程式後識別碼隨之消失，原始紀錄將依上述保留期間刪除。如希望提前刪除，請與我們聯絡（如無法確定相關紀錄，可能無法處理）。</p>
       <p>銷毀：超過保留期間的伺服器紀錄會自動以無法復原的方式刪除。裝置上儲存的資料會在刪除應用程式時一併刪除。</p>
 
       <h2>8. 安全維護措施</h2>
@@ -489,7 +489,7 @@
 
       <h2>7. Estadisticas de Uso Anonimas</h2>
       <p>Para mejorar la App, se registran estadisticas de uso anonimas (pantallas, tests completados con el tipo y las puntuaciones por eje obtenidos, anuncios mostrados) junto con un identificador aleatorio creado en el primer inicio, la version de la app y la hora del dispositivo. No se envian las respuestas que eliges ni se incluye nombre, contacto o ubicacion. Estos datos se guardan en Supabase (tratamiento por encargo) y no se comparten con ningun otro tercero.</p>
-      <p>Los registros originales de estadisticas de uso anonimas permanecen 14 dias en la base de datos del servidor, luego se trasladan como archivos comprimidos a un almacenamiento privado (Supabase Storage) y se eliminan automaticamente 13 meses despues de su recopilacion; los totales diarios (numero de eventos y de dispositivos) sin identificadores se conservan mientras se preste el servicio. Los identificadores aleatorios no se pueden buscar a partir de informacion personal. Al eliminar la App, el identificador desaparece y los registros originales se eliminan segun los periodos de conservacion indicados arriba. Si deseas que se eliminen antes, contactanos (es posible que no podamos hacerlo si no podemos identificar los registros).</p>
+      <p>Los registros originales de estadisticas de uso anonimas permanecen 7 dias en la base de datos del servidor, luego se trasladan como archivos comprimidos a un almacenamiento privado (Supabase Storage) y se eliminan automaticamente 13 meses despues de su recopilacion; los totales diarios (numero de eventos y de dispositivos) sin identificadores se conservan mientras se preste el servicio. Los identificadores aleatorios no se pueden buscar a partir de informacion personal. Al eliminar la App, el identificador desaparece y los registros originales se eliminan segun los periodos de conservacion indicados arriba. Si deseas que se eliminen antes, contactanos (es posible que no podamos hacerlo si no podemos identificar los registros).</p>
       <p>Eliminacion: los registros del servidor cuyo periodo de conservacion ha terminado se eliminan automaticamente de forma que no se pueden recuperar. Los datos guardados en el dispositivo se eliminan al eliminar la App.</p>
 
       <h2>8. Medidas de Seguridad</h2>
@@ -558,7 +558,7 @@
 
       <h2>7. Estatisticas de Uso Anonimas</h2>
       <p>Para melhorar o App, sao registradas estatisticas de uso anonimas (telas, testes concluidos com o tipo e as pontuacoes por eixo obtidos, anuncios exibidos) junto com um identificador aleatorio criado na primeira abertura, a versao do app e o horario do dispositivo. As respostas escolhidas nao sao enviadas, e nenhum nome, contato ou localizacao e incluido. Esses dados sao armazenados no Supabase (processamento em nosso nome) e nao sao compartilhados com nenhum outro terceiro.</p>
-      <p>Os registros originais de estatisticas de uso anonimas ficam 14 dias no banco de dados do servidor, depois sao transferidos como arquivos compactados para um armazenamento privado (Supabase Storage) e excluidos automaticamente 13 meses apos a coleta; os totais diarios (numero de eventos e de dispositivos) sem identificadores sao mantidos enquanto o servico estiver em operacao. Identificadores aleatorios nao podem ser localizados a partir de informacoes pessoais. Ao excluir o App, o identificador desaparece e os registros originais sao excluidos de acordo com os periodos de retencao acima. Se quiser que sejam excluidos antes, entre em contato (talvez nao seja possivel se nao conseguirmos identificar os registros).</p>
+      <p>Os registros originais de estatisticas de uso anonimas ficam 7 dias no banco de dados do servidor, depois sao transferidos como arquivos compactados para um armazenamento privado (Supabase Storage) e excluidos automaticamente 13 meses apos a coleta; os totais diarios (numero de eventos e de dispositivos) sem identificadores sao mantidos enquanto o servico estiver em operacao. Identificadores aleatorios nao podem ser localizados a partir de informacoes pessoais. Ao excluir o App, o identificador desaparece e os registros originais sao excluidos de acordo com os periodos de retencao acima. Se quiser que sejam excluidos antes, entre em contato (talvez nao seja possivel se nao conseguirmos identificar os registros).</p>
       <p>Exclusao: os registros do servidor cujo periodo de retencao terminou sao excluidos automaticamente de forma que nao podem ser recuperados. Os dados armazenados no dispositivo sao excluidos ao excluir o App.</p>
 
       <h2>8. Medidas de Seguranca</h2>
@@ -627,7 +627,7 @@
 
       <h2>7. Statistiques d'Utilisation Anonymes</h2>
       <p>Pour ameliorer l'Application, des statistiques d'utilisation anonymes (ecrans, tests termines avec le type et les scores par axe obtenus, publicites affichees) sont enregistrees avec un identifiant aleatoire cree au premier lancement, la version de l'application et l'heure de l'appareil. Les reponses choisies ne sont pas envoyees, et aucun nom, coordonnee ou localisation n'est inclus. Ces donnees sont stockees chez Supabase (traitement pour notre compte) et ne sont communiquees a aucun autre tiers.</p>
-      <p>Les enregistrements bruts des statistiques d'utilisation anonymes restent 14 jours dans la base de donnees du serveur, puis sont transferes sous forme de fichiers compresses vers un stockage prive (Supabase Storage) et supprimes automatiquement 13 mois apres leur collecte ; les totaux quotidiens (nombre d'evenements et d'appareils) sans identifiants sont conserves pendant la duree d'exploitation du service. Les identifiants aleatoires ne peuvent pas etre retrouves a partir d'informations personnelles. Lorsque vous supprimez l'Application, l'identifiant disparait et les enregistrements d'origine sont supprimes selon les durees de conservation ci-dessus. Si vous souhaitez une suppression plus tot, contactez-nous (nous pourrions ne pas pouvoir le faire si nous ne pouvons pas identifier les enregistrements).</p>
+      <p>Les enregistrements bruts des statistiques d'utilisation anonymes restent 7 jours dans la base de donnees du serveur, puis sont transferes sous forme de fichiers compresses vers un stockage prive (Supabase Storage) et supprimes automatiquement 13 mois apres leur collecte ; les totaux quotidiens (nombre d'evenements et d'appareils) sans identifiants sont conserves pendant la duree d'exploitation du service. Les identifiants aleatoires ne peuvent pas etre retrouves a partir d'informations personnelles. Lorsque vous supprimez l'Application, l'identifiant disparait et les enregistrements d'origine sont supprimes selon les durees de conservation ci-dessus. Si vous souhaitez une suppression plus tot, contactez-nous (nous pourrions ne pas pouvoir le faire si nous ne pouvons pas identifier les enregistrements).</p>
       <p>Suppression : les enregistrements du serveur dont la duree de conservation est ecoulee sont supprimes automatiquement de maniere irreversible. Les donnees stockees sur l'appareil sont supprimees lorsque vous supprimez l'Application.</p>
 
       <h2>8. Mesures de Securite</h2>
@@ -696,7 +696,7 @@
 
       <h2>7. Anonyme Nutzungsstatistik</h2>
       <p>Zur Verbesserung der App werden anonyme Nutzungsstatistiken (Bildschirme, abgeschlossene Tests mit dem ermittelten Typ und den Achsenwerten, Werbeanzeigen) zusammen mit einer beim ersten Start erzeugten zufaelligen Kennung, der App-Version und der Geraetezeit aufgezeichnet. Die gewaehlten Antworten werden nicht gesendet, und Name, Kontaktdaten oder Standort sind nicht enthalten. Diese Daten werden bei Supabase gespeichert (Verarbeitung in unserem Auftrag) und an keine weiteren Dritten weitergegeben.</p>
-      <p>Die urspruenglichen Aufzeichnungen der anonymen Nutzungsstatistik bleiben 14 Tage in der Serverdatenbank, werden dann als komprimierte Dateien in einen nicht oeffentlichen Speicher (Supabase Storage) verschoben und 13 Monate nach der Erhebung automatisch geloescht; Tagessummen (Anzahl der Ereignisse und Geraete) ohne Kennungen bewahren wir auf, solange der Dienst betrieben wird. Zufaellige Kennungen koennen nicht anhand personenbezogener Daten gefunden werden. Wenn Sie die App loeschen, verschwindet die Kennung, und die urspruenglichen Eintraege werden gemaess den oben genannten Speicherfristen geloescht. Wenn Sie eine fruehere Loeschung wuenschen, kontaktieren Sie uns (dies ist moeglicherweise nicht moeglich, wenn wir die Eintraege nicht zuordnen koennen).</p>
+      <p>Die urspruenglichen Aufzeichnungen der anonymen Nutzungsstatistik bleiben 7 Tage in der Serverdatenbank, werden dann als komprimierte Dateien in einen nicht oeffentlichen Speicher (Supabase Storage) verschoben und 13 Monate nach der Erhebung automatisch geloescht; Tagessummen (Anzahl der Ereignisse und Geraete) ohne Kennungen bewahren wir auf, solange der Dienst betrieben wird. Zufaellige Kennungen koennen nicht anhand personenbezogener Daten gefunden werden. Wenn Sie die App loeschen, verschwindet die Kennung, und die urspruenglichen Eintraege werden gemaess den oben genannten Speicherfristen geloescht. Wenn Sie eine fruehere Loeschung wuenschen, kontaktieren Sie uns (dies ist moeglicherweise nicht moeglich, wenn wir die Eintraege nicht zuordnen koennen).</p>
       <p>Loeschung: Servereintraege, deren Speicherdauer abgelaufen ist, werden automatisch und nicht wiederherstellbar geloescht. Auf dem Geraet gespeicherte Daten werden beim Loeschen der App entfernt.</p>
 
       <h2>8. Sicherheitsmassnahmen</h2>
