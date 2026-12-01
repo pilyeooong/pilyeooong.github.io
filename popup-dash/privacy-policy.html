@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Dash! - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #2b2b2b; background: #fff8ec; padding: 20px; }
+    .container { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 40px 32px; border: 2px solid #f3d9a8; }
+    h1 { font-size: 24px; margin-bottom: 8px; color: #1d1d1d; }
+    h2 { font-size: 18px; margin-top: 32px; margin-bottom: 12px; color: #c2410c; border-bottom: 1px solid #f3e3c7; padding-bottom: 6px; }
+    p, li { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .date { font-size: 13px; color: #888; margin-bottom: 24px; }
+    .lang-switch { text-align: right; margin-bottom: 20px; }
+    .lang-switch a { font-size: 14px; color: #ea580c; text-decoration: none; margin-left: 12px; }
+    a { color: #ea580c; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="privacy-policy.html">English</a>
+      <a href="privacy-ko.html">한국어</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: December 1, 2026</p>
+
+    <p>This policy applies to the mobile app "Popup Dash!" (the "App"). The App does not require sign-up or login and does not collect your name, email address, phone number, or any other information that directly identifies you.</p>
+
+    <h2>1. Information Collected</h2>
+    <p>The App itself sends the following to its leaderboard server. None of it is linked to an account or to your identity.</p>
+    <ul>
+      <li>Random device identifier: the App creates a random identifier on your device for the leaderboards. It is not your advertising ID, not an account, and not linked to any other identifier.</li>
+      <li>Leaderboard records: the board (Daily Challenge or Endless), the date (Daily Challenge only), the game version of the run, the time you survived, and the number of mini games you cleared.</li>
+      <li>Run summary: to check that a record is genuine, the App also sends a short summary of the run (which mini games came up, their difficulty and how long each took). The server uses it only to recalculate and check the record and does not store it.</li>
+    </ul>
+    <p>When the server rejects a record, it keeps only a count per day, game version and reason, with no device identifier. The leaderboard server receives your network request, which technically includes your IP address; the App's database tables have no column for it and the App does not store it there.</p>
+    <p>Google AdMob, which the App uses to show ads, may automatically collect the following (see section 3):</p>
+    <ul>
+      <li>Advertising identifier (IDFA / Android advertising ID) — not used for tracking (non-personalized ads only)</li>
+      <li>Device information (model, OS version)</li>
+      <li>App usage data (ad impressions, clicks)</li>
+      <li>Diagnostic and performance data</li>
+      <li>IP address (for approximate location estimation)</li>
+    </ul>
+    <p>Purchases (Remove Ads) are processed by the App Store or Google Play. The App does not receive or store your payment details.</p>
+
+    <h2>2. Purpose of Use</h2>
+    <ul>
+      <li>Providing anonymous leaderboards for the Daily Challenge and Endless mode (device identifier, records)</li>
+      <li>Keeping the leaderboards fair by recalculating each record from its run summary</li>
+      <li>Serving non-personalized ads only; measuring ad performance (Google AdMob)</li>
+    </ul>
+
+    <h2>3. Third-Party Sharing and Processing</h2>
+    <p>Leaderboard records are stored with Supabase, a database hosting service, which acts as a processor on our behalf. They are not shared with any other third party.</p>
+    <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, see <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
+
+    <h2>4. International Data Transfers</h2>
+    <ul>
+      <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the random device identifier and leaderboard records in section 1 (the run summary is checked and not stored). Purpose: providing the anonymous leaderboards.</li>
+      <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising data in section 1. Purpose: serving non-personalized ads and measuring ad performance.</li>
+    </ul>
+    <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 7; information processed by Google is governed by Google's policies.</p>
+    <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+
+    <h2>5. What Others Can See</h2>
+    <p>The leaderboards show other players only your rank, your time, and a 4-character anonymous tag derived from your device identifier. Your device identifier itself is never shown, and no name or account is displayed.</p>
+
+    <h2>6. App Tracking Transparency (ATT)</h2>
+    <p>The App does not track users and does not request App Tracking Transparency (ATT) permission. Only non-personalized ads are requested, and the advertising identifier is not used for tracking.</p>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <ul>
+      <li>Daily Challenge records and rejected-record counts are deleted automatically after 30 days (a daily clean-up job).</li>
+      <li>Endless mode records are kept while the App is offered. To have yours deleted sooner, contact us with the 4-character tag shown next to your record (we may not be able to do so if we cannot identify the record).</li>
+      <li>On your device, the App stores settings, your best times, Daily Challenge status, a record waiting to be sent when you were offline, rating-prompt and update-prompt records, purchase status, and the random identifier. All of it is removed when you uninstall the App.</li>
+      <li>On Android, if you have turned on device backup, the system may include the App's on-device data in your Google account backup. This is managed by Android and Google, not by us.</li>
+      <li>Data collected by Google AdMob is governed by Google's policies.</li>
+    </ul>
+
+    <h2>8. Security Measures</h2>
+    <p>Data in transit is encrypted with HTTPS. Leaderboard records cannot be read directly with the App's public key; they are handled only through designated server functions.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>The App is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>10. Changes</h2>
+    <p>Any changes to this policy will be posted on this page together with a new effective date.</p>
+
+    <h2>11. For Users in the EEA, UK and Switzerland (GDPR)</h2>
+    <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
+    <p>Legal bases: we process data to provide the App's features and leaderboards on the basis of our legitimate interests (Art. 6(1)(f) GDPR).</p>
+    <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses a random identifier instead of accounts, we may not be able to identify records that belong to you.</p>
+
+    <h2>12. Privacy Officer and Contact</h2>
+    <p>Privacy officer: MaxLab operator · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+  </div>
+</body>
+</html>

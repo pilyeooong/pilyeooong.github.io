@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Dash! - 개인정보처리방침</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #2b2b2b; background: #fff8ec; padding: 20px; }
+    .container { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 40px 32px; border: 2px solid #f3d9a8; }
+    h1 { font-size: 24px; margin-bottom: 8px; color: #1d1d1d; }
+    h2 { font-size: 18px; margin-top: 32px; margin-bottom: 12px; color: #c2410c; border-bottom: 1px solid #f3e3c7; padding-bottom: 6px; }
+    p, li { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .date { font-size: 13px; color: #888; margin-bottom: 24px; }
+    .lang-switch { text-align: right; margin-bottom: 20px; }
+    .lang-switch a { font-size: 14px; color: #ea580c; text-decoration: none; margin-left: 12px; }
+    a { color: #ea580c; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="privacy-policy.html">English</a>
+      <a href="privacy-ko.html">한국어</a>
+    </div>
+
+    <h1>개인정보처리방침</h1>
+    <p class="date">시행일: 2026년 12월 1일</p>
+
+    <p>이 방침은 모바일 앱 「Popup Dash!」(이하 "앱")에 적용됩니다. 앱은 회원가입·로그인이 없으며 이름·이메일·전화번호 등 개인을 직접 알아볼 수 있는 정보를 수집하지 않습니다.</p>
+
+    <h2>1. 수집하는 항목</h2>
+    <p>앱이 직접 랭킹 서버로 보내는 정보는 아래와 같습니다. 어느 것도 계정이나 신원과 연결되지 않습니다.</p>
+    <ul>
+      <li>임의 기기 식별자: 랭킹을 위해 앱이 기기에서 만든 무작위 값입니다. 광고 ID나 계정이 아니며 다른 식별자와 연결하지 않습니다.</li>
+      <li>랭킹 기록: 보드(일일 도전·무한 모드), 날짜(일일 도전만), 판의 게임 버전, 버틴 시간, 넘긴 미니게임 수</li>
+      <li>판 요약: 기록이 정상인지 확인하려고 판의 짧은 요약(나온 미니게임, 난이도, 각각 걸린 시간)을 함께 보냅니다. 서버는 이것을 기록을 다시 계산해 확인하는 데만 쓰고 저장하지 않습니다.</li>
+    </ul>
+    <p>서버가 기록을 거절하면 날짜·게임 버전·사유별 건수만 남기며 기기 식별자는 남기지 않습니다. 랭킹 서버는 네트워크 요청을 받는 과정에서 기술적으로 IP 주소를 받지만, 앱의 데이터베이스 표에는 이를 저장하는 칸이 없고 저장하지 않습니다.</p>
+    <p>앱이 광고를 보여 주는 데 쓰는 Google AdMob은 아래 정보를 자동으로 수집할 수 있습니다(3항 참고).</p>
+    <ul>
+      <li>광고 식별자(IDFA / Android 광고 ID) — 추적에 쓰지 않음(비맞춤형 광고만 요청)</li>
+      <li>기기 정보(모델, OS 버전)</li>
+      <li>앱 사용 정보(광고 노출·클릭)</li>
+      <li>진단·성능 정보</li>
+      <li>IP 주소(대략적인 위치 추정)</li>
+    </ul>
+    <p>구매(광고 제거)는 App Store 또는 Google Play가 처리하며, 앱은 결제 정보를 받거나 저장하지 않습니다.</p>
+
+    <h2>2. 이용 목적</h2>
+    <ul>
+      <li>일일 도전·무한 모드 익명 랭킹 제공(기기 식별자, 기록)</li>
+      <li>판 요약으로 기록을 다시 계산해 공정한 랭킹 유지</li>
+      <li>비맞춤형 광고 제공과 광고 성과 측정(Google AdMob)</li>
+    </ul>
+
+    <h2>3. 제3자 제공 및 처리 위탁</h2>
+    <p>랭킹 기록은 데이터베이스 호스팅 서비스 Supabase에 저장되며, Supabase는 처리를 위탁받은 수탁자입니다. 그 밖의 제3자에게 제공하지 않습니다.</p>
+    <p>앱은 광고 표시를 위해 Google AdMob SDK를 사용합니다. Google의 정보 수집·이용은 <a href="https://policies.google.com/privacy?hl=ko" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요.</p>
+
+    <h2>4. 개인정보의 국외 이전</h2>
+    <ul>
+      <li><strong>Supabase Inc.</strong>(싱가포르 서버, AWS ap-southeast-1) — 이전 항목: 1항의 임의 기기 식별자와 랭킹 기록(판 요약은 확인만 하고 저장하지 않음). 목적: 익명 랭킹 제공.</li>
+      <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 1항의 광고 관련 정보. 목적: 비맞춤형 광고 제공과 광고 성과 측정.</li>
+    </ul>
+    <p>이전 시기·방법: 앱 이용 중 네트워크(HTTPS)로 전송. 보유 기간: 7항과 같으며, Google이 처리하는 정보는 Google 정책을 따릅니다.</p>
+    <p>거부 방법과 효과: 국외 이전을 원하지 않으면 앱을 이용하지 않거나 삭제하면 됩니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
+
+    <h2>5. 다른 사용자에게 보이는 정보</h2>
+    <p>랭킹에는 순위, 기록 시간, 기기 식별자에서 만든 4자리 익명 태그만 보입니다. 기기 식별자 자체와 이름·계정은 표시되지 않습니다.</p>
+
+    <h2>6. 앱 추적 투명성(ATT)</h2>
+    <p>앱은 사용자를 추적하지 않으며 앱 추적 투명성(ATT) 권한을 요청하지 않습니다. 비맞춤형 광고만 요청하고 광고 식별자를 추적에 쓰지 않습니다.</p>
+
+    <h2>7. 보유·이용 기간과 파기</h2>
+    <ul>
+      <li>일일 도전 기록과 거절 건수는 30일 뒤 매일 도는 정리 작업으로 자동 삭제됩니다.</li>
+      <li>무한 모드 기록은 앱을 제공하는 동안 보관합니다. 더 빨리 지우고 싶으면 기록 옆에 보이는 4자리 태그와 함께 연락해 주세요(기록을 특정할 수 없으면 삭제하지 못할 수 있습니다).</li>
+      <li>기기 안에는 설정, 최고 기록, 일일 도전 상태, 오프라인일 때 보내지 못한 기록, 평점 요청·업데이트 안내 기록, 구매 상태, 임의 기기 식별자를 저장하며, 앱을 삭제하면 모두 지워집니다.</li>
+      <li>Android에서 기기 백업을 켜 두었다면 시스템이 앱의 기기 데이터를 Google 계정 백업에 포함할 수 있습니다. 이는 Android와 Google이 관리합니다.</li>
+      <li>Google AdMob이 수집한 정보는 Google 정책을 따릅니다.</li>
+    </ul>
+
+    <h2>8. 안전성 확보 조치</h2>
+    <p>전송 구간은 HTTPS로 암호화되며, 랭킹 기록은 앱의 공개 키로 직접 읽을 수 없고 지정된 서버 함수로만 처리됩니다.</p>
+
+    <h2>9. 아동의 개인정보</h2>
+    <p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+    <h2>10. 이용자의 권리와 행사 방법</h2>
+    <p>이용자는 자신의 개인정보 열람·정정·삭제·처리정지를 요구할 수 있으며, 아래 연락처로 요청하면 지체 없이 조치합니다. 앱이 계정 대신 임의 식별자를 쓰므로 본인 기록을 특정하지 못할 수 있습니다.</p>
+
+    <h2>11. 방침의 변경</h2>
+    <p>방침이 바뀌면 이 페이지에 새 시행일과 함께 알립니다.</p>
+
+    <h2>12. 개인정보 보호책임자 및 연락처</h2>
+    <p>개인정보 보호책임자: MaxLab 운영자 · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
+  </div>
+</body>
+</html>
