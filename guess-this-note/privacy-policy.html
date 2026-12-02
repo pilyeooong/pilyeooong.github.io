@@ -73,7 +73,7 @@
       </div>
 
       <h1>개인정보처리방침</h1>
-      <p class="date">시행일: 2026년 3월 8일 · 개정일: 2026년 11월 29일</p>
+      <p class="date">시행일: 2026년 3월 8일 · 개정일: 2026년 12월 2일</p>
 
       <p>「이 음 맞춰봐」(이하 "앱")는 이용자의 개인정보를 소중히 여기며, 관련 법령에 따라 처리합니다. 본 방침은 앱이 어떤 정보를 수집하고 어떻게 활용하는지 안내합니다.</p>
 
@@ -93,6 +93,12 @@
         <li>앱이 이 용도로 따로 생성한 무작위 식별자 (광고 식별자와 연결되지 않음)</li>
         <li>Pro 구매 여부와 구매 직전에 연 화면, Pro 화면을 연 지점 (익명 — 결제 정보는 보내지 않음, iOS에서만)</li>
       </ul>
+      <p>「기록 도전」 순위표를 위해 판이 끝나면 앱이 아래 정보를 서버로 보냅니다. 이름·이메일 같은 정보는 받지 않습니다.</p>
+      <ul>
+        <li>앱이 순위표용으로 따로 생성한 무작위 식별자 (사용 통계용 식별자·광고 식별자와 연결되지 않음)</li>
+        <li>기록 도전 점수, 플랫폼(iOS·Android), 기록한 주, 기록을 갱신한 시각</li>
+        <li>한 판에 걸린 시간 — 비정상적인 점수를 거르는 데만 쓰고 저장하지 않음</li>
+      </ul>
 
       <h2>2. 정보의 이용 목적</h2>
       <ul>
@@ -100,16 +106,18 @@
         <li>광고 성과 측정 및 서비스 개선</li>
         <li>앱 이용 방식 파악·개선(익명 사용 통계)</li>
         <li>구매 흐름 파악·개선(익명 구매 기록)</li>
+        <li>익명 순위표 제공(이번 주·전체 순위)</li>
       </ul>
 
       <h2>3. 제3자 제공</h2>
       <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요.</p>
-      <p>익명 사용 통계는 데이터베이스 호스팅 서비스 Supabase에 저장됩니다(처리 위탁). 그 밖의 제3자에게 제공하지 않습니다.</p>
+      <p>익명 사용 통계와 순위표 기록은 데이터베이스 호스팅 서비스 Supabase에 저장됩니다(처리 위탁). 그 밖의 제3자에게 제공하지 않습니다.</p>
+      <p>순위표에서 다른 이용자에게 보이는 것은 무작위 식별자에서 만든 4자리 태그(예: #A3F2)와 점수, 순위뿐입니다. 식별자 자체는 공개하지 않습니다.</p>
 
       <h2>4. 개인정보의 국외 이전</h2>
       <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 1절의 익명 사용 통계(사용한 기능·모드, 테스트·레슨 결과, 플랫폼, 앱 버전, 기기 시각, 무작위 식별자, iOS의 Pro 구매 여부와 관련 화면). 목적: 앱 이용 방식과 구매 흐름 파악·개선.</li>
+        <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 1절의 익명 사용 통계(사용한 기능·모드, 테스트·레슨 결과, 플랫폼, 앱 버전, 기기 시각, 무작위 식별자, iOS의 Pro 구매 여부와 관련 화면), 1절의 순위표 기록(순위표용 무작위 식별자, 기록 도전 점수, 플랫폼, 기록한 주, 갱신 시각). 목적: 앱 이용 방식과 구매 흐름 파악·개선, 익명 순위표 제공.</li>
         <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자, 기기 정보, 앱 사용 데이터(광고 노출·클릭 등), IP 주소, 진단·성능 데이터. 목적: 광고 제공과 광고 성과 측정.</li>
       </ul>
       <p>이전 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송합니다. 보유 기간: 아래 "데이터 보관 및 삭제" 절에 적은 기간 동안 보관하며, Google이 처리하는 정보는 Google의 정책에 따릅니다.</p>
@@ -120,7 +128,8 @@
 
       <h2>6. 데이터 보관 및 삭제</h2>
       <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 7일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</p>
-      <p>기기에는 설정(언어·악기·테마·알림 시각), 테스트·오늘의 도전 기록과 통계·연속 일수·업적, 레슨 진도, 평점 요청·업데이트 안내 표시 기록, Pro 구매 상태, 사용 통계용 무작위 식별자가 저장되며, 모두 앱 삭제 시 지워집니다. Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
+      <p>순위표 기록은 이번 주 순위의 경우 그 주가 끝나고 8주 뒤에, 전체 순위의 경우 마지막으로 기록을 갱신하고 24개월 뒤에 자동으로 삭제합니다. 그 전에 삭제를 원하시면 앱 순위표의 본인 항목에 표시되는 4자리 태그를 적어 아래 이메일 주소로 요청해 주세요.</p>
+      <p>기기에는 설정(언어·악기·테마·알림 시각), 테스트·오늘의 도전 기록과 통계·연속 일수·업적, 레슨 진도, 기록 도전 최고 기록, 평점 요청·업데이트 안내 표시 기록, Pro 구매 상태, 사용 통계용·순위표용 무작위 식별자가 저장되며, 모두 앱 삭제 시 지워집니다. Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
       <p>파기: 보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
 
       <h2>7. 개인정보의 안전성 확보 조치</h2>
@@ -141,7 +150,7 @@
     <!-- English -->
     <div id="en">
       <h1>Privacy Policy</h1>
-      <p class="date">Effective date: March 8, 2026 · Last updated: November 29, 2026</p>
+      <p class="date">Effective date: March 8, 2026 · Last updated: December 2, 2026</p>
 
       <p>"Guess this note" (the "App") values your privacy and processes your information in accordance with applicable laws. This policy explains what information is collected and how it is used.</p>
 
@@ -161,6 +170,12 @@
         <li>A random identifier created by the App only for this purpose (not linked to advertising identifiers)</li>
         <li>Whether Pro was purchased, the screen opened just before the purchase, and where the Pro screen was opened (anonymous — no payment details are sent; iOS only)</li>
       </ul>
+      <p>For the Endless leaderboards, the App sends the following to our server when a run ends. No name, email or other contact details are collected.</p>
+      <ul>
+        <li>A random identifier created by the App only for the leaderboards (not linked to the usage statistics identifier or advertising identifiers)</li>
+        <li>Endless score, platform (iOS or Android), the week in which the score was set, and the time the record was last improved</li>
+        <li>How long the run took — used only to filter out abnormal scores and not stored</li>
+      </ul>
 
       <h2>2. Purpose of Use</h2>
       <ul>
@@ -168,16 +183,18 @@
         <li>Measuring ad performance and improving services</li>
         <li>Understanding and improving how the App is used (anonymous usage statistics)</li>
         <li>Understanding and improving the purchase flow (anonymous purchase history)</li>
+        <li>Providing anonymous leaderboards (this week and all time)</li>
       </ul>
 
       <h2>3. Third-Party Sharing</h2>
       <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
-      <p>Anonymous usage statistics are stored with Supabase, a database hosting service, acting as a processor. They are not shared with any other third party.</p>
+      <p>Anonymous usage statistics and leaderboard records are stored with Supabase, a database hosting service, acting as a processor. They are not shared with any other third party.</p>
+      <p>Other users see only a 4-character tag derived from the random identifier (for example, #A3F2), the score and the rank on the leaderboards. The identifier itself is never shown.</p>
 
       <h2>4. International Data Transfers</h2>
       <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the anonymous usage statistics in Section 1 (features and modes used, test and lesson results, platform, app version, device time, the random identifier, and on iOS whether Pro was purchased and the related screens). Purpose: understanding and improving how the App and the purchase flow are used.</li>
+        <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the anonymous usage statistics in Section 1 (features and modes used, test and lesson results, platform, app version, device time, the random identifier, and on iOS whether Pro was purchased and the related screens), and the leaderboard records in Section 1 (the leaderboard random identifier, Endless score, platform, week and time last improved). Purpose: understanding and improving how the App and the purchase flow are used, and providing anonymous leaderboards.</li>
         <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: advertising identifiers, device information, app usage data (ad impressions, clicks), IP address, diagnostic and performance data. Purpose: serving ads and measuring ad performance.</li>
       </ul>
       <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in the "Data Retention and Deletion" section below; information processed by Google is governed by Google's policies.</p>
@@ -188,7 +205,8 @@
 
       <h2>6. Data Retention and Deletion</h2>
       <p>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
-      <p>The device stores settings (language, instrument, theme, reminder time), test and daily challenge records and statistics, streak, achievements, lesson progress, records of rating and update prompts shown, Pro purchase status, and the random identifier for usage statistics. All of these are deleted when the App is uninstalled. Data collected by Google AdMob is governed by Google's policies.</p>
+      <p>Leaderboard records are deleted automatically: weekly records 8 weeks after that week ends, and all-time records 24 months after the record was last improved. To have yours deleted sooner, email us the 4-character tag shown on your row of the in-app leaderboard.</p>
+      <p>The device stores settings (language, instrument, theme, reminder time), test and daily challenge records and statistics, streak, achievements, lesson progress, your Endless best score, records of rating and update prompts shown, Pro purchase status, and the random identifiers for usage statistics and the leaderboards. All of these are deleted when the App is uninstalled. Data collected by Google AdMob is governed by Google's policies.</p>
       <p>Deletion of data: Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
 
       <h2>7. Security Measures</h2>
@@ -214,7 +232,7 @@
     <!-- 日本語 -->
     <div id="ja">
       <h1>プライバシーポリシー</h1>
-      <p class="date">施行日: 2026年3月8日 · 改定日: 2026年11月29日</p>
+      <p class="date">施行日: 2026年3月8日 · 改定日: 2026年12月2日</p>
 
       <p>「この音当ててみて」（以下「アプリ」）は、ユーザーのプライバシーを大切にし、関連法令に従って取り扱います。本ポリシーは、アプリがどのような情報を収集し、どのように利用するかをご案内します。</p>
 
@@ -234,6 +252,12 @@
         <li>アプリがこの目的のためだけに生成したランダムな識別子（広告識別子とは連携しません）</li>
         <li>Proの購入有無、購入直前に開いた画面、Pro画面を開いた場所（匿名 — 決済情報は送信しません。iOSのみ）</li>
       </ul>
+      <p>「エンドレス」のランキングを提供するため、プレイ終了時にアプリが以下の情報をサーバーに送信します。氏名やメールアドレスなどの連絡先情報は収集しません。</p>
+      <ul>
+        <li>アプリがランキング用に別途生成したランダムな識別子（利用統計用の識別子や広告識別子とは紐付けません）</li>
+        <li>エンドレスのスコア、プラットフォーム（iOS・Android）、記録した週、記録を更新した日時</li>
+        <li>1回のプレイにかかった時間 — 異常なスコアを除外するためにのみ使用し、保存しません</li>
+      </ul>
 
       <h2>2. 利用目的</h2>
       <ul>
@@ -241,16 +265,18 @@
         <li>広告効果の測定およびサービスの改善</li>
         <li>アプリの利用状況の把握・改善（匿名の利用統計）</li>
         <li>購入フローの把握・改善（匿名の購入履歴）</li>
+        <li>匿名ランキングの提供（今週・全期間）</li>
       </ul>
 
       <h2>3. 第三者提供</h2>
       <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。Googleのデータ収集と利用の詳細については、<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>をご参照ください。</p>
-      <p>匿名の利用統計は、データベースホスティングサービスSupabaseに保存されます（処理の委託）。その他の第三者には提供しません。</p>
+      <p>匿名の利用統計とランキングの記録は、データ処理の委託先であるデータベースホスティングサービスのSupabaseに保存します。その他の第三者には提供しません。</p>
+      <p>ランキングでほかの利用者に表示されるのは、ランダムな識別子から作った4文字のタグ（例：#A3F2）とスコア、順位だけです。識別子そのものは公開しません。</p>
 
       <h2>4. 個人情報の国外移転</h2>
       <p>アプリの機能と広告を提供するため、以下の情報が国外へ送信・保管されます。</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>（サーバー所在地：シンガポール、AWS ap-southeast-1）— 移転する項目：第1項の匿名の利用統計（使用した機能・モード、テスト・レッスンの結果、プラットフォーム、アプリのバージョン、端末の時刻、ランダムな識別子、iOSでのProの購入有無と関連画面）。目的：アプリの利用状況と購入フローの把握・改善。</li>
+        <li><strong>Supabase Inc.</strong>（サーバー所在地：シンガポール、AWS ap-southeast-1）— 移転する項目：第1項の匿名の利用統計（使用した機能・モード、テスト・レッスンの結果、プラットフォーム、アプリのバージョン、端末の時刻、ランダムな識別子、iOSでのProの購入有無と関連画面）、第1項のランキングの記録（ランキング用のランダムな識別子、エンドレスのスコア、プラットフォーム、記録した週、更新日時）。目的：アプリの利用状況と購入フローの把握・改善、匿名ランキングの提供。</li>
         <li><strong>Google LLC</strong>（米国）— Google AdMob：移転する項目：広告識別子、デバイス情報、アプリ利用データ（広告表示・クリック等）、IPアドレス、診断・パフォーマンスデータ。目的：広告の配信と広告効果の測定。</li>
       </ul>
       <p>移転の時期・方法：アプリの利用中にネットワーク（HTTPS）で送信します。保管期間：下記「データの保管と削除」に記載の期間保管し、Google が処理する情報は Google のポリシーに従います。</p>
@@ -261,7 +287,8 @@
 
       <h2>6. データの保管と削除</h2>
       <p>匿名の利用統計の元の記録はサーバーのデータベースに7日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。</p>
-      <p>端末には、設定（言語・楽器・テーマ・通知時刻）、テスト・デイリーチャレンジの記録と統計・連続日数・実績、レッスンの進捗、評価依頼・アップデート案内の表示記録、Proの購入状態、利用統計用のランダムな識別子が保存され、すべてアプリの削除時に消去されます。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
+      <p>ランキングの記録は、週間ランキングについては対象の週の終了から8週間後に、全期間ランキングについては最後に記録を更新してから24か月後に自動的に削除します。それより前の削除をご希望の場合は、アプリ内のランキングでご自身の記録に表示される4文字のタグを添えて、下記のメールアドレスまでご連絡ください。</p>
+      <p>端末には、設定（言語・楽器・テーマ・通知時刻）、テスト・デイリーチャレンジの記録と統計・連続日数・実績、レッスンの進捗、エンドレスのベスト記録、評価依頼・アップデート案内の表示記録、Proの購入状態、利用統計用・ランキング用のランダムな識別子が保存され、すべてアプリの削除時に消去されます。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
       <p>破棄：保管期間を過ぎたサーバーの記録は自動的に、復元できない方法で削除します。端末に保存されたデータはアプリを削除すると消去されます。</p>
 
       <h2>7. 安全管理措置</h2>
