@@ -16,10 +16,10 @@
         <h1>Privacy Policy</h1>
         <p><strong>App Name:</strong> Schulte Table - Focus Test</p>
         <p><strong>Developer:</strong> MaxLab</p>
-        <p><strong>Last Updated:</strong> December 4, 2026</p>
+        <p><strong>Last Updated:</strong> December 6, 2026</p>
 
         <h2>1. Personal Information Collection</h2>
-        <p>This app <strong>does not collect information that directly identifies you</strong>, such as your name or contact details. No account registration, sign-in, or contact details are required. The only data sent to a server is the anonymous leaderboard record and the anonymous usage statistics, both described in section 3.</p>
+        <p>This app <strong>does not collect information that directly identifies you</strong>, such as your name or contact details. No account registration, sign-in, or contact details are required. The only data the app itself sends off your device is the anonymous leaderboard record (Supabase) and the anonymous usage statistics (Google Analytics for Firebase), both described in section 3. Data collected for ads is described in section 4.</p>
 
         <h2>2. Local Data Storage</h2>
         <p>The app stores the following information locally on your device (using AsyncStorage). Except for the leaderboard record and the anonymous usage statistics in section 3, this data never leaves your device:</p>
@@ -31,7 +31,8 @@
             <li>Your last rank on each leaderboard board (used to show how many places you moved up) and the medals you have earned</li>
             <li>Pro purchase status (iOS only — the Android version has no in-app purchase)</li>
             <li>A random leaderboard identifier (see section 3)</li>
-            <li>A random identifier for anonymous usage statistics (see section 3)</li>
+            <li>An app instance ID created by Google Analytics for Firebase for anonymous usage statistics (see section 3)</li>
+            <li>Whether this install already used the app before version 1.7.1 (a 0 or 1 value sent with the usage statistics, see section 3)</li>
         </ul>
         <p>Uninstalling the app removes all locally stored data.</p>
 
@@ -46,16 +47,18 @@
         <p>Leaderboard records are stored using <strong>Supabase</strong>, a cloud database service (<a href="https://supabase.com/privacy">https://supabase.com/privacy</a>). Because the identifier is not linked to you, we cannot look up your record from any personal information; you may request deletion by contacting the address in section 11; if we can identify the record from details such as the 4-character tag shown next to your entry, your time and the date, we will delete it. If the server is unreachable, the game works normally and no data is sent.</p>
 
         <h3>Anonymous usage statistics</h3>
-        <p>To improve the app, it sends part of its usage anonymously to our server (since 1.4.0). What is sent:</p>
+        <p>To improve the app, it sends part of its usage anonymously. Since version 1.7.1 this goes to <strong>Google Analytics for Firebase</strong> (Google LLC). What is sent:</p>
         <ul>
-            <li>That the app was opened</li>
+            <li>That the app was used (app starts and sessions, recorded automatically by Google Analytics)</li>
             <li>For each finished round: its type (regular or Daily), grid size, completion time, whether it counts for the world board, and whether Pro was active when it ended</li>
             <li>That the round setup sheet on the home screen was opened</li>
             <li>That the Pro screen was shown and where it was opened from (iOS)</li>
-            <li>Completed purchases — the product name only, with no payment information (iOS)</li>
+            <li>Completed purchases — the product ID, name and price, with no payment information (iOS)</li>
             <li>That a full-screen ad (interstitial or app open) was shown and at which point, and, when the app starts without an app open ad, the reason and how long it waited</li>
+            <li>Whether this install already used the app before version 1.7.1 (to tell new installs from updates)</li>
         </ul>
-        <p>Sent along with it: the platform (iOS or Android), the app version, and a <strong>random identifier</strong> the app creates for this purpose (separate from the leaderboard identifier). This information is not linked to any account, name or advertising identifier and cannot identify you. <strong>Purpose:</strong> analysing how the app is used (ads shown, rounds played, app opens). <strong>Storage:</strong> Supabase (the same service as the leaderboard above). <strong>Retention:</strong> Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
+        <p>Sent along with it: an <strong>app instance ID</strong> that Google Analytics creates for this install, the platform (iOS or Android), the app version, the device model, OS version and language, and an approximate region (country and city) that Google Analytics derives from your IP address (Google Analytics does not store the IP address itself). The app does not send the advertising identifier (IDFA or Android advertising ID) or the iOS vendor identifier (IDFV) to Google Analytics, does not link the usage statistics to the advertising ID, and does not set a user ID; ad-related storage and ad personalization are turned off for these statistics. This information is not linked to any account or name and cannot identify you. <strong>Purpose:</strong> analysing how the app is used (rounds played, sessions, ads shown, the Pro screen). <strong>Storage:</strong> Google Analytics for Firebase (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). <strong>Retention:</strong> event-level data is deleted automatically after 2 months (our Google Analytics setting); aggregated reports (counts per day) are kept according to Google's policies. When you delete the App, the app instance ID disappears from your device. If you would like the records deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
+        <p><strong>Versions 1.4.0 to 1.7.0</strong> sent the same kind of usage statistics to our server instead, with a random identifier separate from the leaderboard identifier, stored using Supabase like the leaderboard records above. Those records are kept as follows: raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When version 1.7.1 or later first starts, it deletes that old random identifier from your device.</p>
 
         <h2>4. Advertising</h2>
         <p>This app uses <strong>Google AdMob</strong> to display banner, interstitial, native and app open advertisements. AdMob may collect device-level data such as:</p>
@@ -76,24 +79,26 @@
         <p>The app uses the following third-party services:</p>
         <ul>
             <li><strong>Google AdMob</strong> — for displaying advertisements</li>
-            <li><strong>Supabase</strong> — for storing anonymous leaderboard records and anonymous usage statistics</li>
+            <li><strong>Supabase</strong> — for storing anonymous leaderboard records (and the anonymous usage statistics sent by versions 1.4.0 to 1.7.0)</li>
+            <li><strong>Google Analytics for Firebase</strong> — for analysing how the app is used (anonymous usage statistics, since version 1.7.1)</li>
             <li><strong>Apple App Store</strong> — for processing the optional Pro purchase on iOS; we do not receive payment details</li>
         </ul>
 
         <h2>7. International Data Transfers</h2>
         <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
         <ul>
-            <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: leaderboard records (random identifier, board, completion time and mistake count) and anonymous usage statistics (section 3). Purpose: operating the world leaderboard and analysing how the app is used.</li>
+            <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: leaderboard records (random identifier, board, completion time and mistake count) and the anonymous usage statistics sent by versions 1.4.0 to 1.7.0 (section 3). Purpose: operating the world leaderboard and analysing how the app is used.</li>
+            <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase: Data: app instance ID, the usage events in section 3, device model, OS version and language, app version, approximate region derived from the IP address, and purchase details on iOS (product ID, name and price). Purpose: analysing how the app is used. Retention: event-level data 2 months.</li>
             <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising data in section 4 (advertising identifier, IP address, device type and OS version, general location, ad interaction data, diagnostic and performance data). Purpose: serving ads.</li>
         </ul>
-        <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 3 ("Anonymous World Leaderboard"); information processed by Google is governed by Google's policies.</p>
+        <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 3 ("Anonymous World Leaderboard" and "Anonymous usage statistics"); information processed by Google is otherwise governed by Google's policies.</p>
         <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
 
         <h2>8. Deletion of Data</h2>
         <p>Server records are deleted in a way that cannot be restored when their retention period ends; records with a fixed retention period (such as usage statistics) are deleted automatically. Data stored on your device is deleted when you delete the App.</p>
 
         <h2>9. Data Security (Security Measures)</h2>
-        <p>Leaderboard records contain only a random identifier, board, time and mistake count, and usage statistics only the items listed in section 3. Data in transit is encrypted with HTTPS, and records about users on the server cannot be read directly with the App's public key; they are handled only through designated server functions.</p>
+        <p>Leaderboard records contain only a random identifier, board, time and mistake count, and usage statistics only the items listed in section 3. Data in transit is encrypted with HTTPS. Leaderboard records on our server cannot be read directly with the App's public key; they are handled only through designated server functions. Usage statistics in Google Analytics can be viewed only by the developer's account.</p>
 
         <h2>10. For Users in the EEA, UK and Switzerland (GDPR)</h2>
         <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
