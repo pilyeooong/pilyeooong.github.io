@@ -26,18 +26,20 @@
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: December 1, 2026</p>
+    <p class="date">Effective date: December 7, 2026</p>
 
     <p>This policy applies to the mobile app "Zero Hour City" (the "App"). The App does not require sign-up or login and does not collect your name, email address, phone number, or any other information that directly identifies you.</p>
 
     <h2>1. Information Collected</h2>
     <p>The App itself collects the following. None of it is linked to an account or to your identity.</p>
     <ul>
-      <li>Random device identifiers: the App creates random identifiers on your device (one for anonymous usage statistics, one for the daily leaderboard). They are not your advertising ID, not an account, and not linked to any other identifier.</li>
-      <li>Leaderboard records (Daily Run only): the date and generator version of the run, seconds survived, amount of armor broken, number of bosses defeated, and a score the server calculates from those values.</li>
-      <li>Anonymous usage statistics: events such as session start, run starts (mode, area and character), run results (mode, time survived, armor broken, missed targets, marks, bosses defeated, cause of defeat, starting character and main weapon), the number of supply boxes tapped in a run by type and the number missed (in the second area, also enemies knocked out by the train and times the train hit you), tutorial completion, level-up choices, Locked Box grade and opening, evolutions and unlocks, Daily Run starts, share-button taps, opening a shared link, resuming a run, ads shown (type only), opening the purchase screen, whether the purchase was completed (product ID only; no payment details), and runs the leaderboard server rejected (reason and time rounded to the minute). Each event also carries the platform (iOS or Android), the app version, and the device time.</li>
+      <li>Random device identifier: the App creates a random identifier on your device for the leaderboards. It is not your advertising ID, not an account, and not linked to any other identifier. (Version 1.0.x also created a second random identifier for the anonymous usage statistics described below.)</li>
+      <li>Leaderboard records (all runs, regular and Daily): what the App sends when a run ends is the random identifier, the generator version, the run type (regular or Daily), seconds survived, amount of armor broken, number of bosses defeated, the total of the Night Store upgrade levels used in that run, for a Daily Run its date, and how many seconds have passed since the run ended (not your device clock time). The server stores these together with a score it calculates from them, the date of the run, the start and end times of the run (calculated on the server), and the time span of your latest run, which it uses only to reject overlapping runs.</li>
+      <li>Anonymous usage statistics, version 1.1.0 and later (Google Analytics for Firebase, described below): events such as run starts (mode, area and character), run results (mode, time survived, cause of defeat, level reached, evolutions, whether you revived), level-up choices, Locked Box grade and opening, Night Store purchases, tutorial completion, the Gold Draw, Daily Run starts, share-button taps, opening a shared link, leaderboard views, resuming a run, ads shown (type only), opening the purchase screen, whether the purchase was completed (product ID only; no payment details), and runs the leaderboard server rejected (reason only). These events are sent to Google together with the platform (iOS or Android), the app version, device model and OS version, and an approximate location (country and city) that Google derives from your IP address.</li>
+      <li>Anonymous usage statistics, version 1.0.x only (stored with Supabase): events such as session start, run starts, run results, level-up choices, ads shown (type only), whether a purchase was completed (product ID only), and runs the leaderboard server rejected, each with the platform, the app version and the device time, linked only to the second random identifier. Version 1.1.0 no longer sends these.</li>
+      <li>Error reports (Sentry): when the App crashes or runs into an error, it sends a report so we can find and fix the problem. A report contains the error type and where in the App's code it happened (stack trace), the App version and build number, device information and state (device model, OS version, memory and free storage), language and time zone, and, where applicable, the error code Game Center or Google Play Games returned when game save linking failed, the status code returned when our server rejected a leaderboard submission, or the error code the store returned when a purchase failed. It does not contain the random identifier, your tag, run records, your gold, or your Game Center or Google Play Games player ID or nickname. We have set Sentry not to store IP addresses. A report about a crash is sent the next time you open the App.</li>
     </ul>
-    <p>The leaderboard server and the statistics server receive your network request, which technically includes your IP address. The App's database tables have no column for it and the App does not store it there.</p>
+    <p>The leaderboard server and (in version 1.0.x) the statistics server receive your network request, which technically includes your IP address. The App's database tables have no column for it and the App does not store it there. Google (usage statistics) and Sentry (error reports) also receive your IP address with each request: Google uses it only to derive an approximate location and does not store the IP address in Google Analytics, and Sentry is set not to store it.</p>
     <p>Google AdMob, which the App uses to show ads, may automatically collect the following (see section 3):</p>
     <ul>
       <li>Advertising identifier (IDFA / Android advertising ID) — not used for tracking (non-personalized ads only)</li>
@@ -49,44 +51,50 @@
 
     <h2>2. Purpose of Use</h2>
     <ul>
-      <li>Providing an anonymous daily leaderboard (device identifier, run records)</li>
+      <li>Providing anonymous all-time and daily leaderboards (device identifier, run records)</li>
       <li>Understanding and improving how the App is used and how its balance feels (anonymous usage statistics)</li>
+      <li>Finding and fixing crashes and errors in the App (error reports)</li>
       <li>Understanding and improving the purchase flow (anonymous purchase event)</li>
       <li>Serving non-personalized ads only; measuring ad performance (Google AdMob)</li>
     </ul>
 
     <h2>3. Third-Party Sharing and Processing</h2>
-    <p>Leaderboard records and anonymous usage statistics are stored with Supabase, a database hosting service, which acts as a processor on our behalf. They are not shared with any other third party.</p>
+    <p>Leaderboard records (and, in version 1.0.x, anonymous usage statistics) are stored with Supabase, a database hosting service, which acts as a processor on our behalf. They are not shared with any other third party.</p>
+    <p>To understand how the App is used, version 1.1.0 and later uses Google Analytics for Firebase (Google). It receives the usage events described in section 1 and an app-instance identifier that the Firebase SDK creates for this App; it is not linked to the random identifier used for leaderboards. The App does not use the advertising ID for this: the SDK is set not to collect it, ad-related consent signals are denied, and Google signals are turned off. See the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</p>
+    <p>We use Sentry (Functional Software, Inc.) to receive error reports on our behalf. See the <a href="https://sentry.io/privacy/" target="_blank">Sentry Privacy Policy</a>.</p>
     <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, see <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
 
     <h2>4. International Data Transfers</h2>
     <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
     <ul>
-      <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the random device identifiers, leaderboard records and anonymous usage statistics in section 1. Purpose: providing the anonymous daily leaderboard and analysing and improving how the App is used.</li>
+      <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the random device identifier and leaderboard records in section 1 (and, in version 1.0.x, the second random identifier and anonymous usage statistics). Purpose: providing the anonymous leaderboards (and, in version 1.0.x, analysing and improving how the App is used).</li>
       <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising data in section 1 (advertising identifier, device information, app usage data, diagnostic and performance data, IP address). Purpose: serving non-personalized ads and measuring ad performance.</li>
+      <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase (version 1.1.0 and later): Data: the usage events, app-instance identifier, platform, app version, device model, OS version and approximate location in section 1. Purpose: analysing and improving how the App is used.</li>
+      <li><strong>Functional Software, Inc.</strong> (Sentry, United States) — Data: error reports (section 1: error type and stack trace, App version and build, device model, OS version, memory and free storage, language and time zone, game save linking, leaderboard rejection and purchase error codes). Purpose: finding and fixing errors. Sentry is set not to store IP addresses.</li>
     </ul>
     <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in the "Data Retention and Deletion" section below; information processed by Google is governed by Google's policies.</p>
-    <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+    <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings. The App has no setting to turn off usage statistics or error reports.</p>
 
     <h2>5. What Others Can See</h2>
-    <p>The leaderboard shows other players only your rank, score, seconds survived, armor broken, bosses defeated, and a 4-character anonymous tag derived from your device identifier. Your device identifier itself is never shown to other players, and no name or account is displayed.</p>
+    <p>The leaderboards (All-time and Today) show other players only your rank, score, seconds survived, armor broken, bosses defeated, whether the run was a Daily Run, the Night Store upgrade level total of the run, the date of the run (All-time tab), and a 4-character anonymous tag derived from your device identifier. Your device identifier itself is never shown to other players, and no name or account is displayed.</p>
 
     <h2>6. App Tracking Transparency (ATT)</h2>
     <p>The App does not track users and does not request App Tracking Transparency (ATT) permission. Only non-personalized ads are requested, and the advertising identifier is not used for tracking.</p>
 
     <h2>7. Data Retention and Deletion</h2>
     <ul>
-      <li>Leaderboard records are deleted automatically after 30 days (a daily clean-up job).</li>
-      <li>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection. Daily totals with no identifiers (event counts and device counts) are kept for as long as the service is operated.</li>
+      <li>Leaderboard records: the per-day records used by the Today board are deleted automatically after 30 days. Your best run on the All-time board is kept until one year after your latest submission, and is then deleted automatically (a daily clean-up job). Records used only to reject overlapping runs are deleted at the same time. You can delete all of your leaderboard records right away in Settings &gt; Delete my leaderboard scores; your records on the device and your random identifier stay, and your later runs appear on the boards again. After you uninstall the App, you can no longer delete them from the App; they are deleted automatically one year after your last submission.</li>
+      <li>Usage statistics in Google Analytics for Firebase (version 1.1.0 and later) are deleted automatically 2 months after collection. Error reports in Sentry are deleted automatically after 30 days.</li>
+      <li>Version 1.0.x only: raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection. Daily totals with no identifiers (event counts and device counts) are kept for as long as the service is operated.</li>
       <li>Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</li>
       <li>On your device, the App stores settings, progress, Daily Run records, a saved run for resuming, a record of tutorial and tip display, rating-prompt and update-prompt records, purchase status, and the random identifiers. All of it is removed when you uninstall the App.</li>
       <li>Optional game save sync: only if you choose "Link" in Settings or on the gold pack screen, your gold, permanent upgrades and gold-pack grant records are also saved to your platform game account — on iPhone through Game Center saved games (stored in your iCloud by Apple), on Android through Google Play Games saved games (stored with your Google account by Google). We cannot see or access this saved data, and the App does not read or store your Game Center or Play Games player ID. Linking is optional; without it the App asks for no sign-in and keeps your progress only on the device. Saved progress is not moved between iPhone and Android. The saved copy stays after you uninstall the App or unlink, until you delete it yourself in your device's iCloud storage settings (iPhone) or in Google Play Games settings (Android). On Android, even if you do not link, the Google Play Games Services SDK tries to sign you in automatically with your Google account when the App starts, and Google may collect diagnostic and performance data at that time (handled under Google's Privacy Policy).</li>
       <li>On Android, if you have turned on device backup, the system may include the App's on-device data in your Google account backup. This is managed by Android and Google, not by us.</li>
-      <li>Data collected by Google AdMob is governed by Google's policies.</li>
+      <li>Data collected by Google AdMob is governed by Google's policies. For Google Analytics for Firebase and Sentry, see the retention periods above.</li>
     </ul>
 
     <h2>8. Deletion of Data</h2>
-    <p>Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
+    <p>Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Leaderboard records can also be deleted at any time from Settings &gt; Delete my leaderboard scores (see section 7). Data stored on your device is deleted when you delete the App.</p>
 
     <h2>9. Security Measures</h2>
     <p>Data in transit is encrypted with HTTPS, and records about users on the server cannot be read directly with the App's public key; they are handled only through designated server functions.</p>
@@ -99,8 +107,8 @@
 
     <h2>12. For Users in the EEA, UK and Switzerland (GDPR)</h2>
     <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
-    <p>Legal bases: we process data to provide the App's features, leaderboards and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
-    <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you.</p>
+    <p>Legal bases: we process data to provide the App's features, leaderboards, usage statistics and error reports on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+    <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you; you can delete your leaderboard records yourself in the App (section 7).</p>
 
     <h2>13. Privacy Officer and Contact</h2>
     <p>Privacy officer: MaxLab operator · <a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a></p>
