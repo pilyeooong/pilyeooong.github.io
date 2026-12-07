@@ -43,7 +43,7 @@
       </div>
 
       <h1>개인정보처리방침</h1>
-      <p class="date">시행일: 2026년 11월 29일</p>
+      <p class="date">시행일: 2026년 12월 7일</p>
 
       <p>「시간 감각 테스트」(이하 "앱")는 이용자의 개인정보를 소중히 여기며, 관련 법령에 따라 처리합니다. 본 방침은 앱이 어떤 정보를 수집하고 어떻게 활용하는지 안내합니다.</p>
 
@@ -59,6 +59,12 @@
       </ul>
       <p>앱이 표시하는 광고 형식은 배너, 전면, 앱 오프닝, 네이티브, 리워드(이용자가 직접 골라 보는 광고)입니다.</p>
       <p>또한 앱은 익명 사용 통계(화면·테스트 횟수·결과 구간·광고 표시와 앱이 만든 무작위 기기 식별자)를 Supabase에 저장합니다(처리 위탁). 이 통계에는 이름·이메일 등 개인을 식별할 수 있는 정보가 없습니다.</p>
+      <p>앱 1.3.0부터는 같은 목적의 사용 통계를 <strong>Google Analytics for Firebase</strong>(Google LLC)로도 보냅니다.</p>
+      <ul>
+        <li>보내는 값: Firebase 앱 인스턴스 ID(앱을 설치할 때마다 새로 만들어지는 무작위 ID — 광고 식별자·계정과 별개), 이벤트 이름과 시각, 이벤트에 딸린 값(테스트 시작·완료, 결과 유형과 오차 구간, 결과 열기·공유, 다시 하기, 연습한 횟수, 버릇 카드 열기, 무효가 된 라운드), 첫 실행·세션·사용 시간, 앱 버전, 기기 모델·OS 버전, 국가·지역(IP 주소로 추정합니다. Google은 Google Analytics가 IP 주소를 저장하지 않는다고 안내합니다), iOS에서 광고 SDK가 자동으로 남기는 광고 노출 기록(광고 단위·노출 시간)</li>
+        <li>보내지 않는 값: 광고 식별자(IDFA — 추적 허용 여부와 관계없이), 정확한 위치(GPS), 이름·이메일 등 개인을 식별할 수 있는 정보. 이 통계는 광고 개인화에 쓰지 않습니다.</li>
+        <li>보관: 이벤트 단위 기록은 2개월이 지나면 자동으로 삭제됩니다. 개인을 알아볼 수 없는 집계 보고서는 서비스 운영 기간 동안 보관합니다.</li>
+      </ul>
 
       <h2>2. 정보의 이용 목적</h2>
       <ul>
@@ -68,13 +74,14 @@
       </ul>
 
       <h2>3. 제3자 제공</h2>
-      <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요. 익명 사용 통계는 Supabase(처리 위탁)에 저장되며, 그 밖의 제3자에게 제공하지 않습니다.</p>
+      <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요. 익명 사용 통계의 저장은 Supabase에, 앱 1.3.0부터 보내는 사용 통계의 분석은 Google(Google Analytics for Firebase)에 위탁합니다. 앱은 이용자의 정보를 판매하지 않습니다.</p>
 
       <h2>4. 개인정보의 국외 이전</h2>
       <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
       <ul>
         <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 익명 사용 통계(화면·테스트 횟수·결과 구간·광고 표시, 앱이 만든 무작위 기기 식별자). 목적: 앱 사용 흐름 파악과 기능 개선.</li>
         <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자, 기기 정보, 광고 노출·클릭 등 앱 사용 데이터, IP 주소, 진단·성능 데이터. 목적: 광고 제공과 광고 성과 측정.</li>
+        <li><strong>Google LLC</strong>(미국) — Google Analytics for Firebase(앱 1.3.0부터): 이전 항목: "1. 수집하는 정보"의 Google Analytics for Firebase 보내는 값(Firebase 앱 인스턴스 ID, 이벤트 이름·시각·딸린 값, 첫 실행·세션·사용 시간, 앱 버전, 기기 모델·OS 버전, 국가·지역, iOS의 광고 노출 기록). 목적: 사용 현황 분석과 앱 개선. 보유 기간: 이벤트 단위 기록 2개월.</li>
       </ul>
       <p>이전 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송합니다. 보유 기간: "데이터 보관 및 삭제" 절에 적은 기간 동안 보관하며, Google이 처리하는 정보는 Google의 정책에 따릅니다.</p>
       <p>거부 방법과 영향: 국외 전송을 원하지 않으면 앱을 사용하지 않거나 삭제하시면 됩니다. 이 경우 앱의 기능을 이용할 수 없습니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
@@ -84,7 +91,8 @@
 
       <h2>6. 데이터 보관 및 삭제</h2>
       <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 7일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</p>
-      <p>기기에는 언어 설정, 업데이트 안내 기록, 평점 요청 기록, 내 최고 기록(가장 낮은 평균 오차율·그때 유형·날짜), 통계용 무작위 식별자만 저장되며, 앱 삭제 시 함께 지워집니다. Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
+      <p>Google Analytics for Firebase의 이벤트 단위 기록은 2개월이 지나면 자동으로 삭제되고, 개인을 알아볼 수 없는 집계 보고서는 서비스 운영 기간 동안 보관합니다.</p>
+      <p>기기에는 언어 설정, 업데이트 안내 기록, 평점 요청 기록, 내 최고 기록(가장 낮은 평균 오차율·그때 유형·날짜), 통계용 무작위 식별자, Firebase 앱 인스턴스 ID, 앱을 처음 켰는지 여부(처음 켠 세션에는 앱을 열 때 뜨는 광고를 띄우지 않으려고 남깁니다)만 저장되며, 앱 삭제 시 함께 지워집니다. Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
       <p>보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
 
       <h2>7. 개인정보의 안전성 확보 조치</h2>
@@ -105,7 +113,7 @@
     <!-- English -->
     <div id="en">
       <h1>Privacy Policy</h1>
-      <p class="date">Effective date: November 29, 2026</p>
+      <p class="date">Effective date: December 7, 2026</p>
 
       <p>"Time Sense Test" (the "App") values your privacy and processes your information in accordance with applicable laws. This policy explains what information is collected and how it is used.</p>
 
@@ -121,6 +129,12 @@
       </ul>
       <p>The App shows banner, interstitial, app open, native, and rewarded ads (rewarded ads play only when you choose to watch one).</p>
       <p>The App also stores anonymous usage statistics (screens, number of tests, result ranges, ad displays, and a random device identifier created by the App) with Supabase, acting as a data processor. These statistics contain no personally identifiable information such as name or email.</p>
+      <p>Starting with version 1.3.0, the App also sends usage statistics for the same purpose to <strong>Google Analytics for Firebase</strong>, operated by Google LLC.</p>
+      <ul>
+        <li>What is sent: the Firebase app instance ID (a random ID created each time the App is installed, separate from your advertising ID or any account), event names and times, values attached to events (test started and completed, result type and error range, result opened and shared, retakes, number of practice attempts, habits card opened, rounds that were voided), first-open, session and engagement time, app version, device model and OS version, country and region (estimated from your IP address; Google states that Google Analytics does not store IP addresses), and on iOS the ad exposure records that the ad SDK logs automatically (ad unit and exposure time).</li>
+        <li>What is not sent: your advertising identifier (IDFA, whether or not you allow tracking), your precise location (GPS), or personally identifiable information such as name or email. These statistics are not used to personalize ads.</li>
+        <li>Retention: event-level records are deleted automatically after 2 months; aggregated reports that cannot identify anyone are kept for as long as the service is operated.</li>
+      </ul>
 
       <h2>2. Purpose of Use</h2>
       <ul>
@@ -130,13 +144,14 @@
       </ul>
 
       <h2>3. Third-Party Sharing</h2>
-      <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. Anonymous usage statistics are stored with Supabase as a data processor and are not shared with any other third party.</p>
+      <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. Anonymous usage statistics are stored with Supabase, and from version 1.3.0 usage statistics are analyzed by Google (Google Analytics for Firebase); both act as data processors. The App does not sell your information.</p>
 
       <h2>4. International Data Transfers</h2>
       <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
       <ul>
         <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: anonymous usage statistics (screens, number of tests, result ranges, ad displays, and a random device identifier created by the App). Purpose: understanding how the App is used and improving its features.</li>
         <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: advertising identifier, device information, app usage data such as ad impressions and clicks, IP address, diagnostic and performance data. Purpose: serving ads and measuring ad performance.</li>
+        <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase (from version 1.3.0): Data: the Google Analytics for Firebase data listed in "Information Collected" (Firebase app instance ID, event names, times and values, first-open, session and engagement time, app version, device model and OS version, country and region, ad exposure records on iOS). Purpose: usage analysis and app improvement. Retention: event-level records for 2 months.</li>
       </ul>
       <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in the "Data Retention and Deletion" section; information processed by Google is governed by Google's policies.</p>
       <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
@@ -146,7 +161,8 @@
 
       <h2>6. Data Retention and Deletion</h2>
       <p>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
-      <p>The device stores only the language setting, update notice record, rating request record, your personal best (lowest average error, its type and date), and the random identifier for statistics; these are deleted when the app is uninstalled. Data collected by Google AdMob is governed by Google's policies.</p>
+      <p>Google Analytics for Firebase deletes event-level records automatically after 2 months; aggregated reports that cannot identify anyone are kept for as long as the service is operated.</p>
+      <p>The device stores only the language setting, update notice record, rating request record, your personal best (lowest average error, its type and date), the random identifier for statistics, the Firebase app instance ID, and whether the App has been opened before (kept so that no app open ad is shown in the first session); these are deleted when the app is uninstalled. Data collected by Google AdMob is governed by Google's policies.</p>
       <p>Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
 
       <h2>7. Security Measures</h2>
@@ -172,9 +188,9 @@
     <!-- Japanese -->
     <div id="ja">
       <h1>プライバシーポリシー</h1>
-      <p class="date">施行日: 2026年11月29日</p>
+      <p class="date">施行日: 2026年12月7日</p>
 
-      <p>「Time Sense Test」（以下「アプリ」）は、ユーザーのプライバシーを大切にし、関連法令に従って取り扱います。本ポリシーは、アプリがどのような情報を収集し、どのように利用するかをご案内します。</p>
+      <p>「時間感覚テスト」（以下「アプリ」）は、ユーザーのプライバシーを大切にし、関連法令に従って取り扱います。本ポリシーは、アプリがどのような情報を収集し、どのように利用するかをご案内します。</p>
 
       <h2>1. 収集する情報</h2>
       <p>アプリは会員登録やログインを必要とせず、氏名・メールアドレス・電話番号などの個人を特定できる情報を直接収集しません。</p>
@@ -188,6 +204,12 @@
       </ul>
       <p>アプリが表示する広告の形式は、バナー、インタースティシャル、アプリ起動時広告、ネイティブ、リワード（ユーザーが自分で選んで見る広告）です。</p>
       <p>また、アプリは匿名の利用統計（画面・テスト回数・結果の区分・広告表示と、アプリが作成するランダムな端末識別子）をSupabaseに保存します（処理委託）。この統計には氏名・メールアドレスなど個人を特定できる情報は含まれません。</p>
+      <p>アプリ1.3.0以降は、同じ目的の利用統計を<strong>Google Analytics for Firebase</strong>（Google LLC）にも送信します。</p>
+      <ul>
+        <li>送信する情報：Firebaseアプリインスタンス ID（アプリをインストールするたびに新しく作られるランダムな ID。広告識別子やアカウントとは別のもの）、イベント名と時刻、イベントに付く値（テストの開始・完了、結果のタイプと誤差の区分、結果の表示・共有、もう一度、練習の回数、クセのカードを開いたこと、無効になったラウンド）、初回起動・セッション・利用時間、アプリのバージョン、機種・OSバージョン、国・地域（IPアドレスから推定します。GoogleはGoogle AnalyticsがIPアドレスを保存しないと案内しています）、iOSで広告SDKが自動的に記録する広告表示の記録（広告ユニット・表示時間）</li>
+        <li>送信しない情報：広告識別子（IDFA。トラッキングの許可にかかわらず）、正確な位置（GPS）、氏名・メールアドレスなど個人を特定できる情報。この統計は広告のパーソナライズには使いません。</li>
+        <li>保管：イベント単位の記録は2か月が過ぎると自動的に削除されます。個人を特定できない集計レポートはサービス運営期間中保管します。</li>
+      </ul>
 
       <h2>2. 利用目的</h2>
       <ul>
@@ -197,13 +219,14 @@
       </ul>
 
       <h2>3. 第三者提供</h2>
-      <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。Googleのデータ収集と利用の詳細については、<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>をご参照ください。匿名の利用統計はSupabase（処理委託）に保存され、それ以外の第三者には提供しません。</p>
+      <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。Googleのデータ収集と利用の詳細については、<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>をご参照ください。匿名の利用統計の保存はSupabaseに、アプリ1.3.0以降に送信する利用統計の分析はGoogle（Google Analytics for Firebase）に委託します。アプリはユーザーの情報を販売しません。</p>
 
       <h2>4. 個人情報の国外移転</h2>
       <p>アプリの機能と広告を提供するため、以下の情報が国外へ送信・保管されます。</p>
       <ul>
         <li><strong>Supabase Inc.</strong>（サーバー所在地：シンガポール、AWS ap-southeast-1）— 移転する項目：匿名の利用統計（画面・テスト回数・結果の区分・広告表示、アプリが作成するランダムな端末識別子）。目的：アプリの利用状況の把握と機能の改善。</li>
         <li><strong>Google LLC</strong>（米国）— Google AdMob：移転する項目：広告識別子、デバイス情報、広告表示・クリック等のアプリ利用データ、IPアドレス、診断・パフォーマンスデータ。目的：広告の配信と広告効果の測定。</li>
+        <li><strong>Google LLC</strong>（米国）— Google Analytics for Firebase（アプリ1.3.0以降）：移転する項目：「1. 収集する情報」に記載のGoogle Analytics for Firebaseへ送信する情報（Firebaseアプリインスタンス ID、イベント名・時刻・付く値、初回起動・セッション・利用時間、アプリのバージョン、機種・OSバージョン、国・地域、iOSの広告表示の記録）。目的：利用状況の分析とアプリの改善。保管期間：イベント単位の記録は2か月。</li>
       </ul>
       <p>移転の時期・方法：アプリの利用中にネットワーク（HTTPS）で送信します。保管期間：「データの保管と削除」に記載の期間保管し、Google が処理する情報は Google のポリシーに従います。</p>
       <p>拒否の方法とその影響：国外への送信を望まない場合は、アプリを使用しないか削除してください。その場合、アプリの機能は利用できません。広告 ID は端末の設定でリセット・削除したり、広告トラッキングを制限したりできます。</p>
@@ -213,7 +236,8 @@
 
       <h2>6. データの保管と削除</h2>
       <p>匿名の利用統計の元の記録はサーバーのデータベースに7日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。</p>
-      <p>端末には言語設定、アップデート案内の記録、評価依頼の記録、自己ベスト（最も低い平均誤差・そのときのタイプ・日付）、統計用のランダムな識別子のみが保存され、アプリの削除時に消去されます。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
+      <p>Google Analytics for Firebaseのイベント単位の記録は2か月が過ぎると自動的に削除され、個人を特定できない集計レポートはサービス運営期間中保管します。</p>
+      <p>端末には言語設定、アップデート案内の記録、評価依頼の記録、自己ベスト（最も低い平均誤差・そのときのタイプ・日付）、統計用のランダムな識別子、Firebaseアプリインスタンス ID、アプリを以前に開いたかどうか（初回のセッションでアプリ起動時広告を出さないために記録します）のみが保存され、アプリの削除時に消去されます。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
       <p>保管期間を過ぎたサーバーの記録は自動的に、復元できない方法で削除します。端末に保存されたデータはアプリを削除すると消去されます。</p>
 
       <h2>7. 安全管理措置</h2>
