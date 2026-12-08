@@ -79,10 +79,9 @@
 
       <h2>1. 수집하는 정보</h2>
       <p>앱은 별도의 회원가입이나 로그인을 요구하지 않으며, 이름·이메일·전화번호 등 개인을 식별할 수 있는 정보를 직접 수집하지 않습니다.</p>
-      <p>앱 1.4.1부터 앱은 아래 두 가지를 직접 보냅니다.</p>
+      <p>앱 1.4.1부터 앱은 아래 정보를 직접 보냅니다.</p>
       <ul>
         <li><strong>앱이 보내는 익명 사용 통계</strong>(Google Analytics for Firebase): Firebase 앱 인스턴스 ID(앱을 설치할 때마다 새로 만들어지는 무작위 ID — 광고 식별자·계정과 별개), 앱 버전, 기기 모델·OS 버전·언어, 국가·지역(IP 주소로 추정합니다. Google은 Google Analytics가 IP 주소를 저장하지 않는다고 안내합니다), 이벤트 이름과 시각, 이벤트에 딸린 값(예: 한 번 쓰는 동안 누른 횟수, 카운터 개수 구간, 전체 화면 카운터를 켜 둔 시간, 고른 진동·언어 설정, 표시된 광고의 종류·위치, 저장 목록을 읽지 못한 사유), 첫 실행·세션·사용 시간, iOS에서 광고 SDK가 자동으로 남기는 광고 노출 기록. <strong>카운터 이름과 카운터의 숫자는 보내지 않습니다.</strong> 광고 식별자도 보내지 않습니다.</li>
-        <li><strong>오류·충돌 보고</strong>(Sentry): 앱이 갑자기 종료되거나 오류가 나면 오류 종류와 오류가 난 코드 위치(스택), 앱 버전·빌드 번호, 기기 모델·OS 버전, 메모리·저장 공간 같은 기기 상태, 언어·시간대, 실패한 단계를 보냅니다. 카운터 이름과 숫자, 광고 식별자, 사용 통계 ID는 보내지 않으며, IP 주소와 사용자 ID는 저장하지 않도록 설정했습니다.</li>
       </ul>
       <p>또한 광고 서비스 제공을 위해 아래 정보가 제3자(Google AdMob)에 의해 자동으로 수집될 수 있습니다.</p>
       <ul>
@@ -98,20 +97,18 @@
         <li>비맞춤형 광고 제공</li>
         <li>광고 성과 측정 및 서비스 개선</li>
         <li>앱 이용 분석과 개선(익명 사용 통계)</li>
-        <li>앱 오류를 찾아 고치기(오류·충돌 보고)</li>
       </ul>
 
       <h2>3. 제3자 제공 및 처리 위탁</h2>
-      <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. 익명 사용 통계의 분석은 Google(Google Analytics for Firebase)에, 오류·충돌 보고의 처리는 Functional Software, Inc.(Sentry)에 맡깁니다. 앱은 이용자의 정보를 판매하지 않습니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을, Sentry는 <a href="https://sentry.io/privacy/" target="_blank">Sentry 개인정보처리방침</a>을 참고해 주세요.</p>
+      <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. 익명 사용 통계의 분석은 Google(Google Analytics for Firebase)에 맡깁니다. 앱은 이용자의 정보를 판매하지 않습니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요.</p>
 
       <h2>4. 개인정보의 국외 이전</h2>
-      <p>앱 이용 분석, 오류 수정, 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
+      <p>앱 이용 분석과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
       <ul>
         <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자, 기기 정보, 광고 노출·클릭 등 앱 사용 데이터, IP 주소, 진단·성능 데이터. 목적: 광고 제공과 광고 성과 측정. 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송. 보유 기간: Google의 정책에 따릅니다.</li>
         <li><strong>Google LLC</strong>(미국) — Google Analytics for Firebase: 이전 항목: 1절의 익명 사용 통계(앱 인스턴스 ID, 앱 버전, 기기 모델·OS 버전·언어, 국가·지역, 이벤트 이름·시각·딸린 값, 첫 실행·세션·사용 시간, iOS의 광고 노출 기록). 목적: 앱 이용 분석과 개선. 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송. 보유 기간: 이벤트 단위 기록 2개월.</li>
-        <li><strong>Functional Software, Inc.</strong>(Sentry, 미국) — 이전 항목: 1절의 오류·충돌 보고(오류 종류·스택, 앱 버전·빌드 번호, 기기 모델·OS 버전, 기기 상태, 언어·시간대, 실패한 단계). 목적: 앱 오류를 찾아 고치기. 시기·방법: 오류가 날 때, 또는 앱이 갑자기 종료된 경우 다음 실행 때 네트워크(HTTPS)로 전송. 보유 기간: 30일.</li>
       </ul>
-      <p>거부 방법과 영향: 국외 전송을 원하지 않으면 앱을 사용하지 않거나 삭제하시면 됩니다. 익명 사용 통계와 오류·충돌 보고는 앱 안에서 따로 끌 수 없으므로, 이 경우 앱의 기능을 이용할 수 없습니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
+      <p>거부 방법과 영향: 국외 전송을 원하지 않으면 앱을 사용하지 않거나 삭제하시면 됩니다. 익명 사용 통계는 앱 안에서 따로 끌 수 없으므로, 이 경우 앱의 기능을 이용할 수 없습니다. 광고 ID는 기기 설정에서 재설정·삭제하거나 광고 추적을 제한할 수 있습니다.</p>
 
       <h2>5. 광고와 추적</h2>
       <p>앱은 비맞춤형 광고만 요청하며, 앱 추적 투명성(ATT) 권한을 묻지 않고 이용자를 추적하지 않습니다.</p>
@@ -119,7 +116,6 @@
       <h2>6. 데이터 보관 및 삭제</h2>
       <p>카운터 이름·카운트 값, 언어·진동 설정, 업데이트 안내·평점 요청 기록, 읽지 못한 카운터 저장값의 보관본, 통계용 사용자 구분 값(처음 설치한 사람인지 기존 사용자인지)은 기기에만 저장되며 앱 삭제 시 자동으로 제거됩니다. 카운터 이름과 카운터의 숫자는 기기 밖으로 보내지 않습니다.</p>
       <p>익명 사용 통계(Google Analytics for Firebase)의 이벤트 단위 기록은 2개월이 지나면 자동으로 삭제되고, 개인을 알아볼 수 없는 집계 보고서는 서비스 운영 기간 동안 보관합니다. 앱을 삭제하면 기기의 앱 인스턴스 ID도 사라집니다.</p>
-      <p>오류·충돌 보고(Sentry)는 30일이 지나면 자동으로 삭제됩니다. 이용자를 특정할 수 있는 값이 없어 기록을 골라 지울 수는 없습니다.</p>
       <p>Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
       <p>기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
 
@@ -147,10 +143,9 @@
 
       <h2>1. Information Collected</h2>
       <p>The App does not require sign-up or login and does not directly collect personally identifiable information such as name, email, or phone number.</p>
-      <p>Starting with version 1.4.1, the App itself sends the following two kinds of data:</p>
+      <p>Starting with version 1.4.1, the App itself sends the following data:</p>
       <ul>
         <li><strong>Anonymous usage statistics sent by the App</strong> (Google Analytics for Firebase): the Firebase app instance ID (a random ID created each time the App is installed, separate from your advertising ID or any account), app version, device model, OS version and language, country and region (estimated from your IP address; Google states that Google Analytics does not store IP addresses), event names and times, values attached to events (for example how many taps were made while the App was open, a range for the number of counters, how long the full-screen counter stayed open, the vibration and language settings chosen, the type and position of an ad shown, and why the saved list could not be read), first-open, session and engagement time, and on iOS the ad exposure records that the ad SDK logs automatically. <strong>Counter names and counter values are never sent.</strong> Your advertising ID is not sent either.</li>
-        <li><strong>Error and crash reports</strong> (Sentry): when the App crashes or hits an error, it sends the error type and where in the code it happened (stack trace), app version and build number, device model and OS version, device state such as memory and storage, language and time zone, and the step that failed. Counter names and values, your advertising ID and the usage statistics ID are not sent, and we have configured Sentry not to store IP addresses or user IDs.</li>
       </ul>
       <p>In addition, the following information may be automatically collected by third parties (Google AdMob) for advertising purposes:</p>
       <ul>
@@ -166,20 +161,18 @@
         <li>Serving non-personalized ads</li>
         <li>Measuring ad performance and improving services</li>
         <li>Analyzing how the App is used and improving it (anonymous usage statistics)</li>
-        <li>Finding and fixing errors in the App (error and crash reports)</li>
       </ul>
 
       <h2>3. Third-Party Sharing and Processors</h2>
-      <p>The App uses the Google AdMob SDK to display ads. Anonymous usage statistics are analyzed by Google (Google Analytics for Firebase), and error and crash reports are processed by Functional Software, Inc. (Sentry). The App does not sell your information. For details, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> and <a href="https://sentry.io/privacy/" target="_blank">Sentry's Privacy Policy</a>.</p>
+      <p>The App uses the Google AdMob SDK to display ads. Anonymous usage statistics are analyzed by Google (Google Analytics for Firebase). The App does not sell your information. For details, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
 
       <h2>4. International Data Transfers</h2>
-      <p>To analyze App usage, fix errors and serve ads, the following information is transferred to and stored in other countries.</p>
+      <p>To analyze App usage and serve ads, the following information is transferred to and stored in other countries.</p>
       <ul>
         <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: advertising identifier, device information, app usage data such as ad impressions and clicks, IP address, diagnostic and performance data. Purpose: serving ads and measuring ad performance. When and how: sent over the network (HTTPS) while you use the App. Retention: governed by Google's policies.</li>
         <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase: Data: the anonymous usage statistics described in section 1 (app instance ID, app version, device model, OS version and language, country and region, event names, times and attached values, first-open, session and engagement time, and on iOS the ad exposure records). Purpose: usage analysis and app improvement. When and how: sent over the network (HTTPS) while you use the App. Retention: event-level records for 2 months.</li>
-        <li><strong>Functional Software, Inc.</strong> (Sentry, United States) — Data: the error and crash reports described in section 1 (error type and stack trace, app version and build number, device model and OS version, device state, language and time zone, the step that failed). Purpose: finding and fixing errors in the App. When and how: sent over the network (HTTPS) when an error happens, or on the next launch after a crash. Retention: 30 days.</li>
       </ul>
-      <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it. Usage statistics and error reports cannot be turned off separately inside the App, so in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+      <p>How to refuse and its effect: if you do not want this transfer, do not use the App or delete it. Usage statistics cannot be turned off separately inside the App, so in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
 
       <h2>5. Ads and Tracking</h2>
       <p>The App requests non-personalized ads only. It does not ask for App Tracking Transparency (ATT) permission and does not track you.</p>
@@ -187,7 +180,6 @@
       <h2>6. Data Retention and Deletion</h2>
       <p>Counter names and count values, the language and vibration settings, update-notice and rating-request records, a backup of saved counter data that could not be read, and a statistics group value (whether you installed the App fresh or were an existing user) are stored only on the device and are deleted automatically when the App is uninstalled. Counter names and counter values never leave the device.</p>
       <p>Anonymous usage statistics (Google Analytics for Firebase): event-level records are deleted automatically after 2 months; aggregated reports that cannot identify anyone are kept for as long as the service is operated. The app instance ID on your device is removed when you delete the App.</p>
-      <p>Error and crash reports (Sentry) are deleted automatically after 30 days. They contain nothing that identifies you, so individual reports cannot be singled out for deletion.</p>
       <p>Data collected by Google AdMob is governed by Google's policies.</p>
       <p>Data stored on your device is deleted when you delete the App.</p>
 
@@ -202,7 +194,7 @@
 
       <h2>10. For Users in the EEA, UK and Switzerland (GDPR)</h2>
       <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
-      <p>Legal bases: we process data to provide the App's features, to analyze how the App is used and to fix errors on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+      <p>Legal bases: we process data to provide the App's features and to analyze how the App is used on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
       <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses random identifiers instead of accounts, we may not be able to identify records that belong to you.</p>
 
       <h2>11. Privacy Officer and Contact</h2>
@@ -220,10 +212,9 @@
 
       <h2>1. 収集する情報</h2>
       <p>アプリは会員登録やログインを必要とせず、氏名・メールアドレス・電話番号などの個人を特定できる情報を直接収集しません。</p>
-      <p>アプリはバージョン1.4.1から、以下の2種類の情報を自ら送信します。</p>
+      <p>アプリはバージョン1.4.1から、以下の情報を自ら送信します。</p>
       <ul>
         <li><strong>アプリが送信する匿名の利用統計</strong>（Google Analytics for Firebase）：Firebase アプリインスタンス ID（アプリをインストールするたびに作られるランダムな ID。広告識別子やアカウントとは別のもの）、アプリのバージョン、機種・OS バージョン・言語、国・地域（IP アドレスから推定します。Google は Google Analytics が IP アドレスを保存しないと案内しています）、イベント名と時刻、イベントに付く値（例：使用中にタップした回数、カウンター数の区分、全画面カウンターを開いていた時間、選んだ振動・言語の設定、表示された広告の種類・位置、保存リストを読み込めなかった理由）、初回起動・セッション・利用時間、iOS で広告 SDK が自動的に記録する広告表示の記録。<strong>カウンター名とカウンターの数値は送信しません。</strong>広告識別子も送信しません。</li>
-        <li><strong>エラー・クラッシュレポート</strong>（Sentry）：アプリが突然終了したりエラーが起きたりしたときに、エラーの種類とエラーが起きたコードの位置（スタック）、アプリのバージョン・ビルド番号、機種・OS バージョン、メモリ・ストレージなどの端末の状態、言語・タイムゾーン、失敗した処理の段階を送信します。カウンター名と数値、広告識別子、利用統計の ID は送信せず、IP アドレスとユーザー ID は保存しない設定にしています。</li>
       </ul>
       <p>また、広告サービスの提供のため、以下の情報が第三者（Google AdMob）により自動的に収集される場合があります。</p>
       <ul>
@@ -239,20 +230,18 @@
         <li>非パーソナライズ広告の提供</li>
         <li>広告効果の測定およびサービスの改善</li>
         <li>アプリの利用状況の分析と改善（匿名の利用統計）</li>
-        <li>アプリのエラーを見つけて直すこと（エラー・クラッシュレポート）</li>
       </ul>
 
       <h2>3. 第三者提供と業務委託</h2>
-      <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。匿名の利用統計の分析は Google（Google Analytics for Firebase）に、エラー・クラッシュレポートの処理は Functional Software, Inc.（Sentry）に委託しています。アプリがユーザーの情報を販売することはありません。詳細は<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>と<a href="https://sentry.io/privacy/" target="_blank">Sentryプライバシーポリシー</a>をご参照ください。</p>
+      <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。匿名の利用統計の分析は Google（Google Analytics for Firebase）に委託しています。アプリがユーザーの情報を販売することはありません。詳細は<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>をご参照ください。</p>
 
       <h2>4. 個人情報の国外移転</h2>
-      <p>アプリの利用状況の分析、エラーの修正、広告の提供のため、以下の情報が国外へ送信・保管されます。</p>
+      <p>アプリの利用状況の分析と広告の提供のため、以下の情報が国外へ送信・保管されます。</p>
       <ul>
         <li><strong>Google LLC</strong>（米国）— Google AdMob：移転する項目：広告識別子、デバイス情報、広告表示・クリック等のアプリ利用データ、IPアドレス、診断・パフォーマンスデータ。目的：広告の配信と広告効果の測定。時期・方法：アプリの利用中にネットワーク（HTTPS）で送信。保管期間：Google のポリシーに従います。</li>
         <li><strong>Google LLC</strong>（米国）— Google Analytics for Firebase：移転する項目：第1項の匿名の利用統計（アプリインスタンス ID、アプリのバージョン、機種・OS バージョン・言語、国・地域、イベント名・時刻・付随する値、初回起動・セッション・利用時間、iOS の広告表示の記録）。目的：利用状況の分析とアプリの改善。時期・方法：アプリの利用中にネットワーク（HTTPS）で送信。保管期間：イベント単位の記録は2か月。</li>
-        <li><strong>Functional Software, Inc.</strong>（Sentry、米国）— 移転する項目：第1項のエラー・クラッシュレポート（エラーの種類・スタック、アプリのバージョン・ビルド番号、機種・OS バージョン、端末の状態、言語・タイムゾーン、失敗した処理の段階）。目的：アプリのエラーを見つけて直すこと。時期・方法：エラーが起きたとき、またはアプリが突然終了した場合は次回起動時にネットワーク（HTTPS）で送信。保管期間：30日。</li>
       </ul>
-      <p>拒否の方法とその影響：国外への送信を望まない場合は、アプリを使用しないか削除してください。利用統計とエラーレポートはアプリ内で個別にオフにできないため、その場合、アプリの機能は利用できません。広告 ID は端末の設定でリセット・削除したり、広告トラッキングを制限したりできます。</p>
+      <p>拒否の方法とその影響：国外への送信を望まない場合は、アプリを使用しないか削除してください。利用統計はアプリ内で個別にオフにできないため、その場合、アプリの機能は利用できません。広告 ID は端末の設定でリセット・削除したり、広告トラッキングを制限したりできます。</p>
 
       <h2>5. 広告とトラッキング</h2>
       <p>アプリは非パーソナライズ広告のみをリクエストし、App Tracking Transparency（ATT）の許可を求めず、ユーザーをトラッキングしません。</p>
@@ -260,7 +249,6 @@
       <h2>6. データの保管と削除</h2>
       <p>カウンター名・カウント値、言語・振動の設定、アップデート案内・評価依頼の記録、読み込めなかったカウンター保存データの控え、統計用のユーザー区分の値（新しくインストールした人か既存のユーザーか）はデバイス内にのみ保存され、アプリの削除時に自動的に消去されます。カウンター名とカウンターの数値が端末の外へ送られることはありません。</p>
       <p>匿名の利用統計（Google Analytics for Firebase）のイベント単位の記録は2か月が過ぎると自動的に削除され、個人を識別できない集計レポートはサービスの運営期間中保管します。アプリを削除すると、端末のアプリインスタンス ID も消えます。</p>
-      <p>エラー・クラッシュレポート（Sentry）は30日が過ぎると自動的に削除されます。ユーザーを特定できる値を含まないため、個別のレポートを選んで削除することはできません。</p>
       <p>Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
       <p>端末に保存されたデータはアプリを削除すると消去されます。</p>
 
