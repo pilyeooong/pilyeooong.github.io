@@ -16,7 +16,7 @@
         <h1>Privacy Policy</h1>
         <p><strong>App Name:</strong> Schulte Table - Focus Test</p>
         <p><strong>Developer:</strong> MaxLab</p>
-        <p><strong>Last Updated:</strong> December 6, 2026</p>
+        <p><strong>Last Updated:</strong> December 11, 2026</p>
 
         <h2>1. Personal Information Collection</h2>
         <p>This app <strong>does not collect information that directly identifies you</strong>, such as your name or contact details. No account registration, sign-in, or contact details are required. The only data the app itself sends off your device is the anonymous leaderboard record (Supabase) and the anonymous usage statistics (Google Analytics for Firebase), both described in section 3. Data collected for ads is described in section 4.</p>
@@ -29,7 +29,8 @@
             <li>Your selected language, grid size, order and mode settings, and your chosen appearance (System, Dark or Light)</li>
             <li>Whether you have opened the app before (used to skip the app open ad on the first launch after installing or updating)</li>
             <li>Your last rank on each leaderboard board (used to show how many places you moved up) and the medals you have earned</li>
-            <li>Pro purchase status (iOS only — the Android version has no in-app purchase)</li>
+            <li>Pro purchase status</li>
+            <li>How many rounds of the advanced modes you opened today from the mode sheet, and whether you have started and finished your first round (kept on your device only)</li>
             <li>A random leaderboard identifier (see section 3)</li>
             <li>An app instance ID created by Google Analytics for Firebase for anonymous usage statistics (see section 3)</li>
             <li>Whether this install already used the app before version 1.7.1 (a 0 or 1 value sent with the usage statistics, see section 3)</li>
@@ -50,14 +51,17 @@
         <p>To improve the app, it sends part of its usage anonymously. Since version 1.7.1 this goes to <strong>Google Analytics for Firebase</strong> (Google LLC). What is sent:</p>
         <ul>
             <li>That the app was used (app starts and sessions, recorded automatically by Google Analytics)</li>
-            <li>For each finished round: its type (regular or Daily), grid size, completion time, whether it counts for the world board, and whether Pro was active when it ended</li>
+            <li>For each round started and finished: its type (regular, Daily or practice), grid size, mode and order, whether tapped cells are marked, how it was opened (free, after an ad, or with Pro), whether it is your first round, completion time, whether it counts for the world board, whether Pro was active, and for the Daily Challenge your streak</li>
+            <li>When a round or practice is left before the end: why (quit button, back button or leaving the app), how many cells were found and how long it lasted</li>
+            <li>That the rankings, history or medals screen was opened, that the share sheet was opened from a result, and which button was tapped on the result screen</li>
             <li>That the round setup sheet on the home screen was opened</li>
-            <li>That the Pro screen was shown and where it was opened from (iOS)</li>
-            <li>Completed purchases — the product ID, name and price, with no payment information (iOS)</li>
-            <li>That a full-screen ad (interstitial or app open) was shown and at which point, and, when the app starts without an app open ad, the reason and how long it waited</li>
+            <li>That the mode sheet or the Pro screen was shown and where it was opened from, how a rewarded ad on the mode sheet ended, that the Pro purchase button was tapped, and why a purchase did not complete</li>
+            <li>Completed purchases — the product ID, name and price, with no payment information</li>
+            <li>That a full-screen ad (interstitial, app open or rewarded) was shown and at which point, when an interstitial was delayed or skipped because the screen was being touched, and, when the app starts without an app open ad, the reason and how long it waited</li>
             <li>Whether this install already used the app before version 1.7.1 (to tell new installs from updates)</li>
         </ul>
-        <p>Sent along with it: an <strong>app instance ID</strong> that Google Analytics creates for this install, the platform (iOS or Android), the app version, the device model, OS version and language, and an approximate region (country and city) that Google Analytics derives from your IP address (Google Analytics does not store the IP address itself). The app does not send the advertising identifier (IDFA or Android advertising ID) or the iOS vendor identifier (IDFV) to Google Analytics, does not link the usage statistics to the advertising ID, and does not set a user ID; ad-related storage and ad personalization are turned off for these statistics. This information is not linked to any account or name and cannot identify you. <strong>Purpose:</strong> analysing how the app is used (rounds played, sessions, ads shown, the Pro screen). <strong>Storage:</strong> Google Analytics for Firebase (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). <strong>Retention:</strong> event-level data is deleted automatically after 2 months (our Google Analytics setting); aggregated reports (counts per day) are kept according to Google's policies. When you delete the App, the app instance ID disappears from your device. If you would like the records deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
+        <p>Sent along with it: an <strong>app instance ID</strong> that Google Analytics creates for this install, the platform (iOS or Android), the app version, the device model, OS version and language, and an approximate region (country and city) that Google Analytics derives from your IP address (Google Analytics does not store the IP address itself). The app does not send the advertising identifier (IDFA or Android advertising ID) or the iOS vendor identifier (IDFV) to Google Analytics, does not link the usage statistics to the advertising ID, and does not set a user ID; ad-related storage and ad personalization are turned off for these statistics. This information is not linked to any account or name and cannot identify you. <strong>Purpose:</strong> analysing how the app is used (rounds played, sessions, ads shown, the Pro screen) and seeing which of our ad campaigns bring which users. <strong>Storage:</strong> Google Analytics for Firebase (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). <strong>Retention:</strong> event-level data is deleted automatically after 2 months (our Google Analytics setting); aggregated reports (counts per day) are kept according to Google's policies. When you delete the App, the app instance ID disappears from your device. If you would like the records deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
+        <p>The usage statistics are linked to our own Google Ads account only so that we can see which of our ad campaigns an install came from. They are not used to target ads or to personalize ads, and ad personalization stays turned off.</p>
         <p><strong>Versions 1.4.0 to 1.7.0</strong> sent the same kind of usage statistics to our server instead, with a random identifier separate from the leaderboard identifier, stored using Supabase like the leaderboard records above. Those records are kept as follows: raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When version 1.7.1 or later first starts, it deletes that old random identifier from your device.</p>
 
         <h2>4. Advertising</h2>
@@ -82,13 +86,14 @@
             <li><strong>Supabase</strong> — for storing anonymous leaderboard records (and the anonymous usage statistics sent by versions 1.4.0 to 1.7.0)</li>
             <li><strong>Google Analytics for Firebase</strong> — for analysing how the app is used (anonymous usage statistics, since version 1.7.1)</li>
             <li><strong>Apple App Store</strong> — for processing the optional Pro purchase on iOS; we do not receive payment details</li>
+            <li><strong>Google Play</strong> — for processing the optional Pro purchase on Android; we do not receive payment details</li>
         </ul>
 
         <h2>7. International Data Transfers</h2>
         <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
         <ul>
             <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: leaderboard records (random identifier, board, completion time and mistake count) and the anonymous usage statistics sent by versions 1.4.0 to 1.7.0 (section 3). Purpose: operating the world leaderboard and analysing how the app is used.</li>
-            <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase: Data: app instance ID, the usage events in section 3, device model, OS version and language, app version, approximate region derived from the IP address, and purchase details on iOS (product ID, name and price). Purpose: analysing how the app is used. Retention: event-level data 2 months.</li>
+            <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase: Data: app instance ID, the usage events in section 3, device model, OS version and language, app version, approximate region derived from the IP address, and purchase details (product ID, name and price). Purpose: analysing how the app is used and seeing which of our ad campaigns bring which users. Retention: event-level data 2 months.</li>
             <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising data in section 4 (advertising identifier, IP address, device type and OS version, general location, ad interaction data, diagnostic and performance data). Purpose: serving ads.</li>
         </ul>
         <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 3 ("Anonymous World Leaderboard" and "Anonymous usage statistics"); information processed by Google is otherwise governed by Google's policies.</p>
