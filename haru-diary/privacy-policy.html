@@ -37,13 +37,13 @@
     <ul>
       <li>The App stores the ratings you log on a scale of 1 to 5 for mood, sleep, energy, stress, exercise and any items you create. It also saves your writing and the photos you attach.</li>
       <li>If you add optional details, the App saves what you select for feelings, reasons, activities, who you were with and the weather. It also saves anything you write about a moment to remember, gratitude or tomorrow.</li>
-      <li>Settings and app state: your item list, diary theme, language, reminder time, App Lock on/off, backup settings, whether usage stats are on, credits (in-app points, see 1-4) with your credit purchase and usage records, and when the update notice or rating request was last shown.</li>
+      <li>Settings and app state: your item list, diary theme, language, reminder time, App Lock status, backup settings, and usage stats preference; purchased theme IDs and the date and time of the last purchase check; the day you last watched ads to unlock features, how many times you did so that day, and when access to Advanced stats expires (see 1-4); credit records from earlier versions, if any; and the date and time the update notice or rating prompt was last shown.</li>
       <li>Home Screen widget: a summary of this week's entries is kept in storage on your device that only the widget reads; values you log from the widget are kept there until the App moves them into your diary.</li>
       <li>We (the developer) never receive your diary itself: your scores, what you write, your photos, your optional details or your item names. We do receive, through Google and only in aggregate, how often features are used and a few preset setting values, such as your backup method, whether App Lock is on, when your day starts and how many reminders you have (see 1-7).</li>
     </ul>
     <p><strong>1-2. Backup to your own cloud (optional, off until you turn it on)</strong></p>
     <ul>
-      <li>If you turn on backup, the App copies your entries (including optional details and anything you write), photos, your list of default and custom items, theme settings and credit records to a "Moodstamp" folder in <strong>your own</strong> iCloud Drive (iPhone) or Google Drive (Android, or iPhone if you choose it).</li>
+      <li>If you turn on backup, the App copies your entries (including optional details and anything you write), photos, your list of default and custom items, theme settings and any credit records from earlier versions to a "Moodstamp" folder in <strong>your own</strong> iCloud Drive (iPhone) or Google Drive (Android, or iPhone if you choose it).</li>
       <li>For Google Drive, you sign in with your Google account. The App asks only for the <code>drive.file</code> permission, so it can see only the files it created. Your Google account email is shown on your device ("Connected account") and is not sent to us.</li>
       <li>These files are stored by Apple or Google under your account. We cannot access them.</li>
     </ul>
@@ -52,14 +52,14 @@
       <li>The App shows ads with the Google AdMob SDK and requests <strong>non-personalized ads only</strong>. AdMob may automatically collect the advertising identifier (IDFA / Android advertising ID), device information, ad interaction data, diagnostic data and IP address (for approximate location) to serve ads and prevent fraud.</li>
       <li>Ads are not shown on the screen where you write today's entry.</li>
     </ul>
-    <p><strong>1-4. Subscription and credits</strong></p>
+    <p><strong>1-4. Subscription and theme purchases</strong></p>
     <ul>
-      <li>Pro is a monthly or yearly auto-renewing subscription. Credits are in-app points. You can get them by choosing to watch an ad while using the free version, on each day you open the App while subscribed to Pro, or by buying a credit pack in the App.</li>
-      <li>Payments for Pro and credit packs are processed by the Apple App Store or Google Play. We do not receive your payment method details.</li>
-      <li>When you buy credits, the App saves the transaction ID, the pack, the number of credits, the purchase date and time, and whether the purchase was refunded in the credit record on your device, along with how you used your credits. These records are kept only on your device and, if you turn on backup, in your own backup file (1-2). They are not sent to us.</li>
-      <li>On your device, the App checks with the Apple App Store or Google Play whether your subscription is active and whether a credit purchase is still waiting to be added. On iOS 18 or later, it also reads your App Store purchase history to restore purchased credits and show whether a purchase was refunded. The App does not send this information to us. If usage stats are on, the product and price of a purchase are included in them (1-7).</li>
-      <li>Credits have no cash value and cannot be exchanged for cash or transferred to anyone else.</li>
-      <li>To cancel, use your App Store account subscriptions (iPhone) or Google Play subscriptions (Android).</li>
+      <li>Pro is a monthly or yearly auto-renewing subscription. Paid diary themes are sold separately from Pro, each as a one-time purchase.</li>
+      <li>If you don't subscribe to Pro, you can watch a rewarded ad to unlock Advanced stats for 24 hours or generate one PDF report. You can do this up to five times per calendar day across both features. The App stores the date, the number of times you've used this option that day, and when your access to Advanced stats expires. This information stays on your device and is not included in backups or sent to us.</li>
+      <li>Payments and refunds for Pro and themes are handled by the Apple App Store or Google Play. We do not receive your payment method details.</li>
+      <li>When you open the App or tap Restore purchases, the App checks directly with the Apple App Store or Google Play to verify your subscription status and identify the themes you've purchased. The App stores only the IDs of purchased themes and the date and time of the last check on your device. It does not store transaction IDs. Neither the theme IDs nor the date and time of the last check are included in backups or sent to us. When you open the App on a new device, it checks with the store again. If usage stats are on, Firebase Analytics records the product you purchased and the amount you paid (see 1-7).</li>
+      <li>As of version 1.0.0, you can no longer earn, purchase, or spend credits, the in-app points used in earlier versions. If your device contains a record of past credit purchases and usage, the App reads that record without modifying or deleting it. You keep access to any themes and item slots you unlocked with credits. If you used credits to unlock Advanced stats, you can continue using the feature until your remaining access time expires. Your credit history stays on your device and, if you turn on backup, in your own cloud backup (see 1-2). The App does not send it to us.</li>
+      <li>To cancel your Pro subscription, go to Subscriptions in your Apple Account settings on iPhone or in Google Play on Android.</li>
     </ul>
     <p><strong>1-5. Update check</strong></p>
     <ul>
@@ -88,14 +88,14 @@
       <li>Backup and moving to a new phone (your own iCloud Drive or Google Drive)</li>
       <li>Serving non-personalized ads and preventing ad fraud (Google AdMob)</li>
       <li>Counting how the App is used so we can improve it (Firebase Analytics, 1-7)</li>
-      <li>Checking your subscription status, keeping credit purchase records, restoring purchased credits, and telling you about updates</li>
+      <li>Checking your subscription status and the themes you've bought, restoring purchases, and telling you about updates</li>
     </ul>
 
     <h2>3. Third-Party Sharing and Processing</h2>
     <ul>
       <li><strong>Google AdMob</strong> (Google LLC): ad data described in 1-3. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
       <li><strong>Apple iCloud Drive / Google Drive</strong>: only if you turn on backup, your diary is stored in your own account under Apple's or Google's terms. We do not receive it.</li>
-      <li><strong>Apple App Store / Google Play</strong>: process payments and refunds for Pro subscriptions and credit packs.</li>
+      <li><strong>Apple App Store / Google Play</strong>: process payments and refunds for Pro subscriptions and theme purchases.</li>
       <li><strong>Firebase Analytics</strong> (Google LLC): the usage stats described in 1-7. You can turn this off in Settings. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
       <li>We do not sell your data or share it with anyone other than those listed here.</li>
     </ul>
