@@ -17,7 +17,7 @@
         <h1>개인정보처리방침</h1>
         <p><strong>앱 이름:</strong> 러닝 캘린더</p>
         <p><strong>개발자:</strong> 맥스랩</p>
-        <p><strong>시행일:</strong> 2026년 12월 6일</p>
+        <p><strong>시행일:</strong> 2026년 12월 22일</p>
 
         <h2>1. 수집하는 정보와 이용 목적</h2>
         <p>본 앱은 이름·이메일·전화번호 같은 개인 식별 정보를 묻거나 저장하지 않으며, 계정이 없습니다. 다만 아래의 익명 사용 통계, 오류·충돌 보고, 광고(Google AdMob) 때문에 일부 정보가 기기 밖으로 전송됩니다.</p>
@@ -51,7 +51,14 @@
             <li>광고 상호작용(광고 노출·클릭)</li>
             <li>진단·성능 데이터</li>
         </ul>
-        <p>iOS에서는 앱 추적 허용을 선택한 경우에만 맞춤형 광고를, 그렇지 않으면 비맞춤형 광고를 요청합니다. Android에서는 비맞춤형 광고를 요청합니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참조하시기 바랍니다. 광고 추적은 기기 설정(iOS: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적, Android: 설정 &gt; Google &gt; 광고)에서 제한할 수 있습니다. AdMob이 수집한 정보의 보관·삭제는 Google의 정책을 따릅니다.</p>
+        <p>앱은 다음과 같이 광고를 요청합니다.</p>
+        <ul>
+            <li><strong>iOS</strong>: 앱 추적을 허용한 경우에만 맞춤형 광고를, 그렇지 않으면 비맞춤형 광고를 요청합니다.</li>
+            <li><strong>Android 1.14.1 이상</strong>: 기기 시간대가 대한민국(서울)이면 비맞춤형으로 제한하지 않고 광고를 요청합니다. 이때 Google은 광고 ID 등을 이용해 관심사에 맞춘 광고(맞춤형 광고)를 보여 줄 수 있습니다. 앱은 기기에 설정된 시간대만 확인하며, 이를 위해 위치 권한을 요청하지 않습니다. 시간대가 그 밖의 지역이거나 확인되지 않으면 비맞춤형 광고를 요청합니다.</li>
+            <li><strong>Android 1.14.0 이하</strong>: 비맞춤형 광고를 요청합니다.</li>
+            <li><strong>유럽경제지역(EEA)·영국·스위스</strong>: Android 앱은 이 지역에서 광고 동의 화면을 띄우지 않습니다. Google 정책에 따라 이 지역의 Android 이용자에게는 맞춤형 광고가 표시되지 않으며, 비맞춤형 광고나 제한된 광고만 표시될 수 있습니다.</li>
+        </ul>
+        <p>맞춤형 광고를 원하지 않으면 Android 기기의 설정 &gt; Google &gt; 광고에서 광고 ID를 삭제하거나 재설정할 수 있고, 기기에 따라 광고 맞춤설정을 끌 수 있습니다. iOS에서는 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 허용을 끌 수 있습니다. Google은 만 18세 미만으로 알려진 Google 계정 사용자에게는 맞춤형 광고를 표시하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참조하시기 바랍니다. AdMob이 수집한 정보의 보관·삭제는 Google의 정책을 따릅니다.</p>
 
         <h2>2. 기기에 저장하는 정보</h2>
         <p>광고 제거 권한과 마지막 확인 시각, 결제 확인 대기 여부, 관심 대회 목록과 알림 예약은 사용자 기기에만 저장되며 앱을 삭제하면 함께 삭제됩니다. 앱 1.12.0 이하 버전이 만든 통계 식별자는 1.13.0부터 쓰지 않으며, 앱을 삭제하면 지워집니다. Firebase 앱 인스턴스 ID는 위 익명 사용 통계와 함께 전송되고, 앱을 삭제하면 기기에서 사라집니다.</p>
@@ -71,7 +78,7 @@
         <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
         <ul>
             <li><strong>Google LLC</strong>(미국) — Google Analytics for Firebase: 이전 항목: 위 익명 사용 통계의 보내는 값(Firebase 앱 인스턴스 ID, 앱 버전, 플랫폼, 기기 모델·OS 버전·언어, 국가·지역, 이벤트 이름·시각·딸린 값, 첫 실행·세션·사용 시간, iOS의 광고 노출 기록). 목적: 사용 현황 분석과 앱 개선. 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송. 보유 기간: 이벤트 단위 기록 2개월.</li>
-            <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자(IDFA/GAID), 기기 정보, 대략적인 위치(IP 주소 기반), 광고 상호작용, 진단·성능 데이터. 목적: 광고 제공과 측정. 보유 기간: Google의 정책에 따릅니다.</li>
+            <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자(IDFA/GAID), 기기 정보, 대략적인 위치(IP 주소 기반), 광고 상호작용, 진단·성능 데이터. 목적: 광고 제공(맞춤형 광고 포함)과 측정. 보유 기간: Google의 정책에 따릅니다.</li>
             <li><strong>Functional Software, Inc.</strong>(Sentry, 미국) — 이전 항목: 위 오류·충돌 보고의 보내는 값(오류 종류·스택, 앱 버전·빌드 번호, 기기 모델·OS 버전, 기기 상태, 언어·시간대, 실패한 단계·응답 상태 코드). 목적: 앱 오류를 찾아 고치기. 시기·방법: 오류가 날 때, 또는 앱이 갑자기 종료된 경우 다음 실행 때 네트워크(HTTPS)로 전송. 보유 기간: 30일. IP 주소는 저장하지 않도록 설정했습니다.</li>
             <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 앱 1.12.0 이하 버전만: 이전 항목: 위 익명 사용 통계 절의 1.12.0 이하 버전이 보내는 값(무작위 기기 식별자, 앱 버전, 플랫폼, 이벤트 이름과 시각, 이벤트에 딸린 값). 목적: 기능 사용 현황 분석과 앱 개선. 시기·방법: 앱을 사용하는 동안 네트워크(HTTPS)로 전송. 보유 기간: 위 "1. 수집하는 정보와 이용 목적" 절의 보관 기간.</li>
         </ul>
@@ -98,7 +105,7 @@
 
         <div lang="en">
         <h1>Privacy Policy (English)</h1>
-        <p><strong>App:</strong> Running Calendar (러닝 캘린더) · <strong>Developer:</strong> MaxLab · <strong>Effective date:</strong> December 6, 2026</p>
+        <p><strong>App:</strong> Running Calendar (러닝 캘린더) · <strong>Developer:</strong> MaxLab · <strong>Effective date:</strong> December 22, 2026</p>
 
         <h2>1. Information We Collect and Why</h2>
         <p>The App has no accounts and does not ask for or store your name, email address or phone number. Some information leaves your device because of the anonymous usage statistics, error and crash reports, and ads (Google AdMob) described below.</p>
@@ -106,7 +113,7 @@
             <li><strong>Anonymous usage statistics (Google Analytics for Firebase)</strong>: starting with version 1.13.0, the App sends usage events (such as opening the App, viewing race details and ads being shown) to Google Analytics for Firebase, operated by Google LLC. What is sent: the Firebase app instance ID (a random ID created each time the App is installed, separate from your advertising ID or any account), app version, platform (iOS/Android), device model, OS version and language, country and region (estimated from your IP address; Google states that Google Analytics does not store IP addresses), event names and times, values attached to events (for example the type and position of an ad shown, how a race website was opened), first-open, session and engagement time, and on iOS the ad exposure records that the ad SDK logs automatically (ad unit and exposure time). What is not sent: your device's precise location (GPS), search terms, your saved races, contacts, or your advertising ID. Purpose: analyzing feature usage and improving the App.</li>
             <li><strong>Earlier versions (Supabase)</strong>: version 1.12.0 or earlier stores anonymous usage events for the same purpose in Supabase on our behalf: a random device identifier created by the App, app version, platform, event names and times, and values attached to events. Starting with version 1.13.0, nothing is sent to Supabase.</li>
             <li><strong>Error and crash reports (Sentry)</strong>: starting with version 1.13.0, when the App crashes or hits an error, it sends error information to Sentry, operated by Functional Software, Inc.: the error type and where in the code it happened (stack trace), app version and build number, device model and OS version, device state such as memory and storage, language and time zone, and the step that failed with its response status code. Your device's precise location (GPS), search terms, saved races, contacts, advertising ID and usage statistics ID are not sent, and we have configured Sentry not to store IP addresses. Purpose: finding and fixing errors in the App.</li>
-            <li><strong>Advertising (Google AdMob)</strong>: advertising identifier (IDFA/GAID), device information (model, OS version), approximate location (based on IP address), ad interactions (impressions, clicks), and diagnostic and performance data. On iOS, personalized ads are requested only if you allow app tracking; otherwise, and on Android, non-personalized ads are requested.</li>
+            <li><strong>Advertising (Google AdMob)</strong>: advertising identifier (IDFA/GAID), device information (model, OS version), approximate location (based on IP address), ad interactions (impressions, clicks), and diagnostic and performance data. On iOS, personalized ads are requested only if you allow app tracking; otherwise non-personalized ads are requested. On Android, from version 1.14.1, if your device's time zone is set to South Korea (Seoul), ad requests are not limited to non-personalized ads, so Google may show ads based on your interests (personalized ads) using your advertising ID and other data. The App only checks the time zone set on your device and does not ask for location permission to do this. If the time zone is anywhere else or cannot be read, and in version 1.14.0 or earlier, non-personalized ads are requested. In the European Economic Area (EEA), the UK and Switzerland, the Android App does not show an ad consent screen; under Google's policies, Android users there are not shown personalized ads and may be shown only non-personalized or limited ads. To opt out of personalized ads, delete or reset your advertising ID (or, on some devices, turn off ads personalization) in Settings &gt; Google &gt; Ads on Android, or turn off tracking in Settings &gt; Privacy &amp; Security &gt; Tracking on iOS. Google does not show personalized ads to users whose Google Account is known to be under 18.</li>
             <li><strong>On your device</strong>: your ad-free status, last verification time, pending purchase flag, saved races and scheduled reminders are stored only on your device and are deleted when you delete the App. The statistics identifier created by version 1.12.0 or earlier is no longer used from version 1.13.0 and is deleted when you delete the App. The Firebase app instance ID is sent with the usage statistics above and is removed from your device when you delete the App.</li>
         </ul>
 
@@ -121,7 +128,7 @@
         <p>We do not sell your information. The following information is transferred to and stored in other countries:</p>
         <ul>
             <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase: Data: the usage statistics above. Purpose: usage analysis and app improvement. When and how: sent over the network (HTTPS) while you use the App. Retention: event-level records for 2 months.</li>
-            <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising information above. Purpose: serving and measuring ads (see the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>). Retention: according to Google's policies.</li>
+            <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: the advertising information above. Purpose: serving ads (including personalized ads) and measuring them (see the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>). Retention: according to Google's policies.</li>
             <li><strong>Functional Software, Inc.</strong> (Sentry, United States) — Data: the error and crash reports above. Purpose: finding and fixing errors in the App. When and how: sent over the network (HTTPS) when an error happens, or on the next launch after a crash. Retention: 30 days. Sentry is configured not to store IP addresses.</li>
             <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — version 1.12.0 or earlier only: Data: the anonymous usage events sent by those versions. Purpose: usage analysis and app improvement. When and how: sent over the network (HTTPS) while you use the App. Retention: as described in Section 2.</li>
         </ul>
