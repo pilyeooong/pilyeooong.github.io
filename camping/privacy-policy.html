@@ -25,8 +25,9 @@
       <a href="privacy-ko.html">한국어</a>
     </div>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: December 23, 2026</p>
-    <p>This policy applies to Campfire Crackle (Korean title: 모닥불 피우는 밤, the "App"), a mobile game for iPhone and Android provided by MaxLab. The App has no accounts or sign-in. We do not collect your name, email address, phone number, contacts, photos, location or advertising identifier. The App contains no ads and no ad-tracking tools.</p>
+    <p class="date">Effective date: December 24, 2026</p>
+    <p>This policy applies to Campfire Crackle (Korean title: 모닥불 피우는 밤, the "App"), a mobile game for iPhone and Android provided by MaxLab. The App has no accounts or sign-in. We do not collect your name, email address, phone number, contacts, photos or precise location. Ads appear only when you tap a button to watch one.</p>
+    <p>The usage statistics (Google Analytics for Firebase) and ads (Google AdMob) described below are included in versions built on or after December 24, 2026. Earlier test versions send only the anonymous counts.</p>
 
     <h2>1. Information We Collect</h2>
     <p><strong>Anonymous counts (Supabase).</strong> To learn whether the App starts properly and what errors occur, the App sends only the following to our server:</p>
@@ -36,41 +37,79 @@
     </ul>
     <p>The server stores these only as daily totals. The App never creates or sends an ID for you or your device, so we cannot tell whose counts are whose. Error messages, what you do in the game and your sound settings are not sent. If you are offline, the App keeps unsent counts on your device and sends them later.</p>
     <p>As with any network request, the server technically receives your IP address. We do not store it in our database. It may remain for a short time in the access logs of Supabase, which runs the server.</p>
-    <p><strong>Stored only on your device.</strong> The days you visited, what was there each night (the sky, what you put on the fire, the food you grilled), how long you relaxed, your photo album, sound levels and sleep timer stay on your device and are not sent to us. Photos in the album are pictures drawn by the App. The App does not use your camera or photo library.</p>
+    <p><strong>Usage statistics (Google Analytics for Firebase).</strong> To learn how many people use the App, whether they come back and at what point they stop playing, the App sends:</p>
+    <ul>
+      <li>Events during a night: tapping “Hit the road” or “Just relax,” parking the car, lighting the fire, putting food on your plate, starting to relax, leaving, or the sleep timer turning everything off. The area you were in (forest, lake or beach) is sent with each event.</li>
+      <li>Whether you finished a night that ends with a photo, and where you camped.</li>
+      <li>Whether you opened the trunk, the list of places or the beach tour.</li>
+      <li>Gift buttons: whether a button was shown or tapped, whether the ad was watched to the end, closed early or could not be shown, and whether you received the gift.</li>
+      <li>For a completed purchase, the product ID, price and currency. We never receive your card or payment details.</li>
+      <li>Recorded automatically by Google Analytics: the first time the App is opened, the start and length of each session, App and OS updates, ad requests, impressions and taps reported by the AdMob SDK and, on Android, removal of the App or clearing of its data.</li>
+      <li>Sent with all of these: an app-instance identifier that Firebase creates for this App, the platform, the App version, device model, OS version, language, and an approximate location (country and city) that Google derives from your IP address.</li>
+    </ul>
+    <p>Your photos, the food you grilled, what you put on the fire and your sound settings are not part of the usage statistics.</p>
+    <p><strong>Ads (Google AdMob).</strong> To offer gifts for watching an ad, the Google AdMob SDK loads an ad in advance and may automatically collect the information below. If you own Gifts without ads, the App does not load ads once it has confirmed this.</p>
+    <ul>
+      <li>Device identifiers tied to the App or its developer. The App does not ask for tracking permission on iPhone or use the Android advertising ID permission, so the advertising identifier (IDFA or Android advertising ID) cannot be read. Only non-personalized ads are requested.</li>
+      <li>Device information (model, OS version)</li>
+      <li>App usage data (ad impressions and clicks)</li>
+      <li>Diagnostic and performance data</li>
+      <li>IP address (used to estimate an approximate location)</li>
+      <li>Your consent choices, if you are in a region where the App asks for consent to ads</li>
+    </ul>
+    <p><strong>Ad switches (Supabase).</strong> So that we can stop a faulty ad, the App downloads a short list from our server that says which ads are on or off. The request contains no user ID or gameplay history, but the server technically receives your IP address.</p>
+    <p><strong>Stored only on your device.</strong> The days you visited, what the sky was like each night, what you put on the fire, what you grilled, how long you relaxed, your photo album, your embers and items, sound levels, sleep timer, the purchase status last confirmed with the store, and the times of recent ad taps (kept so that ads can pause after too many taps) stay on your device and are not sent to us. Only the usage statistics listed above (such as the steps of a night, or the product and price when you complete a purchase) are sent separately. Photos in the album are pictures drawn by the App. The App does not use your camera or photo library.</p>
     <p><strong>Phone calls.</strong> The App checks, only on your device, whether the phone is ringing or in a call so it can pause the sound. It cannot see phone numbers or hear calls, and nothing about calls is stored or sent.</p>
 
     <h2>2. How We Use Information</h2>
     <ul>
       <li>To find and fix problems that keep the App from starting or showing its scenes (anonymous counts)</li>
+      <li>To see at what point people stop playing and improve the App (usage statistics)</li>
+      <li>To show non-personalized ads and measure their performance (Google AdMob), and to stop faulty ads (ad switches)</li>
+      <li>To unlock and restore purchases (purchase status from the App Store or Google Play)</li>
     </ul>
 
     <h2>3. Sharing and Service Providers</h2>
-    <p>We do not sell personal information or use it for advertising. Supabase runs the server that stores the counts on our behalf.</p>
+    <p>We do not sell personal information. The following services process it on our behalf or under their own policies:</p>
+    <ul>
+      <li>Google Analytics for Firebase (Google) receives the usage statistics in Section 1. The App does not give it your advertising ID: the SDK is set not to collect it, ad-related consent settings in Google Analytics are set to “denied,” and Google signals are turned off. The statistics are not used to personalize ads.</li>
+      <li>Google AdMob (Google) shows the ads. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li>Supabase runs the server that holds the anonymous counts and the ad switches on our behalf.</li>
+      <li>Purchases are processed by Apple (App Store) or Google (Google Play) under their own privacy policies. The App checks with the store which purchases you own.</li>
+    </ul>
 
     <h2>4. International Transfers</h2>
-    <p>Supabase Inc. (server location: Singapore): network requests that carry the counts in Section 1, including your IP address, for the purpose of finding and fixing errors. They are sent over HTTPS when the App opens and when an error occurs, and kept as described in Section 5. If you use the App offline, nothing is sent and every feature still works. Counts from that time may be sent once you reconnect. The App has no setting to turn this off.</p>
+    <ul>
+      <li>Google LLC (United States), Google Analytics for Firebase: the usage statistics in Section 1, to improve the App.</li>
+      <li>Google LLC (United States), Google AdMob: the advertising data in Section 1, to show non-personalized ads and measure their performance.</li>
+      <li>Supabase Inc. (server location: Singapore): the network requests that send the counts and download the ad switches, including your IP address, to find and fix errors and to stop faulty ads.</li>
+    </ul>
+    <p>Data is sent over HTTPS while you use the App and kept as described in Section 5. Nothing is sent while you are offline. Camping and sounds still work, but you cannot watch ads for gifts or make purchases. Counts and statistics from that time may be sent once you reconnect. The App has no setting to turn off the counts or usage statistics.</p>
 
     <h2>5. Retention and Deletion</h2>
     <ul>
       <li>Daily totals contain nothing that identifies you and are kept for as long as we provide the App.</li>
+      <li>Usage statistics tied to the app instance ID in Google Analytics for Firebase are deleted automatically no later than 2 months after you last use the App. Combined totals that don’t point to anyone (such as the number of users per day) are kept longer.</li>
+      <li>Data collected by Google AdMob is kept and deleted under Google's policies.</li>
       <li>Data on your device is removed when you delete the App. If device backup is on, your iPhone or Android phone may include this data in your iCloud or Google account backup. Apple and Google manage those backups, and we cannot see them.</li>
     </ul>
 
     <h2>6. Tracking</h2>
-    <p>The App does not track you across other companies' apps or websites and does not ask for App Tracking Transparency permission.</p>
+    <p>The App does not track you across other companies' apps or websites and does not ask for App Tracking Transparency permission. Only non-personalized ads are requested.</p>
 
     <h2>7. Security</h2>
     <p>Data is encrypted in transit with HTTPS. Our server holds no per-user records, and the stored totals cannot be read from outside.</p>
 
     <h2>8. Your Rights</h2>
-    <p>You may ask to access, correct, delete or restrict the use of your personal information using the contact in Section 11. Because the totals contain nothing that points to you, we cannot find which counts came from you. You can remove the data on your device yourself by deleting the App.</p>
+    <p>You may ask to access, correct, delete or restrict the use of your personal information using the contact information in Section 11. Because the totals contain nothing that points to you, we cannot find which counts came from you. Because the App has no accounts, we may also be unable to tell which usage statistics are yours; statistics tied to an app instance ID are deleted automatically as described in Section 5. You can remove the data on your device yourself by deleting the App.</p>
+    <p>Where the App asks for consent to ads (such as the EEA, the UK and Switzerland), you can change your choice at any time under Ad privacy settings at the bottom of the trunk.</p>
 
     <h2>9. Children</h2>
     <p>The App is not directed to children under 13 (under 14 in Korea), and we do not knowingly collect personal information from children.</p>
 
     <h2>10. For Users in the EEA, UK and Switzerland (GDPR)</h2>
     <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>).</p>
-    <p>Legal basis: we process the network requests described in Section 1 on the basis of our legitimate interests in keeping the App working (Art. 6(1)(f) GDPR).</p>
+    <p>Legal basis: we process the network requests described in Section 1 on the basis of our legitimate interests in keeping the App working and improving it (Art. 6(1)(f) GDPR). Processing for ads that requires consent is based on the choice you make in the consent message (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
     <p>You have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority.</p>
 
     <h2>11. Privacy Officer and Contact</h2>
