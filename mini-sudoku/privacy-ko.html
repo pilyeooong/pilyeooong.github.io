@@ -1,63 +1,95 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보처리방침 - 미니 스도쿠</title>
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
-        .container { max-width: 800px; margin: 0 auto; }
-        h1 { color: #333; }
-        h2 { color: #555; margin-top: 30px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>미니 스도쿠 - 개인정보처리방침</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #0b2f2c; background: #e6faf5; padding: 20px; word-break: keep-all; }
+    .container { max-width: 720px; margin: 0 auto; background: #fffdf6; border: 2px solid #0b2f2c; border-radius: 14px; padding: 34px 26px; }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #cceee6; }
+    p, li { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .date { font-size: 13px; color: #3e5f5b; margin-bottom: 22px; }
+    .lang { text-align: right; margin-bottom: 18px; }
+    .lang a { font-size: 14px; margin-left: 12px; }
+    a { color: #0f766e; }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>개인정보처리방침</h1>
-        <p><strong>앱 이름:</strong> 미니 스도쿠 - 두뇌 퍼즐</p>
-        <p><strong>개발자:</strong> pilyeooong</p>
-        <p><strong>최종 업데이트:</strong> 2026년 12월 1일</p>
+  <div class="container">
+    <div class="lang"><a href="privacy-policy.html">English</a><a href="privacy-ko.html">한국어</a></div>
+    <h1>개인정보처리방침</h1>
+    <p class="date">시행일: 2026년 12월 27일</p>
+    <p>본 방침은 맥스랩이 iPhone용으로 제공하는 퍼즐 게임 「미니 스도쿠 - 두뇌 퍼즐」(이하 "앱")에 적용됩니다. 앱은 회원가입이나 로그인을 요구하지 않으며 이름, 이메일, 전화번호, 연락처, 사진, 정확한 위치를 수집하지 않습니다.</p>
 
-        <h2>1. 개인정보 수집</h2>
-        <p>본 앱은 <strong>사용자의 개인정보를 수집하지 않습니다</strong>. 회원가입, 로그인, 연락처 입력이 필요하지 않습니다.</p>
+    <h2>1. 처리하는 정보</h2>
+    <p><strong>기기에만 저장하는 것.</strong> 아래 내용은 이용자의 기기에 저장하며 저희에게 보내지 않습니다.</p>
+    <ul>
+      <li>푼 판의 기록(시간, 실수 수, 판 크기, 난이도, 날짜)과 최고 기록</li>
+      <li>이어서 풀 수 있게 남겨 둔 풀던 판</li>
+      <li>고른 언어, 판 크기, 난이도와 안내를 이미 봤는지</li>
+      <li>너무 자주 누르면 광고를 쉬게 하려고 적어 두는 최근 광고 클릭 시각과, 서버에서 받은 광고 스위치 목록</li>
+    </ul>
+    <p><strong>광고(Google AdMob).</strong> 앱은 배너, 네이티브, 전면, 앱 오프닝 광고를 보여 줍니다. 이때 Google AdMob SDK가 아래 정보를 자동으로 수집할 수 있습니다.</p>
+    <ul>
+      <li>앱이나 개발자별로 주어지는 기기 식별자. 앱은 추적 허락을 요청하지 않으므로 기기의 광고 식별자(IDFA)는 읽지 못합니다.</li>
+      <li>기기 정보(기기 모델, 운영체제 버전)</li>
+      <li>앱 사용 데이터(광고 노출과 클릭)</li>
+      <li>진단 및 성능 데이터</li>
+      <li>IP 주소(대략적인 위치 추정에 사용)</li>
+    </ul>
+    <p><strong>맞춤형 광고.</strong> 앱은 광고 요청을 비맞춤형으로 제한하지 않으므로, Google이 위 정보와 Google이 가진 정보를 이용해 관심사에 맞춘 광고를 보여 줄 수 있습니다. 원하지 않으면 <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google 내 광고 센터</a>에서 맞춤 광고를 끌 수 있습니다. 유럽경제지역, 영국, 스위스에서는 앱이 광고 동의를 받지 않으며, 맞춤형이 아닌 광고나 제한된 광고만 나올 수 있습니다.</p>
+    <p><strong>광고 스위치(Supabase).</strong> 1.2.0 버전부터 앱은 문제가 있는 광고를 멈출 수 있도록, 광고를 켤지 끌지 적은 짧은 목록을 저희 서버에서 내려받습니다. 이 요청에는 이용자를 가리키는 값이나 풀이 기록을 담지 않습니다. 다른 네트워크 요청처럼 서버가 기술적으로 IP 주소를 받게 되며, 서버를 운영하는 Supabase의 접속 기록에 짧은 기간 남을 수 있습니다.</p>
+    <p><strong>새 버전 확인(Apple).</strong> 앱은 새 버전이 나왔는지 Apple의 App Store 공개 조회 서비스에 묻습니다. 이용자를 가리키는 값은 담지 않습니다.</p>
 
-        <h2>2. 로컬 데이터 저장</h2>
-        <p>앱은 다음 정보만 사용자 기기 내부에(AsyncStorage) 저장합니다. 이 데이터는 절대 외부로 전송되지 않습니다:</p>
-        <ul>
-            <li>푼 퍼즐 기록(시간, 실수 수, 판 크기, 난이도)과 개인 최단 기록</li>
-            <li>나중에 이어 풀 수 있는 풀던 판</li>
-            <li>선택한 언어, 판 크기, 난이도 설정</li>
-        </ul>
-        <p>앱을 삭제하면 로컬에 저장된 모든 데이터가 함께 삭제됩니다.</p>
+    <h2>2. 이용 목적</h2>
+    <ul>
+      <li>풀던 판과 기록을 보여 주기(기기에 저장한 내용)</li>
+      <li>광고를 보여 주고 성과를 측정하기(Google AdMob), 문제가 있는 광고를 멈추기(광고 스위치)</li>
+      <li>새 버전이 나왔을 때 알려 주기</li>
+    </ul>
 
-        <h2>3. 광고</h2>
-        <p>본 앱은 배너, 네이티브, 전면, 앱 오프닝 광고를 위해 <strong>Google AdMob</strong>을 사용합니다. AdMob은 다음과 같은 기기 수준 데이터를 수집할 수 있습니다:</p>
-        <ul>
-            <li>기기 광고 식별자(iOS의 IDFA, Android의 AAID)</li>
-            <li>IP 주소, 기기 종류, 운영체제 버전</li>
-            <li>IP 기반의 대략적인 위치 정보</li>
-            <li>광고 상호작용 데이터(노출, 클릭)</li>
-        </ul>
-        <p>이 데이터는 Google이 수집하며, Google의 개인정보처리방침을 따릅니다: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-        <p>iOS에서 이 앱은 앱 추적 투명성(ATT) 권한을 요청하지 않으며, 다른 회사의 앱이나 웹사이트에 걸쳐 사용자를 추적하지 않습니다. 이 권한이 없으면 iOS는 광고 식별자(IDFA)를 앱과 AdMob에 주지 않으므로, 광고에는 위에 적은 그 밖의 기기 정보와 맥락 정보가 쓰입니다.</p>
+    <h2>3. 제3자 제공 및 처리 위탁</h2>
+    <p>개인정보를 판매하지 않습니다. 아래 서비스가 각자의 방침에 따라, 또는 저희를 대신해 정보를 처리합니다.</p>
+    <ul>
+      <li>Google AdMob(Google): 광고를 보여 주고 1항의 광고 데이터를 처리합니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고해 주세요.</li>
+      <li>Supabase: 광고 스위치를 두는 서버를 저희를 대신해 운영합니다.</li>
+    </ul>
 
-        <h2>4. 아동의 개인정보 보호</h2>
-        <p>본 앱은 모든 연령에 적합하며, 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+    <h2>4. 개인정보의 국외 이전</h2>
+    <ul>
+      <li>Google LLC(미국): 1항의 광고 데이터. 목적은 광고 제공과 성과 측정입니다.</li>
+      <li>Supabase Inc.(서버 위치: 싱가포르): 광고 스위치를 내려받는 네트워크 요청(IP 주소 포함). 목적은 문제가 있는 광고 멈추기입니다.</li>
+    </ul>
+    <p>앱을 쓰는 동안 네트워크(HTTPS)로 전송하며, 보유 기간은 5항과 같습니다. 국외 이전을 원하지 않으면 인터넷을 끄고 쓰실 수 있습니다. 이때도 스도쿠는 모두 풀 수 있고 광고만 나오지 않습니다.</p>
 
-        <h2>5. 제3자 서비스</h2>
-        <p>앱은 다음 제3자 서비스를 사용합니다:</p>
-        <ul>
-            <li><strong>Google AdMob</strong> — 광고 노출</li>
-        </ul>
+    <h2>5. 보유·이용 기간 및 파기</h2>
+    <ul>
+      <li>기기에 저장된 내용은 앱을 삭제하면 지워집니다. 기기 백업을 켜 두셨다면 iPhone이 이 내용을 이용자의 iCloud 백업에 포함할 수 있으며, 저희는 볼 수 없습니다.</li>
+      <li>Google AdMob이 수집한 데이터의 보관과 삭제는 Google의 정책을 따릅니다.</li>
+      <li>저희 서버에는 이용자에 관한 기록을 저장하지 않습니다.</li>
+    </ul>
 
-        <h2>6. 데이터 보안</h2>
-        <p>본 앱은 개인정보를 수집·전송하지 않으므로 개발자 측에서 발생할 수 있는 개인정보 유출 위험이 없습니다.</p>
+    <h2>6. 추적</h2>
+    <p>앱은 앱 추적 투명성(ATT) 권한을 요청하지 않으며, 광고 식별자(IDFA)를 쓰지 않습니다.</p>
 
-        <h2>7. 문의사항</h2>
-        <p>개인정보처리방침에 대한 문의는 <a href="mailto:pilyeooong@gmail.com">pilyeooong@gmail.com</a>으로 연락 주세요.</p>
+    <h2>7. 안전성 확보 조치</h2>
+    <p>전송 구간은 HTTPS로 암호화합니다. 저희 서버에는 이용자별 기록을 두지 않습니다.</p>
 
-        <h2>8. 정책 변경</h2>
-        <p>본 개인정보처리방침은 변경될 수 있으며, 최신 버전은 이 URL에서 항상 확인할 수 있습니다.</p>
-    </div>
+    <h2>8. 이용자의 권리와 행사 방법</h2>
+    <p>이용자는 10항의 연락처로 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 수 있습니다. 다만 저희에게는 이용자를 가리키는 기록이 없어 찾아 드릴 내용이 없을 수 있습니다. 기기에 저장된 내용은 앱을 삭제해 직접 지울 수 있습니다. Google이 처리하는 정보에 관한 권리는 Google의 방침에 따라 Google에 행사할 수 있습니다.</p>
+
+    <h2>9. 아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 의도적으로 아동의 개인정보를 수집하지 않습니다.</p>
+
+    <h2>10. 개인정보 보호책임자</h2>
+    <p>맥스랩 운영자 · maxlab.kr@gmail.com</p>
+
+    <h2>11. 변경 사항</h2>
+    <p>본 방침이 변경되면 이 페이지에 변경된 시행일과 함께 공지합니다.</p>
+  </div>
 </body>
 </html>

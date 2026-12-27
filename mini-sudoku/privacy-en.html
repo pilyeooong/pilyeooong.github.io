@@ -1,63 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Mini Sudoku</title>
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
-        .container { max-width: 800px; margin: 0 auto; }
-        h1 { color: #333; }
-        h2 { color: #555; margin-top: 30px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Sudoku - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #0b2f2c; background: #e6faf5; padding: 20px; word-break: keep-all; }
+    .container { max-width: 720px; margin: 0 auto; background: #fffdf6; border: 2px solid #0b2f2c; border-radius: 14px; padding: 34px 26px; }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #cceee6; }
+    p, li { font-size: 15px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .date { font-size: 13px; color: #3e5f5b; margin-bottom: 22px; }
+    .lang { text-align: right; margin-bottom: 18px; }
+    .lang a { font-size: 14px; margin-left: 12px; }
+    a { color: #0f766e; }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p><strong>App Name:</strong> Mini Sudoku - Brain Game</p>
-        <p><strong>Developer:</strong> pilyeooong</p>
-        <p><strong>Last Updated:</strong> December 1, 2026</p>
+  <div class="container">
+    <div class="lang"><a href="privacy-policy.html">English</a><a href="privacy-ko.html">한국어</a></div>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: December 27, 2026</p>
+    <p>This policy applies to Mini Sudoku - Brain Game (the "App"), a puzzle game for iPhone provided by MaxLab. The App has no accounts or sign-in. We do not collect your name, email address, phone number, contacts, photos or precise location.</p>
 
-        <h2>1. Personal Information Collection</h2>
-        <p>This app <strong>does not collect any personal information</strong> from users. No account registration, sign-in, or contact details are required.</p>
+    <h2>1. Information Involved</h2>
+    <p><strong>Stored only on your device.</strong> The following stays on your device and is not sent to us:</p>
+    <ul>
+      <li>Your solved boards (time, mistakes, board size, difficulty and date) and your best times</li>
+      <li>An unfinished board, so you can pick it up later</li>
+      <li>Your language, board size and difficulty, and which hints you have already seen</li>
+      <li>The times of recent ad taps, kept so that ads can pause after too many taps, and the ad switch list downloaded from our server</li>
+    </ul>
+    <p><strong>Ads (Google AdMob).</strong> The App shows banner, native, full-screen and app open ads. When it does, the Google AdMob SDK may automatically collect:</p>
+    <ul>
+      <li>Device identifiers tied to the App or its developer. The App does not ask for tracking permission, so it cannot read your device's advertising identifier (IDFA).</li>
+      <li>Device information (model, operating system version)</li>
+      <li>App usage data (ad impressions and clicks)</li>
+      <li>Diagnostic and performance data</li>
+      <li>IP address (used to estimate an approximate location)</li>
+    </ul>
+    <p><strong>Personalized ads.</strong> The App does not limit its ad requests to non-personalized ads, so Google may use the information above, together with information it already holds, to show ads based on your interests. You can turn off personalized ads in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google's My Ad Center</a>. In the European Economic Area, the United Kingdom and Switzerland, the App does not ask for ad consent, and only non-personalized or limited ads may appear.</p>
+    <p><strong>Ad switches (Supabase).</strong> From version 1.2.0, the App downloads a short list from our server that says which ads are on or off, so that we can stop a faulty ad. The request contains no user ID and nothing about your puzzles. As with any network request, the server technically receives your IP address, which may remain for a short time in the access logs of Supabase, which runs the server.</p>
+    <p><strong>Checking for updates (Apple).</strong> The App asks Apple's public App Store lookup service whether a newer version is available. The request contains nothing that identifies you.</p>
 
-        <h2>2. Local Data Storage</h2>
-        <p>The app stores the following information locally on your device only (using AsyncStorage). This data never leaves your device:</p>
-        <ul>
-            <li>Your solved-puzzle records (time, mistakes, board size, difficulty) and personal best times</li>
-            <li>The unfinished board you can continue later</li>
-            <li>Your selected language, board size and difficulty</li>
-        </ul>
-        <p>Uninstalling the app removes all locally stored data.</p>
+    <h2>2. How We Use Information</h2>
+    <ul>
+      <li>To show your records and your unfinished board (stored on your device)</li>
+      <li>To show ads and measure their performance (Google AdMob), and to stop faulty ads (ad switches)</li>
+      <li>To let you know when a new version is out</li>
+    </ul>
 
-        <h2>3. Advertising</h2>
-        <p>This app uses <strong>Google AdMob</strong> to display banner, native, interstitial and app open advertisements. AdMob may collect device-level data such as:</p>
-        <ul>
-            <li>Device advertising identifier (IDFA on iOS, AAID on Android)</li>
-            <li>IP address, device type, and operating system version</li>
-            <li>General location derived from IP address</li>
-            <li>Ad interaction data (impressions, clicks)</li>
-        </ul>
-        <p>This data is collected by Google and used in accordance with Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-        <p>On iOS, the app does not ask for App Tracking Transparency (ATT) permission and does not track you across other companies' apps or websites. Without that permission, iOS does not give the advertising identifier (IDFA) to the app or to AdMob, so ads use the other device and contextual data listed above.</p>
+    <h2>3. Sharing and Service Providers</h2>
+    <p>We do not sell personal information. The following services process information under their own policies or on our behalf:</p>
+    <ul>
+      <li>Google AdMob (Google) shows the ads and processes the advertising data in Section 1. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+      <li>Supabase runs the server that holds the ad switches on our behalf.</li>
+    </ul>
 
-        <h2>4. Children's Privacy</h2>
-        <p>This app is suitable for all ages and does not knowingly collect personal information from children under 13.</p>
+    <h2>4. International Transfers</h2>
+    <ul>
+      <li>Google LLC (United States): the advertising data in Section 1, to show ads and measure their performance.</li>
+      <li>Supabase Inc. (server location: Singapore): the network request that downloads the ad switches, including your IP address, to stop faulty ads.</li>
+    </ul>
+    <p>Data is sent over HTTPS while you use the App and kept as described in Section 5. If you do not want this, you can play offline. Every puzzle still works. Only the ads are missing.</p>
 
-        <h2>5. Third-Party Services</h2>
-        <p>The app uses the following third-party services:</p>
-        <ul>
-            <li><strong>Google AdMob</strong> — for displaying advertisements</li>
-        </ul>
+    <h2>5. Retention and Deletion</h2>
+    <ul>
+      <li>Everything stored on your device is erased when you delete the App. If device backup is on, your iPhone may include it in your iCloud backup, which we cannot see.</li>
+      <li>Data collected by Google AdMob is kept and deleted under Google's policies.</li>
+      <li>We do not store any records about you on our server.</li>
+    </ul>
 
-        <h2>6. Data Security</h2>
-        <p>Since the app does not collect or transmit personal information, there is no risk of data breach related to your personal data on our side.</p>
+    <h2>6. Tracking</h2>
+    <p>The App does not request App Tracking Transparency (ATT) permission and does not use the advertising identifier (IDFA).</p>
 
-        <h2>7. Contact</h2>
-        <p>If you have any questions about this privacy policy, please contact the developer at <a href="mailto:pilyeooong@gmail.com">pilyeooong@gmail.com</a>.</p>
+    <h2>7. Security</h2>
+    <p>Data in transit is encrypted with HTTPS. We keep no per-user records on our server.</p>
 
-        <h2>8. Policy Changes</h2>
-        <p>This privacy policy may be updated. The latest version is always available at this URL.</p>
-    </div>
+    <h2>8. Your Rights</h2>
+    <p>You may ask us to access, correct or delete personal information, or to stop processing it, using the contact in Section 10. Because we hold no records that identify you, there may be nothing for us to find. You can erase everything on your device by deleting the App. For information processed by Google, you can exercise your rights with Google under its policy.</p>
+
+    <h2>9. Children</h2>
+    <p>The App is not directed to children under 14 (or under 13 in the United States), and we do not knowingly collect personal information from children.</p>
+
+    <h2>10. Contact</h2>
+    <p>MaxLab operator · maxlab.kr@gmail.com</p>
+
+    <h2>11. Changes</h2>
+    <p>If this policy changes, we will post the new version on this page with a new effective date.</p>
+  </div>
 </body>
 </html>
