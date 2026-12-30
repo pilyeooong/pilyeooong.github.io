@@ -22,18 +22,19 @@
   <div class="container">
     <div class="lang"><a href="privacy-policy.html">English</a><a href="privacy-ko.html">한국어</a></div>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: December 27, 2026</p>
+    <p class="date">Effective date: December 30, 2026</p>
     <p>This policy applies to Mini Sudoku - Brain Game (the "App"), a puzzle game for iPhone provided by MaxLab. The App has no accounts or sign-in. We do not collect your name, email address, phone number, contacts, photos or precise location.</p>
 
     <h2>1. Information Involved</h2>
-    <p><strong>Stored only on your device.</strong> The following stays on your device and is not sent to us:</p>
+    <p><strong>Stored on your device.</strong> The records below are stored on your device, and we do not receive the records themselves. The App separately sends details of when and how some features are used, as described under "Feature usage records" below.</p>
     <ul>
       <li>Your solved boards (time, mistakes, board size, difficulty and date) and your best times</li>
       <li>An unfinished board, so you can pick it up later</li>
+      <li>From version 1.3.0: the sequence and timing of your moves and notes, positions you save for practice, which games you have unlocked for review and the dates you used your free review</li>
       <li>Your language, board size and difficulty, and which hints you have already seen</li>
       <li>The times of recent ad taps, kept so that ads can pause after too many taps, and the ad switch list downloaded from our server</li>
     </ul>
-    <p><strong>Ads (Google AdMob).</strong> The App shows banner, native, full-screen and app open ads. When it does, the Google AdMob SDK may automatically collect:</p>
+    <p><strong>Ads (Google AdMob).</strong> The App shows banner, native, full-screen and app open ads. From version 1.3.0, a banner also appears when you finish one-cell practice, and after your free daily review you can choose to watch a rewarded ad to review another game. When an ad is shown, the Google AdMob SDK may automatically collect:</p>
     <ul>
       <li>Device identifiers tied to the App or its developer. The App does not ask for tracking permission, so it cannot read your device's advertising identifier (IDFA).</li>
       <li>Device information (model, operating system version)</li>
@@ -43,44 +44,58 @@
     </ul>
     <p><strong>Personalized ads.</strong> The App does not limit its ad requests to non-personalized ads, so Google may use the information above, together with information it already holds, to show ads based on your interests. You can turn off personalized ads in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google's My Ad Center</a>. In the European Economic Area, the United Kingdom and Switzerland, the App does not ask for ad consent, and only non-personalized or limited ads may appear.</p>
     <p><strong>Ad switches (Supabase).</strong> From version 1.2.0, the App downloads a short list from our server that says which ads are on or off, so that we can stop a faulty ad. The request contains no user ID and nothing about your puzzles. As with any network request, the server technically receives your IP address, which may remain for a short time in the access logs of Supabase, which runs the server.</p>
+    <p><strong>Feature usage records (Supabase).</strong> From version 1.4.0, the App sends our server an individual record, including the time, when you do any of the following. Version 1.3.0 and earlier do not send usage records. These records are separate from the ads and the ad switches.</p>
+    <ul>
+      <li>Open a review: whether it was free, unlocked by watching a rewarded ad or already unlocked. This shows us how reviews are used.</li>
+      <li>Save positions for practice: how many you added. This shows us how many are saved at a time.</li>
+      <li>Finish a one-cell practice question: whether you solved it yourself or viewed the solution. This shows us how often the solution is needed.</li>
+      <li>Finish the first Killer Sudoku guide. This shows us whether the guide gets completed.</li>
+      <li>Start or finish a Killer Sudoku board: its size and difficulty. This helps us check the difficulty.</li>
+      <li>Cross out a combination in Combinations, recorded once per board. This shows us whether that feature is used.</li>
+    </ul>
+    <p>Each record includes the app name, the platform (iOS) and the app version, and the server also notes when it arrived. Every installation sends the same value, <code>no_device_id</code>, in place of a device ID, so we do not use these records to tell users or devices apart. We do not send the digits you enter, the order of your moves, the contents of a board or your notes. If sending a record fails, the App does not try again.</p>
+    <p>Separately from these records, Supabase, which runs the server, may process connection information such as your IP address when it receives the request.</p>
     <p><strong>Checking for updates (Apple).</strong> The App asks Apple's public App Store lookup service whether a newer version is available. The request contains nothing that identifies you.</p>
 
     <h2>2. How We Use Information</h2>
     <ul>
-      <li>To show your records and your unfinished board (stored on your device)</li>
+      <li>To show your records and let you resume a game</li>
+      <li>From version 1.3.0: to replay moves, let you practice saved positions and keep track of your free daily review</li>
       <li>To show ads and measure their performance (Google AdMob), and to stop faulty ads (ad switches)</li>
       <li>To let you know when a new version is out</li>
+      <li>To see how reviews, practice and Killer Sudoku are used and improve them (feature usage records)</li>
     </ul>
 
     <h2>3. Sharing and Service Providers</h2>
     <p>We do not sell personal information. The following services process information under their own policies or on our behalf:</p>
     <ul>
       <li>Google AdMob (Google) shows the ads and processes the advertising data in Section 1. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-      <li>Supabase runs the server that holds the ad switches on our behalf.</li>
+      <li>Supabase runs, on our behalf, the server that holds the ad switches and feature usage records, and the private archive for those records.</li>
     </ul>
 
     <h2>4. International Transfers</h2>
     <ul>
       <li>Google LLC (United States): the advertising data in Section 1, to show ads and measure their performance.</li>
-      <li>Supabase Inc. (server location: Singapore): the network request that downloads the ad switches, including your IP address, to stop faulty ads.</li>
+      <li>Supabase Inc. (server and private archive location: Singapore): the network request that downloads the ad switches, including your IP address, to stop faulty ads; and the feature usage records in Section 1 and the network request that carries them, including your IP address, to see how features are used and improve them.</li>
     </ul>
-    <p>Data is sent over HTTPS while you use the App and kept as described in Section 5. If you do not want this, you can play offline. Every puzzle still works. Only the ads are missing.</p>
+    <p>Data is sent over HTTPS while you use the App and kept as described in Section 5. If you do not want this, you can play offline. Every puzzle still works, but ads may not appear. From version 1.3.0, reviews that need a rewarded ad may not open offline. Feature usage records are not sent while you are offline.</p>
 
     <h2>5. Retention and Deletion</h2>
     <ul>
       <li>Everything stored on your device is erased when you delete the App. If device backup is on, your iPhone may include it in your iCloud backup, which we cannot see.</li>
       <li>Data collected by Google AdMob is kept and deleted under Google's policies.</li>
-      <li>We do not store any records about you on our server.</li>
+      <li>Original feature usage records are kept in the server database for 7 days and in a private archive for 13 months, then deleted. Both periods start when the record is collected. We delete records from the database only after confirming that they are in the archive, so deletion may be delayed if archiving fails.</li>
+      <li>Daily totals of these records by app, version, platform and type of activity are kept with no end date. We do not use these totals to tell users or devices apart.</li>
     </ul>
 
     <h2>6. Tracking</h2>
     <p>The App does not request App Tracking Transparency (ATT) permission and does not use the advertising identifier (IDFA).</p>
 
     <h2>7. Security</h2>
-    <p>Data in transit is encrypted with HTTPS. We keep no per-user records on our server.</p>
+    <p>Data in transit is encrypted with HTTPS. Feature usage records contain no ID that differs by user or device.</p>
 
     <h2>8. Your Rights</h2>
-    <p>You may ask us to access, correct or delete personal information, or to stop processing it, using the contact in Section 10. Because we hold no records that identify you, there may be nothing for us to find. You can erase everything on your device by deleting the App. For information processed by Google, you can exercise your rights with Google under its policy.</p>
+    <p>You may ask us to access, correct or delete personal information, or to stop processing it, using the contact in Section 10. However, feature usage records contain nothing that tells users or devices apart, so we cannot find or delete one person's records. You can erase the App's data from your device by deleting the App. For information processed by Google, you can exercise your rights with Google under its policy.</p>
 
     <h2>9. Children</h2>
     <p>The App is not directed to children under 14 (or under 13 in the United States), and we do not knowingly collect personal information from children.</p>
