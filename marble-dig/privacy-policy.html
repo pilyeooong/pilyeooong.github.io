@@ -26,7 +26,7 @@
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: December 9, 2026</p>
+    <p class="date">Effective date: December 31, 2026</p>
     <p>This policy applies to the mobile game "Marble Tunnel" (the "App"). The App does not require sign-up or login and does not collect your name, email address, phone number, or any other information that directly identifies you.</p>
 
     <h2>1. Information Collected</h2>
@@ -36,14 +36,24 @@
       <li>Leaderboard records (Daily Challenge and Endless Dig): when a run is submitted, the App sends the random identifier, depth reached, number of shots, marbles left, whether the full version has been purchased (yes or no), the date, the level generator version, the platform and the App version. The server shows other players only a 4-character anonymous tag derived from the identifier.</li>
       <li>Anonymous usage statistics (Google Analytics for Firebase, described below): events such as stage starts and results, first shots, tutorial steps, choices made between floors, opening the lock or purchase screen, whether an ad was shown or a purchase was completed (product ID only; no payment details), and a performance tier of your device (for example, whether the effects were reduced). These events are sent to Google together with the platform, App version, device model, OS version, language and approximate location derived from the IP address.</li>
       <li>Google AdMob, which the App uses to show ads, may automatically collect the advertising identifier (IDFA / Android advertising ID; not used for tracking), device information (model, OS version), app usage data (ad impressions, clicks), diagnostic and performance data, and IP address (for approximate location). See section 3.</li>
-      <li>On your device only: settings, stage progress and stars, unlocked items, a saved run for resuming, purchase status, and the random identifier. None of this is sent to us except as described above.</li>
+      <li>On your device only: settings, stage progress and stars, unlocked items, a saved run for resuming, purchase status, and the random identifier. None of this is sent to us except as described above. Purchase information that has not been sent yet is also kept on your device until it is sent to Unity (see below).</li>
     </ul>
+
+    <p>Purchase information (Unity IAP): the App uses Unity IAP, a service of Unity Technologies, for in-app purchases. Unity IAP sends a record to Unity Technologies when you tap to buy, when the payment goes through or fails, and when your item has been delivered. If a purchase was left unfinished, a record may also be sent the next time you open the App. Each record includes:</p>
+    <ul>
+      <li>The purchase: the store, product ID, type, name, description, quantity, price and currency, the transaction ID, the signed purchase data and receipt issued by the App Store or Google Play, and the reason if the purchase failed</li>
+      <li>The device: model, OS version, language and region settings, total storage, and the time the device was last started</li>
+      <li>The App: its package name and version, when it was installed, the versions of Unity and Unity IAP it uses, the ad and analytics consent status Unity IAP has on record, and a session identifier if there is one</li>
+      <li>On iPhone, the vendor identifier (IDFV), which Apple gives your device for apps from the same developer; on Android, how the App was installed (for example, from a store)</li>
+    </ul>
+    <p>The record does not contain your name, email address, card number or advertising identifier, or the random identifier the App creates for the leaderboards. Unity may estimate your country from the IP address of the request. If a record cannot be sent, it is kept on your device and sent again while the App is open and connected. Records older than 10 days are deleted instead of being sent.</p>
 
     <h2>2. Purpose of Use</h2>
     <ul>
       <li>Providing anonymous daily and endless-dig leaderboards (random identifier, run records)</li>
       <li>Understanding and improving how the App is used and how its difficulty feels (anonymous usage statistics)</li>
       <li>Serving non-personalized ads only and measuring ad performance (Google AdMob)</li>
+      <li>Handling in-app purchases, preventing duplicate processing of purchases and preparing sales reports (purchase information)</li>
       <li>Providing app features such as saved progress and restoring a purchase</li>
     </ul>
 
@@ -51,7 +61,7 @@
     <p>Leaderboard records are stored with Supabase, a database hosting service, which acts as a processor on our behalf. They are not shared with any other third party.</p>
     <p>To understand how the App is used, the App uses Google Analytics for Firebase (Google). It receives the usage events described in section 1 and an app-instance identifier that the Firebase SDK creates for this App; it is not linked to the random identifier used for leaderboards. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     <p>The App uses the Google AdMob SDK to display ads. Only non-personalized ads are requested. For details on Google's data collection and use, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-    <p>Purchases are processed by the Apple App Store or Google Play. We do not receive your payment details.</p>
+    <p>Purchases are processed by the Apple App Store or Google Play. We do not receive your card number or other payment details. The App uses Unity IAP for in-app purchases. Unity Technologies processes the purchase information described in section 1 on our behalf to run the purchase service and provide us with sales reports. Unity also uses transaction records for its own accounting, legal compliance, security and fraud prevention, and is solely responsible for that use. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank">Unity Game Player and App User Privacy Policy</a>.</p>
 
     <h2>4. International Data Transfers</h2>
     <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
@@ -59,8 +69,9 @@
       <li>Supabase Inc. (servers in Singapore, AWS ap-southeast-1) &mdash; Data: the random device identifier and leaderboard records in section 1. Purpose: providing the anonymous leaderboards.</li>
       <li>Google LLC (United States) &mdash; Google AdMob: Data: the advertising data in section 1. Purpose: serving non-personalized ads and measuring ad performance.</li>
       <li>Google LLC (United States) &mdash; Google Analytics for Firebase: Data: the usage events, app-instance identifier, platform, App version, device model, OS version, language and approximate location in section 1. Purpose: analysing and improving how the App is used.</li>
+      <li>Unity Technologies (United States) &mdash; Unity IAP: Data: the purchase information in section 1. Purpose: handling in-app purchases and providing us with sales reports, and Unity's own accounting, legal compliance, security and fraud prevention.</li>
     </ul>
-    <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 7; information processed by Google is governed by Google's policies. How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings.</p>
+    <p>When and how: sent over the network (HTTPS) while you use the App. Retention: as described in section 7; information processed by Google is governed by Google's policies. How to refuse and its effect: if you do not want this transfer, do not use the App or delete it; in that case the App's features cannot be used. You can reset or delete your advertising ID, or limit ad tracking, in your device settings. To keep purchase information from being sent to Unity, do not make in-app purchases; the rest of the App works without them.</p>
 
     <h2>5. What Others Can See</h2>
     <p>The leaderboards show other players only your rank, depth or score, and a 4-character anonymous tag derived from your device identifier. Your device identifier itself is never shown to other players, and no name or account is displayed.</p>
@@ -71,6 +82,7 @@
     <h2>7. Data Retention and Deletion</h2>
     <p>Leaderboard records: the per-day records of the Daily Challenge are deleted automatically 30 days after their date. Endless Dig records are kept while the service is operated. To have your leaderboard records deleted sooner, contact us at the address below; because the App uses a random identifier instead of an account, we may not be able to identify records that belong to you unless you tell us the 4-character tag shown next to your entry.</p>
     <p>Usage statistics in Google Analytics for Firebase are kept according to the data-retention setting of our Google Analytics property (at most 14 months) and are then deleted automatically by Google. They cannot be linked to you by any device identifier we hold.</p>
+    <p>Purchase information: Unity keeps transaction records for as long as it needs them to run the purchase service, prevent duplicate processing and provide us with sales reports, and keeps its service logs for 30 days. To ask for your purchase information to be accessed or deleted, contact us with your order number, the purchase date and the product name, and we will pass the request on to Unity. For records Unity uses for its own purposes, please send your request to Unity directly; how long Unity keeps them is governed by its privacy policy (linked in section 3).</p>
     <p>On your device, all stored data is removed when you uninstall the App. On Android, if you have turned on device backup, the system may include the App's on-device data in your Google account backup; this is managed by Android and Google, not by us.</p>
     <p>Data collected by Google AdMob is governed by Google's policies.</p>
 
@@ -84,7 +96,7 @@
     <p>Any changes to this policy will be posted on this page together with a new effective date.</p>
 
     <h2>11. For Users in the EEA, UK and Switzerland (GDPR)</h2>
-    <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>). Legal bases: we process data to provide the App's features, leaderboards and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
+    <p>Controller: MaxLab (<a href="mailto:maxlab.kr@gmail.com">maxlab.kr@gmail.com</a>). Legal bases: we process data to provide the App's features, leaderboards, in-app purchases and usage statistics on the basis of our legitimate interests (Art. 6(1)(f) GDPR). Any other processing that requires consent is based on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.</p>
     <p>Your rights: you have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability, and you may lodge a complaint with a data protection supervisory authority. Because the App uses a random identifier instead of an account, we may not be able to identify records that belong to you.</p>
 
     <h2>12. Privacy Officer and Contact</h2>
