@@ -96,7 +96,7 @@
     <!-- 한국어 -->
     <div id="ko">
       <h1>개인정보처리방침</h1>
-      <p class="date">시행일: 2026년 12월 7일</p>
+      <p class="date">시행일: 2027년 1월 2일</p>
 
       <p>「연애 뇌구조 테스트」(이하 "앱")는 이용자의 개인정보를 소중히 여기며, 관련 법령에 따라 처리합니다. 본 방침은 앱이 어떤 정보를 수집하고 어떻게 활용하는지 안내합니다.</p>
 
@@ -128,13 +128,13 @@
 
       <h2>3. 제3자 제공</h2>
       <p>앱은 Google AdMob SDK를 사용하여 광고를 표시합니다. Google의 데이터 수집 및 이용에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>을 참고해 주세요.</p>
-      <p>앱이 기록하는 익명 사용 통계(7절)는 데이터베이스 호스팅 서비스 Supabase에 저장됩니다(처리 위탁). 그 밖의 제3자에게는 제공하지 않습니다.</p>
+      <p>앱이 기록하는 익명 사용 통계(7절)는 데이터베이스 호스팅 서비스 Supabase에 저장됩니다(처리 위탁). 그 밖의 제3자에게는 제공하지 않습니다. 1.3.1 버전부터는 이 통계를 Supabase로 보내지 않고 Google Analytics for Firebase로만 보냅니다.</p>
       <p>앱은 1.3.0 버전부터 사용 분석에 Google Analytics for Firebase를 사용합니다. Google의 데이터 처리에 관해서는 위 Google 개인정보처리방침을 참고해 주세요.</p>
 
       <h2>4. 개인정보의 국외 이전</h2>
       <p>앱 기능과 광고 제공을 위해 아래 정보가 국외로 전송·보관됩니다.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 7절의 익명 사용 통계(화면, 테스트 완주와 나온 유형·축 점수, 광고 표시, 무작위 식별자, 앱 버전, 기기 시각). 목적: 앱 개선.</li>
+        <li><strong>Supabase Inc.</strong>(1.3.0까지)(서버 위치: 싱가포르, AWS ap-southeast-1) — 이전 항목: 7절의 익명 사용 통계(화면, 테스트 완주와 나온 유형·축 점수, 광고 표시, 무작위 식별자, 앱 버전, 기기 시각). 목적: 앱 개선.</li>
         <li><strong>Google LLC</strong>(미국) — Google AdMob: 이전 항목: 광고 식별자, 기기 정보, 앱 사용 데이터(광고 노출·클릭 등), IP 주소, 진단·성능 데이터. 목적: 광고 제공과 광고 성과 측정.</li>
         <li><strong>Google LLC</strong>(미국) — Google Analytics for Firebase(1.3.0 버전부터): 이전 항목: 앱 인스턴스 ID, 앱 사용 이벤트, 기기 정보, IP 주소로 추정한 대략적인 지역. 목적: 앱 사용 분석과 개선.</li>
       </ul>
@@ -148,7 +148,7 @@
       <p>고른 답은 기기에만 저장되며 서버로 보내지 않습니다. 나온 유형과 축 점수는 1절·7절의 사용 통계에만 포함됩니다. 기기에 저장되는 정보는 언어 설정, 지난 결과(유형·축 점수·답·답변 분석 열림 여부), 업데이트 안내 표시 기록, 평점 요청 기록, 익명 사용 통계에 쓰는 무작위 식별자와 전송 대기 중인 통계이며, 앱 삭제 시 자동으로 제거됩니다. Google AdMob이 수집한 데이터의 보관·삭제에 관해서는 Google의 정책을 따릅니다.</p>
 
       <h2>7. 익명 사용 통계</h2>
-      <p>앱 개선을 위해 익명 사용 통계(화면, 테스트 완주와 나온 유형·축 점수, 광고 표시)를 앱이 처음 실행될 때 만든 무작위 식별자, 앱 버전, 기기 시각과 함께 기록합니다. 고른 답은 보내지 않으며 이름·연락처·위치는 포함되지 않습니다. 이 데이터는 Supabase에 저장되며(처리 위탁), 그 밖의 제3자에게 제공하지 않습니다.</p>
+      <p>앱 개선을 위해 익명 사용 통계(화면, 테스트 완주와 나온 유형·축 점수, 광고 표시)를 앱이 처음 실행될 때 만든 무작위 식별자, 앱 버전, 기기 시각과 함께 기록합니다. 고른 답은 보내지 않으며 이름·연락처·위치는 포함되지 않습니다. 이 데이터는 Supabase에 저장되며(처리 위탁), 그 밖의 제3자에게 제공하지 않습니다. 1.3.1 버전부터는 이 통계를 Supabase로 보내지 않고 Google Analytics for Firebase로만 보냅니다.</p>
       <p>익명 사용 통계의 원본 기록은 서버 데이터베이스에 7일 동안 둔 뒤 외부에 공개되지 않는 저장소(Supabase Storage)에 압축 파일로 옮겨 보관하고, 수집일로부터 13개월이 지나면 자동으로 삭제합니다. 식별자가 없는 날짜별 합계(이벤트 건수·기기 수)는 서비스 운영 기간 동안 보관합니다. 무작위 식별자는 개인정보로 찾을 수 없습니다. 앱을 삭제하면 식별자가 사라지고 원본 기록은 위 보관 기간에 따라 지워집니다. 그 전에 지우기를 원하시면 문의해 주세요(기록을 특정할 수 없으면 처리하지 못할 수 있습니다).</p>
       <p>파기: 보관 기간이 지난 서버 기록은 자동으로 지우며 되살릴 수 없는 방식으로 삭제합니다. 기기에 저장된 데이터는 앱을 삭제하면 지워집니다.</p>
       <p>Google Analytics for Firebase로 수집한 사용 통계(1절)는 위 익명 사용 통계와 별도로 Google 서버에 보관되며, 수집 후 2개월이 지나면 자동으로 삭제됩니다.</p>
@@ -176,7 +176,7 @@
     <!-- English -->
     <div id="en">
       <h1>Privacy Policy</h1>
-      <p class="date">Effective date: December 7, 2026</p>
+      <p class="date">Effective date: January 2, 2027</p>
 
       <p>"Love Brain Test" (the "App") values your privacy and processes your information in accordance with applicable laws. This policy explains what information is collected and how it is used.</p>
 
@@ -208,13 +208,13 @@
 
       <h2>3. Third-Party Sharing</h2>
       <p>The App uses the Google AdMob SDK to display ads. For details on Google's data collection and use, please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
-      <p>The anonymous usage statistics the App records (Section 7) are stored with the database hosting service Supabase, which processes them on our behalf. They are not shared with any other third party.</p>
+      <p>The anonymous usage statistics the App records (Section 7) are stored with the database hosting service Supabase, which processes them on our behalf. They are not shared with any other third party. From version 1.3.1, the App no longer sends these statistics to Supabase; they go only to Google Analytics for Firebase.</p>
       <p>From version 1.3.0, the App uses Google Analytics for Firebase for usage analytics. For how Google processes this data, please refer to Google's Privacy Policy linked above.</p>
 
       <h2>4. International Data Transfers</h2>
       <p>To provide the App's features and ads, the following information is transferred to and stored in other countries.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (servers in Singapore, AWS ap-southeast-1) — Data: the anonymous usage statistics in Section 7 (screens, test completion with the resulting type and axis scores, ad displays, random identifier, app version, device time). Purpose: improving the App.</li>
+        <li><strong>Supabase Inc.</strong> (versions up to 1.3.0) (servers in Singapore, AWS ap-southeast-1) — Data: the anonymous usage statistics in Section 7 (screens, test completion with the resulting type and axis scores, ad displays, random identifier, app version, device time). Purpose: improving the App.</li>
         <li><strong>Google LLC</strong> (United States) — Google AdMob: Data: advertising identifiers, device information, app usage data (ad impressions, clicks), IP address, diagnostic and performance data. Purpose: serving ads and measuring ad performance.</li>
         <li><strong>Google LLC</strong> (United States) — Google Analytics for Firebase (from version 1.3.0): Data: app instance ID, app usage events, device information, approximate location estimated from the IP address. Purpose: analyzing and improving app usage.</li>
       </ul>
@@ -228,7 +228,7 @@
       <p>Your answer choices are stored only on the device and are not sent to a server. The resulting type and axis scores are included only in the usage statistics described in Sections 1 and 7. The device stores your language preference, your last result (type, axis scores, answers and whether the answer breakdown was opened), the update notice record, the rating request record, and the random identifier and queued records used for anonymous usage statistics. All of this is deleted when the app is uninstalled. Data collected by Google AdMob is governed by Google's policies.</p>
 
       <h2>7. Anonymous Usage Statistics</h2>
-      <p>To improve the App, it records anonymous usage statistics (screens, test completion with the resulting type and axis scores, ad displays) together with a random identifier created on first launch, the app version and the device time. Your answer choices are not sent, and no name, contact details or location are included. This data is stored with Supabase (processing on our behalf) and is not shared with any other third party.</p>
+      <p>To improve the App, it records anonymous usage statistics (screens, test completion with the resulting type and axis scores, ad displays) together with a random identifier created on first launch, the app version and the device time. Your answer choices are not sent, and no name, contact details or location are included. This data is stored with Supabase (processing on our behalf) and is not shared with any other third party. From version 1.3.1, the App no longer sends these statistics to Supabase; they go only to Google Analytics for Firebase.</p>
       <p>Raw anonymous usage records stay in the server database for 7 days, are then moved as compressed files to private storage (Supabase Storage), and are deleted automatically 13 months after collection; daily totals (event and device counts) with no identifiers are kept for as long as the service is operated. Random identifiers cannot be looked up from personal information. When you delete the App, the identifier disappears, and the original records are deleted according to the retention periods above. If you would like them deleted sooner, please contact us (we may not be able to do so if we cannot identify the records).</p>
       <p>Deletion of data: Server records whose retention period has ended are deleted automatically in a way that cannot be restored. Data stored on your device is deleted when you delete the App.</p>
       <p>Usage statistics collected through Google Analytics for Firebase (Section 1) are kept on Google's servers separately from the anonymous usage statistics above and are deleted automatically 2 months after collection.</p>
@@ -261,7 +261,7 @@
     <!-- 日本語 -->
     <div id="ja">
       <h1>プライバシーポリシー</h1>
-      <p class="date">施行日: 2026年12月7日</p>
+      <p class="date">施行日: 2027年1月2日</p>
 
       <p>「恋愛脳テスト」（以下「アプリ」）は、ユーザーのプライバシーを大切にし、関連法令に従って取り扱います。本ポリシーは、アプリがどのような情報を収集し、どのように利用するかをご案内します。</p>
 
@@ -293,13 +293,13 @@
 
       <h2>3. 第三者提供</h2>
       <p>アプリはGoogle AdMob SDKを使用して広告を表示しています。Googleのデータ収集と利用の詳細については、<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>をご参照ください。</p>
-      <p>アプリが記録する匿名の利用統計（第7条）は、データベースホスティングサービスSupabaseに保存されます（処理の委託）。それ以外の第三者には提供しません。</p>
+      <p>アプリが記録する匿名の利用統計（第7条）は、データベースホスティングサービスSupabaseに保存されます（処理の委託）。それ以外の第三者には提供しません。バージョン1.3.1からは、この統計をSupabaseには送信せず、Google Analytics for Firebaseにのみ送信します。</p>
       <p>アプリはバージョン1.3.0から、利用分析にGoogle Analytics for Firebaseを使用します。Googleによるデータの取り扱いについては、上記のGoogleプライバシーポリシーをご覧ください。</p>
 
       <h2>4. 個人情報の国外移転</h2>
       <p>アプリの機能と広告を提供するため、以下の情報が国外へ送信・保管されます。</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>（サーバー所在地：シンガポール、AWS ap-southeast-1）— 移転する項目：第7条の匿名の利用統計（画面、テストの完了と結果のタイプ・軸スコア、広告の表示、ランダムな識別子、アプリのバージョン、デバイスの時刻）。目的：アプリの改善。</li>
+        <li><strong>Supabase Inc.</strong>（バージョン1.3.0まで）（サーバー所在地：シンガポール、AWS ap-southeast-1）— 移転する項目：第7条の匿名の利用統計（画面、テストの完了と結果のタイプ・軸スコア、広告の表示、ランダムな識別子、アプリのバージョン、デバイスの時刻）。目的：アプリの改善。</li>
         <li><strong>Google LLC</strong>（米国）— Google AdMob：移転する項目：広告識別子、デバイス情報、アプリ利用データ（広告表示・クリック等）、IPアドレス、診断・パフォーマンスデータ。目的：広告の配信と広告効果の測定。</li>
         <li><strong>Google LLC</strong>（米国）— Google Analytics for Firebase（バージョン1.3.0から）：移転する項目：アプリインスタンスID、アプリの利用イベント、デバイス情報、IPアドレスから推定したおおよその地域。目的：アプリの利用分析と改善。</li>
       </ul>
@@ -313,7 +313,7 @@
       <p>選んだ回答はデバイスにのみ保存され、サーバーには送信されません。結果のタイプと軸スコアは、1項・7項の利用統計にのみ含まれます。デバイスに保存される情報は、言語設定、前回の結果（タイプ・軸スコア・回答・答えの分析を開いたかどうか）、アップデート案内の表示記録、評価依頼の記録、匿名の利用統計に使うランダムな識別子と送信待ちの統計で、アプリの削除時に自動的に消去されます。Google AdMobが収集したデータの保管・削除についてはGoogleのポリシーに従います。</p>
 
       <h2>7. 匿名の利用統計</h2>
-      <p>アプリの改善のため、匿名の利用統計（画面、テストの完了と結果のタイプ・軸スコア、広告の表示）を、初回起動時に作成したランダムな識別子、アプリのバージョン、デバイスの時刻とともに記録します。選んだ回答は送信せず、氏名・連絡先・位置情報は含みません。このデータはSupabaseに保存され（処理の委託）、それ以外の第三者には提供しません。</p>
+      <p>アプリの改善のため、匿名の利用統計（画面、テストの完了と結果のタイプ・軸スコア、広告の表示）を、初回起動時に作成したランダムな識別子、アプリのバージョン、デバイスの時刻とともに記録します。選んだ回答は送信せず、氏名・連絡先・位置情報は含みません。このデータはSupabaseに保存され（処理の委託）、それ以外の第三者には提供しません。バージョン1.3.1からは、この統計をSupabaseには送信せず、Google Analytics for Firebaseにのみ送信します。</p>
       <p>匿名の利用統計の元の記録はサーバーのデータベースに7日間置いた後、公開されない保管場所（Supabase Storage）に圧縮ファイルとして移して保管し、収集日から13か月が過ぎると自動的に削除します。識別子を含まない日別の合計（イベント件数・端末数）はサービス運営期間中保管します。ランダムな識別子は個人情報から検索できません。アプリを削除すると識別子は消え、元の記録は上記の保管期間に従って削除されます。それより前の削除をご希望の場合はお問い合わせください（記録を特定できない場合は対応できないことがあります）。</p>
       <p>破棄：保管期間を過ぎたサーバーの記録は自動的に、復元できない方法で削除します。端末に保存されたデータはアプリを削除すると消去されます。</p>
       <p>Google Analytics for Firebaseで収集した利用統計（1項）は、上記の匿名の利用統計とは別にGoogleのサーバーに保管され、収集から2か月が過ぎると自動的に削除されます。</p>
@@ -341,7 +341,7 @@
     <!-- 简体中文 -->
     <div id="zh-cn">
       <h1>隐私政策</h1>
-      <p class="date">生效日期：2026年12月7日</p>
+      <p class="date">生效日期：2027年1月2日</p>
 
       <p>"恋爱脑测试"（以下简称"应用"）重视用户隐私，并依照相关法律法规处理用户信息。本政策说明应用收集哪些信息以及如何使用这些信息。</p>
 
@@ -373,13 +373,13 @@
 
       <h2>3. 第三方共享</h2>
       <p>应用使用 Google AdMob SDK 展示广告。有关 Google 数据收集和使用的详细信息，请参阅 <a href="https://policies.google.com/privacy" target="_blank">Google 隐私政策</a>。</p>
-      <p>应用记录的匿名使用统计（第7条）保存在数据库托管服务 Supabase 中（委托处理），不会提供给其他第三方。</p>
+      <p>应用记录的匿名使用统计（第7条）保存在数据库托管服务 Supabase 中（委托处理），不会提供给其他第三方。自1.3.1版本起，应用不再将这些统计发送给 Supabase，只发送给 Google Analytics for Firebase。</p>
       <p>自1.3.0版本起，应用使用 Google Analytics for Firebase 进行使用情况分析。关于 Google 如何处理这些数据，请参阅上方的 Google 隐私政策。</p>
 
       <h2>4. 个人信息的跨境传输</h2>
       <p>为提供应用功能和广告，以下信息会被传输到境外并在境外保存。</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>（服务器所在地：新加坡，AWS ap-southeast-1）— 传输项目：第7条的匿名使用统计（页面、测试完成情况以及得出的类型和各维度分数、广告展示、随机标识符、应用版本、设备时间）。目的：改进应用。</li>
+        <li><strong>Supabase Inc.</strong>（1.3.0及更早版本）（服务器所在地：新加坡，AWS ap-southeast-1）— 传输项目：第7条的匿名使用统计（页面、测试完成情况以及得出的类型和各维度分数、广告展示、随机标识符、应用版本、设备时间）。目的：改进应用。</li>
         <li><strong>Google LLC</strong>（美国）— Google AdMob：传输项目：广告标识符、设备信息、应用使用数据（广告展示、点击等）、IP地址、诊断和性能数据。目的：投放广告和衡量广告效果。</li>
         <li><strong>Google LLC</strong>（美国）— Google Analytics for Firebase（自1.3.0版本起）：传输项目：应用实例 ID、应用使用事件、设备信息、根据 IP 地址推测的大致地区。目的：分析和改进应用使用。</li>
       </ul>
@@ -393,7 +393,7 @@
       <p>你选择的答案只保存在设备上，不会发送到服务器。得出的类型和各维度分数只包含在第1节和第7节所述的使用统计中。设备上保存的信息包括语言偏好、上次的结果（类型、各维度分数、答案以及是否打开过答案分析）、更新提示记录、评分请求记录，以及用于匿名使用统计的随机标识符和待发送的统计，卸载应用时会自动删除。Google AdMob 收集的数据的保留和删除遵循 Google 的政策。</p>
 
       <h2>7. 匿名使用统计</h2>
-      <p>为了改进应用，应用会记录匿名使用统计（页面、测试完成情况以及得出的类型和各维度分数、广告展示），并附带首次启动时生成的随机标识符、应用版本和设备时间。不会发送你选择的答案，也不包含姓名、联系方式或位置。这些数据保存在 Supabase 中（委托处理），不会提供给其他第三方。</p>
+      <p>为了改进应用，应用会记录匿名使用统计（页面、测试完成情况以及得出的类型和各维度分数、广告展示），并附带首次启动时生成的随机标识符、应用版本和设备时间。不会发送你选择的答案，也不包含姓名、联系方式或位置。这些数据保存在 Supabase 中（委托处理），不会提供给其他第三方。自1.3.1版本起，应用不再将这些统计发送给 Supabase，只发送给 Google Analytics for Firebase。</p>
       <p>匿名使用统计的原始记录在服务器数据库中保留7天，之后以压缩文件形式移至不公开的存储空间（Supabase Storage）保管，并在收集之日起13个月后自动删除。不含标识符的按日汇总（事件数量和设备数量）在服务运营期间保留。随机标识符无法通过个人信息查找。删除应用后标识符随之消失，原始记录将按上述保留期限删除。如希望提前删除，请联系我们（如无法确定相关记录，可能无法处理）。</p>
       <p>销毁：超过保留期限的服务器记录会自动以无法恢复的方式删除。设备上保存的数据会在删除应用时一并删除。</p>
       <p>通过 Google Analytics for Firebase 收集的使用统计（第1节）与上述匿名使用统计分开保存在 Google 的服务器上，收集满2个月后自动删除。</p>
@@ -421,7 +421,7 @@
     <!-- 繁體中文 -->
     <div id="zh-tw">
       <h1>隱私權政策</h1>
-      <p class="date">生效日期：2026年12月7日</p>
+      <p class="date">生效日期：2027年1月2日</p>
 
       <p>「戀愛腦測試」（以下簡稱「應用程式」）重視使用者的隱私，並依照相關法律法規處理使用者資訊。本政策說明應用程式收集哪些資訊以及如何使用這些資訊。</p>
 
@@ -453,13 +453,13 @@
 
       <h2>3. 第三方分享</h2>
       <p>應用程式使用 Google AdMob SDK 顯示廣告。有關 Google 資料收集和使用的詳細資訊，請參閱 <a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a>。</p>
-      <p>應用程式記錄的匿名使用統計（第7條）儲存在資料庫代管服務 Supabase 中（委託處理），不會提供給其他第三方。</p>
+      <p>應用程式記錄的匿名使用統計（第7條）儲存在資料庫代管服務 Supabase 中（委託處理），不會提供給其他第三方。自 1.3.1 版起，應用程式不再將這些統計傳送給 Supabase，只傳送給 Google Analytics for Firebase。</p>
       <p>自 1.3.0 版起，應用程式使用 Google Analytics for Firebase 進行使用分析。關於 Google 如何處理這些資料，請參閱上方的 Google 隱私權政策。</p>
 
       <h2>4. 個人資料的跨境傳輸</h2>
       <p>為提供應用程式功能與廣告，以下資訊會傳輸至境外並於境外保存。</p>
       <ul>
-        <li><strong>Supabase Inc.</strong>（伺服器所在地：新加坡，AWS ap-southeast-1）— 傳輸項目：第7條的匿名使用統計（頁面、測驗完成情況以及得出的類型和各維度分數、廣告顯示、隨機識別碼、應用程式版本、裝置時間）。目的：改善應用程式。</li>
+        <li><strong>Supabase Inc.</strong>（1.3.0 及更早版本）（伺服器所在地：新加坡，AWS ap-southeast-1）— 傳輸項目：第7條的匿名使用統計（頁面、測驗完成情況以及得出的類型和各維度分數、廣告顯示、隨機識別碼、應用程式版本、裝置時間）。目的：改善應用程式。</li>
         <li><strong>Google LLC</strong>（美國）— Google AdMob：傳輸項目：廣告識別碼、裝置資訊、應用程式使用資料（廣告曝光、點擊等）、IP 位址、診斷與效能資料。目的：投放廣告與衡量廣告成效。</li>
         <li><strong>Google LLC</strong>（美國）— Google Analytics for Firebase（自 1.3.0 版起）：傳輸項目：應用程式執行個體 ID、應用程式使用事件、裝置資訊、依 IP 位址推估的大致地區。目的：分析與改善應用程式使用。</li>
       </ul>
@@ -473,7 +473,7 @@
       <p>你選擇的答案只儲存在裝置上，不會傳送到伺服器。得出的類型與各維度分數只包含在第 1 節與第 7 節所述的使用統計中。裝置上儲存的資訊包括語言偏好、上次的結果（類型、各維度分數、答案以及是否開啟過答案分析）、更新提示紀錄、評分請求紀錄，以及用於匿名使用統計的隨機識別碼和待傳送的統計，解除安裝應用程式時會自動刪除。Google AdMob 收集的資料之保留與刪除依循 Google 的政策。</p>
 
       <h2>7. 匿名使用統計</h2>
-      <p>為了改善應用程式，會記錄匿名使用統計（頁面、測驗完成情況以及得出的類型和各維度分數、廣告顯示），並附帶首次啟動時產生的隨機識別碼、應用程式版本和裝置時間。不會傳送你選擇的答案，也不包含姓名、聯絡方式或位置。這些資料儲存在 Supabase 中（委託處理），不會提供給其他第三方。</p>
+      <p>為了改善應用程式，會記錄匿名使用統計（頁面、測驗完成情況以及得出的類型和各維度分數、廣告顯示），並附帶首次啟動時產生的隨機識別碼、應用程式版本和裝置時間。不會傳送你選擇的答案，也不包含姓名、聯絡方式或位置。這些資料儲存在 Supabase 中（委託處理），不會提供給其他第三方。自 1.3.1 版起，應用程式不再將這些統計傳送給 Supabase，只傳送給 Google Analytics for Firebase。</p>
       <p>匿名使用統計的原始紀錄在伺服器資料庫中保留7天，之後以壓縮檔案形式移至不公開的儲存空間（Supabase Storage）保管，並於收集日起13個月後自動刪除。不含識別碼的每日彙總（事件數量與裝置數量）在服務營運期間保留。隨機識別碼無法透過個人資料查找。刪除應用程式後識別碼隨之消失，原始紀錄將依上述保留期間刪除。如希望提前刪除，請與我們聯絡（如無法確定相關紀錄，可能無法處理）。</p>
       <p>銷毀：超過保留期間的伺服器紀錄會自動以無法復原的方式刪除。裝置上儲存的資料會在刪除應用程式時一併刪除。</p>
       <p>透過 Google Analytics for Firebase 收集的使用統計（第 1 節）與上述匿名使用統計分開儲存在 Google 的伺服器上，收集滿 2 個月後自動刪除。</p>
@@ -501,7 +501,7 @@
     <!-- Espanol -->
     <div id="es">
       <h1>Política de Privacidad</h1>
-      <p class="date">Fecha de vigencia: 7 de diciembre de 2026</p>
+      <p class="date">Fecha de vigencia: 2 de enero de 2027</p>
 
       <p>"Test Cerebro Enamorado" (la "App") valora tu privacidad y trata tu información de acuerdo con las leyes aplicables. Esta política explica qué información se recopila y cómo se utiliza.</p>
 
@@ -533,13 +533,13 @@
 
       <h2>3. Compartir con Terceros</h2>
       <p>La App utiliza el SDK de Google AdMob para mostrar anuncios. Para más información sobre la recopilación y uso de datos de Google, consulta la <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad de Google</a>.</p>
-      <p>Las estadísticas de uso anónimas que registra la App (sección 7) se guardan en el servicio de alojamiento de bases de datos Supabase, que las trata por encargo nuestro. No se comparten con ningún otro tercero.</p>
+      <p>Las estadísticas de uso anónimas que registra la App (sección 7) se guardan en el servicio de alojamiento de bases de datos Supabase, que las trata por encargo nuestro. No se comparten con ningún otro tercero. Desde la versión 1.3.1, la App ya no envía estas estadísticas a Supabase; solo las envía a Google Analytics for Firebase.</p>
       <p>Desde la versión 1.3.0, la App usa Google Analytics for Firebase para analizar su uso. Para saber cómo trata Google estos datos, consulta la Política de Privacidad de Google indicada arriba.</p>
 
       <h2>4. Transferencias Internacionales de Datos</h2>
       <p>Para ofrecer las funciones de la App y los anuncios, la siguiente información se transfiere y se almacena en otros países.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (servidores en Singapur, AWS ap-southeast-1) — Datos: las estadísticas de uso anónimas de la sección 7 (pantallas, tests completados con el tipo y las puntuaciones por eje, anuncios mostrados, identificador aleatorio, versión de la app, hora del dispositivo). Finalidad: mejorar la App.</li>
+        <li><strong>Supabase Inc.</strong> (hasta la versión 1.3.0) (servidores en Singapur, AWS ap-southeast-1) — Datos: las estadísticas de uso anónimas de la sección 7 (pantallas, tests completados con el tipo y las puntuaciones por eje, anuncios mostrados, identificador aleatorio, versión de la app, hora del dispositivo). Finalidad: mejorar la App.</li>
         <li><strong>Google LLC</strong> (Estados Unidos) — Google AdMob: Datos: identificadores publicitarios, información del dispositivo, datos de uso de la app (impresiones de anuncios, clics), dirección IP, datos de diagnóstico y rendimiento. Finalidad: mostrar anuncios y medir su rendimiento.</li>
         <li><strong>Google LLC</strong> (Estados Unidos) — Google Analytics for Firebase (desde la versión 1.3.0): Datos: ID de instancia de la app, eventos de uso de la app, información del dispositivo, ubicación aproximada estimada a partir de la dirección IP. Finalidad: analizar y mejorar el uso de la App.</li>
       </ul>
@@ -553,7 +553,7 @@
       <p>Las respuestas que eliges se guardan solo en el dispositivo y no se envían a ningún servidor. El tipo obtenido y las puntuaciones por eje solo se incluyen en las estadísticas de uso descritas en las secciones 1 y 7. El dispositivo guarda tu preferencia de idioma, tu último resultado (tipo, puntuaciones por eje, respuestas y si abriste el análisis de respuestas), el registro del aviso de actualización, el registro de la solicitud de valoración, y el identificador aleatorio y los registros pendientes de las estadísticas de uso anónimas. Todo se elimina al desinstalar la app. Los datos recopilados por Google AdMob se rigen por las políticas de Google.</p>
 
       <h2>7. Estadísticas de Uso Anónimas</h2>
-      <p>Para mejorar la App, se registran estadísticas de uso anónimas (pantallas, tests completados con el tipo y las puntuaciones por eje obtenidos, anuncios mostrados) junto con un identificador aleatorio creado en el primer inicio, la versión de la app y la hora del dispositivo. No se envían las respuestas que eliges ni se incluye nombre, contacto o ubicación. Estos datos se guardan en Supabase (tratamiento por encargo) y no se comparten con ningún otro tercero.</p>
+      <p>Para mejorar la App, se registran estadísticas de uso anónimas (pantallas, tests completados con el tipo y las puntuaciones por eje obtenidos, anuncios mostrados) junto con un identificador aleatorio creado en el primer inicio, la versión de la app y la hora del dispositivo. No se envían las respuestas que eliges ni se incluye nombre, contacto o ubicación. Estos datos se guardan en Supabase (tratamiento por encargo) y no se comparten con ningún otro tercero. Desde la versión 1.3.1, la App ya no envía estas estadísticas a Supabase; solo las envía a Google Analytics for Firebase.</p>
       <p>Los registros originales de estadísticas de uso anónimas permanecen 7 días en la base de datos del servidor, luego se trasladan como archivos comprimidos a un almacenamiento privado (Supabase Storage) y se eliminan automáticamente 13 meses después de su recopilación; los totales diarios (número de eventos y de dispositivos) sin identificadores se conservan mientras se preste el servicio. Los identificadores aleatorios no se pueden buscar a partir de información personal. Al eliminar la App, el identificador desaparece y los registros originales se eliminan según los periodos de conservación indicados arriba. Si deseas que se eliminen antes, contáctanos (es posible que no podamos hacerlo si no podemos identificar los registros).</p>
       <p>Eliminación: los registros del servidor cuyo periodo de conservación ha terminado se eliminan automáticamente de forma que no se pueden recuperar. Los datos guardados en el dispositivo se eliminan al eliminar la App.</p>
       <p>Las estadísticas de uso recogidas a través de Google Analytics for Firebase (sección 1) se guardan en los servidores de Google, aparte de las estadísticas anónimas anteriores, y se eliminan automáticamente 2 meses después de su recogida.</p>
@@ -581,7 +581,7 @@
     <!-- Portugues -->
     <div id="pt">
       <h1>Política de Privacidade</h1>
-      <p class="date">Data de vigência: 7 de dezembro de 2026</p>
+      <p class="date">Data de vigência: 2 de janeiro de 2027</p>
 
       <p>"Teste Cérebro Apaixonado" (o "App") valoriza sua privacidade e trata suas informações de acordo com as leis aplicáveis. Esta política explica quais informações são coletadas e como são utilizadas.</p>
 
@@ -613,13 +613,13 @@
 
       <h2>3. Compartilhamento com Terceiros</h2>
       <p>O App utiliza o SDK do Google AdMob para exibir anúncios. Para mais detalhes sobre a coleta e uso de dados do Google, consulte a <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>.</p>
-      <p>As estatísticas de uso anônimas registradas pelo App (seção 7) são armazenadas no serviço de hospedagem de banco de dados Supabase, que as processa em nosso nome. Elas não são compartilhadas com nenhum outro terceiro.</p>
+      <p>As estatísticas de uso anônimas registradas pelo App (seção 7) são armazenadas no serviço de hospedagem de banco de dados Supabase, que as processa em nosso nome. Elas não são compartilhadas com nenhum outro terceiro. A partir da versão 1.3.1, o App não envia mais essas estatísticas ao Supabase; elas vão apenas para o Google Analytics for Firebase.</p>
       <p>A partir da versão 1.3.0, o App usa o Google Analytics for Firebase para analisar o uso. Para saber como o Google trata esses dados, consulte a Política de Privacidade do Google indicada acima.</p>
 
       <h2>4. Transferências Internacionais de Dados</h2>
       <p>Para oferecer os recursos do App e os anúncios, as seguintes informações são transferidas e armazenadas em outros países.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (servidores em Singapura, AWS ap-southeast-1) — Dados: as estatísticas de uso anônimas da seção 7 (telas, testes concluídos com o tipo e as pontuações por eixo, anúncios exibidos, identificador aleatório, versão do app, horário do dispositivo). Finalidade: melhorar o App.</li>
+        <li><strong>Supabase Inc.</strong> (até a versão 1.3.0) (servidores em Singapura, AWS ap-southeast-1) — Dados: as estatísticas de uso anônimas da seção 7 (telas, testes concluídos com o tipo e as pontuações por eixo, anúncios exibidos, identificador aleatório, versão do app, horário do dispositivo). Finalidade: melhorar o App.</li>
         <li><strong>Google LLC</strong> (Estados Unidos) — Google AdMob: Dados: identificadores de publicidade, informações do dispositivo, dados de uso do app (impressões de anúncios, cliques), endereço IP, dados de diagnóstico e desempenho. Finalidade: exibir anúncios e medir seu desempenho.</li>
         <li><strong>Google LLC</strong> (Estados Unidos) — Google Analytics for Firebase (a partir da versão 1.3.0): Dados: ID da instância do app, eventos de uso do app, informações do dispositivo, localização aproximada estimada pelo endereço IP. Finalidade: analisar e melhorar o uso do App.</li>
       </ul>
@@ -633,7 +633,7 @@
       <p>As respostas escolhidas ficam armazenadas apenas no dispositivo e não são enviadas a nenhum servidor. O tipo obtido e as pontuações por eixo só fazem parte das estatísticas de uso descritas nas seções 1 e 7. O dispositivo armazena sua preferência de idioma, seu último resultado (tipo, pontuações por eixo, respostas e se a análise de respostas foi aberta), o registro do aviso de atualização, o registro do pedido de avaliação, e o identificador aleatório e os registros pendentes das estatísticas de uso anônimas. Tudo isso é excluído ao desinstalar o app. Os dados coletados pelo Google AdMob são regidos pelas políticas do Google.</p>
 
       <h2>7. Estatísticas de Uso Anônimas</h2>
-      <p>Para melhorar o App, são registradas estatísticas de uso anônimas (telas, testes concluídos com o tipo e as pontuações por eixo obtidos, anúncios exibidos) junto com um identificador aleatório criado na primeira abertura, a versão do app e o horário do dispositivo. As respostas escolhidas não são enviadas, e nenhum nome, contato ou localização é incluído. Esses dados são armazenados no Supabase (processamento em nosso nome) e não são compartilhados com nenhum outro terceiro.</p>
+      <p>Para melhorar o App, são registradas estatísticas de uso anônimas (telas, testes concluídos com o tipo e as pontuações por eixo obtidos, anúncios exibidos) junto com um identificador aleatório criado na primeira abertura, a versão do app e o horário do dispositivo. As respostas escolhidas não são enviadas, e nenhum nome, contato ou localização é incluído. Esses dados são armazenados no Supabase (processamento em nosso nome) e não são compartilhados com nenhum outro terceiro. A partir da versão 1.3.1, o App não envia mais essas estatísticas ao Supabase; elas vão apenas para o Google Analytics for Firebase.</p>
       <p>Os registros originais de estatísticas de uso anônimas ficam 7 dias no banco de dados do servidor, depois são transferidos como arquivos compactados para um armazenamento privado (Supabase Storage) e excluídos automaticamente 13 meses após a coleta; os totais diários (número de eventos e de dispositivos) sem identificadores são mantidos enquanto o serviço estiver em operação. Identificadores aleatórios não podem ser localizados a partir de informações pessoais. Ao excluir o App, o identificador desaparece e os registros originais são excluídos de acordo com os períodos de retenção acima. Se quiser que sejam excluídos antes, entre em contato (talvez não seja possível se não conseguirmos identificar os registros).</p>
       <p>Exclusão: os registros do servidor cujo período de retenção terminou são excluídos automaticamente de forma que não podem ser recuperados. Os dados armazenados no dispositivo são excluídos ao excluir o App.</p>
       <p>As estatísticas de uso coletadas pelo Google Analytics for Firebase (seção 1) ficam nos servidores do Google, separadas das estatísticas anônimas acima, e são excluídas automaticamente 2 meses após a coleta.</p>
@@ -661,7 +661,7 @@
     <!-- Francais -->
     <div id="fr">
       <h1>Politique de Confidentialité</h1>
-      <p class="date">Date d'effet : 7 décembre 2026</p>
+      <p class="date">Date d'effet : 2 janvier 2027</p>
 
       <p>« Test Cerveau Amoureux » (ci-après « l'Application ») respecte votre vie privée et traite vos informations conformément aux lois applicables. La présente politique explique quelles informations sont collectées et comment elles sont utilisées.</p>
 
@@ -693,13 +693,13 @@
 
       <h2>3. Partage avec des Tiers</h2>
       <p>L'Application utilise le SDK Google AdMob pour afficher des publicités. Pour plus de détails sur la collecte et l'utilisation des données par Google, veuillez consulter la <a href="https://policies.google.com/privacy" target="_blank">Politique de Confidentialité de Google</a>.</p>
-      <p>Les statistiques d'utilisation anonymes enregistrées par l'Application (section 7) sont stockées chez le service d'hébergement de bases de données Supabase, qui les traite pour notre compte. Elles ne sont communiquées à aucun autre tiers.</p>
+      <p>Les statistiques d'utilisation anonymes enregistrées par l'Application (section 7) sont stockées chez le service d'hébergement de bases de données Supabase, qui les traite pour notre compte. Elles ne sont communiquées à aucun autre tiers. À partir de la version 1.3.1, l'App n'envoie plus ces statistiques à Supabase ; elles sont envoyées uniquement à Google Analytics for Firebase.</p>
       <p>À partir de la version 1.3.0, l'App utilise Google Analytics for Firebase pour analyser son utilisation. Pour savoir comment Google traite ces données, consultez les Règles de confidentialité de Google indiquées ci-dessus.</p>
 
       <h2>4. Transferts Internationaux de Données</h2>
       <p>Pour fournir les fonctionnalités de l'Application et les publicités, les informations suivantes sont transférées et stockées dans d'autres pays.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (serveurs à Singapour, AWS ap-southeast-1) — Données : les statistiques d'utilisation anonymes de la section 7 (écrans, tests termines avec le type et les scores par axe, publicités affichées, identifiant aléatoire, version de l'application, heure de l'appareil). Finalité : améliorer l'Application.</li>
+        <li><strong>Supabase Inc.</strong> (jusqu'à la version 1.3.0) (serveurs à Singapour, AWS ap-southeast-1) — Données : les statistiques d'utilisation anonymes de la section 7 (écrans, tests termines avec le type et les scores par axe, publicités affichées, identifiant aléatoire, version de l'application, heure de l'appareil). Finalité : améliorer l'Application.</li>
         <li><strong>Google LLC</strong> (États-Unis) — Google AdMob : Données : identifiants publicitaires, informations sur l'appareil, données d'utilisation de l'application (impressions, clics), adresse IP, données de diagnostic et de performance. Finalité : diffuser des publicités et mesurer leurs performances.</li>
         <li><strong>Google LLC</strong> (États-Unis) — Google Analytics for Firebase (à partir de la version 1.3.0) : Données : ID d'instance de l'app, événements d'utilisation de l'app, informations sur l'appareil, localisation approximative estimée à partir de l'adresse IP. Finalité : analyser et améliorer l'utilisation de l'App.</li>
       </ul>
@@ -713,7 +713,7 @@
       <p>Les réponses que vous choisissez sont stockées uniquement sur l'appareil et ne sont pas envoyées à un serveur. Le type obtenu et les scores par axe figurent uniquement dans les statistiques d'utilisation décrites aux sections 1 et 7. L'appareil stocke votre préférence de langue, votre dernier résultat (type, scores par axe, réponses et ouverture ou non de l'analyse des réponses), l'historique de l'avis de mise à jour, l'historique de la demandé d'évaluation, ainsi que l'identifiant aléatoire et les enregistrements en attente des statistiques d'utilisation anonymes. Tout cela est supprimé lors de la désinstallation de l'application. Les données collectées par Google AdMob sont régies par les politiques de Google.</p>
 
       <h2>7. Statistiques d'Utilisation Anonymes</h2>
-      <p>Pour améliorer l'Application, des statistiques d'utilisation anonymes (écrans, tests termines avec le type et les scores par axe obtenus, publicités affichées) sont enregistrées avec un identifiant aléatoire créé au premier lancement, la version de l'application et l'heure de l'appareil. Les réponses choisies ne sont pas envoyées, et aucun nom, coordonnee ou localisation n'est inclus. Ces données sont stockées chez Supabase (traitement pour notre compte) et ne sont communiquées à aucun autre tiers.</p>
+      <p>Pour améliorer l'Application, des statistiques d'utilisation anonymes (écrans, tests termines avec le type et les scores par axe obtenus, publicités affichées) sont enregistrées avec un identifiant aléatoire créé au premier lancement, la version de l'application et l'heure de l'appareil. Les réponses choisies ne sont pas envoyées, et aucun nom, coordonnee ou localisation n'est inclus. Ces données sont stockées chez Supabase (traitement pour notre compte) et ne sont communiquées à aucun autre tiers. À partir de la version 1.3.1, l'App n'envoie plus ces statistiques à Supabase ; elles sont envoyées uniquement à Google Analytics for Firebase.</p>
       <p>Les enregistrements bruts des statistiques d'utilisation anonymes restent 7 jours dans la base de données du serveur, puis sont transférés sous forme de fichiers compressés vers un stockage privé (Supabase Storage) et supprimés automatiquement 13 mois après leur collecte ; les totaux quotidiens (nombre d'événements et d'appareils) sans identifiants sont conserves pendant la durée d'exploitation du service. Les identifiants aleatoires ne peuvent pas être retrouvés à partir d'informations personnelles. Lorsque vous supprimez l'Application, l'identifiant disparaît et les enregistrements d'origine sont supprimés selon les durées de conservation ci-dessus. Si vous souhaitez une suppression plus tôt, contactez-nous (nous pourrions ne pas pouvoir le faire si nous ne pouvons pas identifier les enregistrements).</p>
       <p>Suppression : les enregistrements du serveur dont la durée de conservation est écoulée sont supprimés automatiquement de manière irréversible. Les données stockées sur l'appareil sont supprimées lorsque vous supprimez l'Application.</p>
       <p>Les statistiques d'utilisation collectées via Google Analytics for Firebase (section 1) sont conservées sur les serveurs de Google, séparément des statistiques anonymes ci-dessus, et sont supprimées automatiquement 2 mois après leur collecte.</p>
@@ -741,7 +741,7 @@
     <!-- Deutsch -->
     <div id="de">
       <h1>Datenschutzrichtlinie</h1>
-      <p class="date">Gültig ab: 7. Dezember 2026</p>
+      <p class="date">Gültig ab: 2. Januar 2027</p>
 
       <p>„Liebesgehirn-Test" (im Folgenden „App") nimmt den Schutz Ihrer Privatsphäre ernst und verarbeitet Ihre Informationen nach den geltenden Gesetzen. Diese Richtlinie erläutert, welche Informationen erhoben und wie sie verwendet werden.</p>
 
@@ -773,13 +773,13 @@
 
       <h2>3. Weitergabe an Dritte</h2>
       <p>Die App verwendet das Google AdMob SDK zur Anzeige von Werbung. Weitere Informationen zur Datenerhebung und -nutzung durch Google finden Sie in der <a href="https://policies.google.com/privacy" target="_blank">Datenschutzerklärung von Google</a>.</p>
-      <p>Die anonymen Nutzungsstatistiken der App (Abschnitt 7) werden beim Datenbank-Hostingdienst Supabase gespeichert, der sie in unserem Auftrag verarbeitet. Sie werden an keine weiteren Dritten weitergegeben.</p>
+      <p>Die anonymen Nutzungsstatistiken der App (Abschnitt 7) werden beim Datenbank-Hostingdienst Supabase gespeichert, der sie in unserem Auftrag verarbeitet. Sie werden an keine weiteren Dritten weitergegeben. Ab Version 1.3.1 sendet die App diese Statistiken nicht mehr an Supabase, sondern nur noch an Google Analytics for Firebase.</p>
       <p>Ab Version 1.3.0 verwendet die App Google Analytics for Firebase zur Nutzungsanalyse. Wie Google diese Daten verarbeitet, entnehmen Sie bitte der oben verlinkten Datenschutzerklärung von Google.</p>
 
       <h2>4. Internationale Datenübermittlung</h2>
       <p>Zur Bereitstellung der App-Funktionen und der Werbung werden die folgenden Informationen in andere Länder übermittelt und dort gespeichert.</p>
       <ul>
-        <li><strong>Supabase Inc.</strong> (Server in Singapur, AWS ap-southeast-1) — Daten: die anonyme Nutzungsstatistik aus Abschnitt 7 (Bildschirme, abgeschlossene Tests mit Typ und Achsenwerten, Werbeanzeigen, zufällige Kennung, App-Version, Gerätezeit). Zweck: Verbesserung der App.</li>
+        <li><strong>Supabase Inc.</strong> (bis Version 1.3.0) (Server in Singapur, AWS ap-southeast-1) — Daten: die anonyme Nutzungsstatistik aus Abschnitt 7 (Bildschirme, abgeschlossene Tests mit Typ und Achsenwerten, Werbeanzeigen, zufällige Kennung, App-Version, Gerätezeit). Zweck: Verbesserung der App.</li>
         <li><strong>Google LLC</strong> (USA) — Google AdMob: Daten: Werbe-IDs, Geräteinformationen, App-Nutzungsdaten (Anzeigenimpressionen, Klicks), IP-Adresse, Diagnose- und Leistungsdaten. Zweck: Ausspielung von Werbung und Messung ihrer Leistung.</li>
         <li><strong>Google LLC</strong> (USA) — Google Analytics for Firebase (ab Version 1.3.0): Daten: App-Instanz-ID, App-Nutzungsereignisse, Geräteinformationen, aus der IP-Adresse geschätzter ungefährer Standort. Zweck: Analyse und Verbesserung der App-Nutzung.</li>
       </ul>
@@ -793,7 +793,7 @@
       <p>Ihre gewählten Antworten werden nur auf dem Gerät gespeichert und nicht an einen Server gesendet. Der ermittelte Typ und die Achsenwerte sind nur in den in Abschnitt 1 und 7 beschriebenen Nutzungsstatistiken enthalten. Auf dem Gerät gespeichert werden die Spracheinstellung, Ihr letztes Ergebnis (Typ, Achsenwerte, Antworten und ob die Antwortanalyse geöffnet wurde), der Hinweis auf Aktualisierungen, die Bewertungsanfrage sowie die zufällige Kennung und noch nicht gesendete Einträge der anonymen Nutzungsstatistik. All dies wird bei der Deinstallation der App gelöscht. Die von Google AdMob erhobenen Daten unterliegen den Richtlinien von Google.</p>
 
       <h2>7. Anonyme Nutzungsstatistik</h2>
-      <p>Zur Verbesserung der App werden anonyme Nutzungsstatistiken (Bildschirme, abgeschlossene Tests mit dem ermittelten Typ und den Achsenwerten, Werbeanzeigen) zusammen mit einer beim ersten Start erzeugten zufälligen Kennung, der App-Version und der Gerätezeit aufgezeichnet. Die gewählten Antworten werden nicht gesendet, und Name, Kontaktdaten oder Standort sind nicht enthalten. Diese Daten werden bei Supabase gespeichert (Verarbeitung in unserem Auftrag) und an keine weiteren Dritten weitergegeben.</p>
+      <p>Zur Verbesserung der App werden anonyme Nutzungsstatistiken (Bildschirme, abgeschlossene Tests mit dem ermittelten Typ und den Achsenwerten, Werbeanzeigen) zusammen mit einer beim ersten Start erzeugten zufälligen Kennung, der App-Version und der Gerätezeit aufgezeichnet. Die gewählten Antworten werden nicht gesendet, und Name, Kontaktdaten oder Standort sind nicht enthalten. Diese Daten werden bei Supabase gespeichert (Verarbeitung in unserem Auftrag) und an keine weiteren Dritten weitergegeben. Ab Version 1.3.1 sendet die App diese Statistiken nicht mehr an Supabase, sondern nur noch an Google Analytics for Firebase.</p>
       <p>Die ursprünglichen Aufzeichnungen der anonymen Nutzungsstatistik bleiben 7 Tage in der Serverdatenbank, werden dann als komprimierte Dateien in einen nicht öffentlichen Speicher (Supabase Storage) verschoben und 13 Monate nach der Erhebung automatisch gelöscht; Tagessummen (Anzahl der Ereignisse und Geräte) ohne Kennungen bewahren wir auf, solange der Dienst betrieben wird. Zufällige Kennungen können nicht anhand personenbezogener Daten gefunden werden. Wenn Sie die App löschen, verschwindet die Kennung, und die ursprünglichen Einträge werden gemäß den oben genannten Speicherfristen gelöscht. Wenn Sie eine frühere Löschung wünschen, kontaktieren Sie uns (dies ist möglicherweise nicht möglich, wenn wir die Einträge nicht zuordnen können).</p>
       <p>Löschung: Servereinträge, deren Speicherdauer abgelaufen ist, werden automatisch und nicht wiederherstellbar gelöscht. Auf dem Gerät gespeicherte Daten werden beim Löschen der App entfernt.</p>
       <p>Die über Google Analytics for Firebase erhobenen Nutzungsstatistiken (Abschnitt 1) werden getrennt von den oben genannten anonymen Nutzungsstatistiken auf Servern von Google gespeichert und 2 Monate nach der Erhebung automatisch gelöscht.</p>
